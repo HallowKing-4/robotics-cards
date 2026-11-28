@@ -24,7 +24,7 @@ All content lives in **`src/data/robots.json`** (an array). Add an object:
   // "region": "England",         // optional sub-national tag (England / Scotland); shows up in the Country filter
  
   "year": 2024,
-  "categories": ["humanoid"],      // humanoid | quadruped | industrial | space | surgical | drone | research | consumer | agricultural | mobility | polar | marine | medical | service
+  "categories": ["humanoid"],      // humanoid | quadruped | industrial | space | surgical | drone | research | consumer | agricultural | mobility | polar | marine | medical | service | dimensions
   "tier": "Epic",                  // Common | Rare | Epic | Legendary | Mythic (flair / holo level)
   "tagline": "One-line hook",
   "description": "Two sentences.",
@@ -39,6 +39,10 @@ All content lives in **`src/data/robots.json`** (an array). Add an object:
 
 Put the image in `public/art/` (WebP, ≤1000px). Set `"studio": true` for photos with a white background (they get a light studio backdrop).
 Category names/icons are in `src/types.ts`. The grid/filters adapt automatically to whatever is in the JSON.
+
+## Dimensions card (live 4D tesseract)
+
+`id: "tesseract"` has `special: "dimensions"`, so its detail view renders a WebGL canvas (`src/tesseract/`) instead of a photo. Real 4D math (float64 4×4 rotation matrix, six rotation planes, 4D→3D→2D perspective) is in `math4d.ts`, the shapes (tesseract, 16-cell, 24-cell) in `polytopes.ts`, and raw-WebGL rendering in `TesseractCanvas.tsx`. Cards may also carry optional `sections: [{title, body}]` (plain-language blocks shown before Facts).
 
 ## Content pipeline (optional)
 
