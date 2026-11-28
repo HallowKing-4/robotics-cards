@@ -160,12 +160,12 @@ add(id="optimus",name="Optimus",maker="Tesla",country="United States",flag="🇺
  sources=[{"label":"Wikipedia: Optimus (robot)","url":W+"Optimus_(robot)"},{"label":"Ars Technica: Optimus Gen 2","url":"https://arstechnica.com/information-technology/2023/12/teslas-latest-humanoid-robot-optimus-gen-2-can-handle-eggs-without-cracking-them/"}])
 
 add(id="digit",name="Digit",maker="Agility Robotics",country="United States",flag="🇺🇸",year=2019,categories=["humanoid"],tier="Epic",
- tagline="A bipedal worker built for warehouses",
- description="Digit is a bipedal robot designed to move totes in logistics sites, the successor to Agility's Cassie walker, with reverse-knee legs and a pair of arms.",
- stats=[S("Height","175 cm (5′9″)"),S("Weight","65 kg (140 lb)"),S("Payload","16 kg (35 lb)"),S("Runtime","≈4 h","company-claimed")],
- facts=["Agility was founded in 2015 as a spin-off of Oregon State University's Dynamic Robotics Lab.","Digit was unveiled in February 2019 as the successor to Cassie.","GXO Logistics began a proof-of-concept pilot with Digit in December 2023."],
+ tagline="A humanoid built for cooperatively safe work at scale",
+ description="Digit is Agility's bipedal warehouse robot, the successor to the Cassie walker, with reverse-knee legs and a pair of arms. Digit 5, unveiled on 15 September 2026, is designed to work close to people without the physical safety barriers typical of industrial automation.",
+ stats=[S("Height","5′11″ (1.81 m)","Digit 5"),S("Weight","284 lb (129 kg)","Digit 5"),S("Payload","50 lb (22.7 kg)","Digit 5, repeated lifts"),S("Runtime","90 min","Digit 5"),S("Charge time","9 min","Digit 5"),S("Reach","up to 7.2 ft (2.2 m)","Digit 5")],
+ facts=["Agility was founded in 2015 as a spin-off of Oregon State University's Dynamic Robotics Lab.","Digit was unveiled in February 2019 as the successor to Cassie.","Earlier Digit models stood 175 cm (5′9″), weighed 65 kg (140 lb), and were rated for a 16 kg (35 lb) payload, with a company-claimed runtime of about 4 hours.","GXO Logistics began a proof-of-concept pilot with Digit in December 2023.","Digit 5 was unveiled on 15 September 2026 and is assembled at RoboFab, Agility's factory in Salem, Oregon.","Agility says Digit 5 can run for 90 minutes and recharge in 9 minutes, and that the platform has logged more than 65,000 hours of operation."],
  image=art("humanoid",190),
- sources=[{"label":"Agility Robotics: Digit","url":"https://www.agilityrobotics.com/solutions/digit/spec-sheet"},{"label":"Agility: GXO pilot","url":"https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot"},{"label":"Wikipedia: Agility Robotics","url":W+"Agility_Robotics"}])
+ sources=[{"label":"Agility: Digit 5 unveiling","url":"https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"},{"label":"Agility Robotics: Digit","url":"https://www.agilityrobotics.com/solutions/digit/spec-sheet"},{"label":"Agility: GXO pilot","url":"https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot"},{"label":"Wikipedia: Agility Robotics","url":W+"Agility_Robotics"}])
 
 add(id="figure02",name="Figure 02",maker="Figure AI",country="United States",flag="🇺🇸",year=2024,categories=["humanoid"],tier="Epic",
  tagline="Second-generation AI humanoid, tested at BMW",
@@ -246,6 +246,47 @@ add(id="kuka-famulus",name="KUKA KR FAMULUS",shortName="KUKA Famulus",maker="KUK
  facts=["Introduced in 1973 by KUKA of Augsburg, Germany.","KUKA was founded in 1898; Midea acquired a 94.55% stake in January 2017."],
  image=art("arm",28),
  sources=[{"label":"KUKA: Robot pioneer","url":"https://www.kuka.com/en-us/company/homeofrobotik"},{"label":"Wikipedia: KUKA","url":W+"KUKA"}])
+
+
+add(id="cassie",name="Cassie",maker="Agility Robotics / Oregon State University",country="United States",flag="🇺🇸",year=2017,categories=["research"],tier="Epic",
+ tagline="The biped that set the 100-metre robot sprint record",
+ description="Cassie is a bird-inspired bipedal research robot from Oregon State University and its spinout Agility Robotics. It has no arms or head — just a compact torso and a pair of springy, ostrich-like legs — and became a standard platform for learned locomotion.",
+ stats=[S("Height","≈1 m","standing"),S("Weight","31 kg"),S("Actuated DOF","10","5 per leg"),S("100 m record","24.73 s","11 May 2022")],
+ facts=["Developed under Jonathan Hurst with a 16-month, $1 million DARPA grant, and unveiled in 2017.","Each leg has five motorized joints plus passive spring joints in the shin and ankle; a University of Michigan paper describes a 20-DoF model with 10 actuators.","It operates without cameras or external sensors, 'essentially as if blind,' according to Oregon State.","In 2021 it ran 5 km untethered on a single battery charge in just over 53 minutes.","On 11 May 2022 at OSU's Whyte Track and Field Center, Cassie ran 100 m in 24.73 seconds from a standing start and returned to a stand without falling, a Guinness World Record."],
+ image=photo("cassie","50% 45%"),
+ sources=[{"label":"Oregon State University News","url":"https://news.oregonstate.edu/news/bipedal-robot-developed-oregon-state-achieves-guinness-world-record-100-meters"},{"label":"Guinness World Records","url":"https://www.guinnessworldrecords.com/world-records/629600-fastest-100-m-by-a-bipedal-robot"},{"label":"IEEE Spectrum (Jonathan Hurst, 2019)","url":"https://spectrum.ieee.org/building-robots-that-can-go-where-we-go"},{"label":"Gong et al., 2019 (arXiv)","url":"https://arxiv.org/abs/1809.07279"}])
+
+add(id="scaneagle",name="ScanEagle",maker="Insitu / Boeing",country="United States",flag="🇺🇸",year=2002,categories=["drone"],tier="Legendary",
+ tagline="The long-endurance ISR aircraft that launches without a runway",
+ description="ScanEagle is a long-endurance unmanned aircraft from Insitu of Bingen, Washington, built for persistent intelligence, surveillance and reconnaissance. It is launched by catapult or a VTOL kit and recovered without a runway.",
+ stats=[S("Endurance","18 h"),S("Max takeoff weight","62 lb (28 kg)"),S("Payload","17 lb (8 kg)"),S("Length","5.6 ft (1.71 m)"),S("Wingspan","10.2 ft (3.1 m)"),S("Ceiling","19,500 ft (5,950 m)"),S("Max speed","80 knots")],
+ facts=["Its first autonomous flight was in June 2002, at Boeing's Boardman test range in Oregon.","Boeing announced an agreement to acquire Insitu on 22 July 2008.","Insitu says ScanEagle has logged over 1.6 million combat flight hours and has been deployed on land and at sea since 2004.","It can launch from a rail and SkyHook recovery system, or from the FLARES VTOL kit, which Insitu says two operators can have ready in 30 minutes."],
+ image=photo("scaneagle","42% 48%"),
+ sources=[{"label":"Insitu: ScanEagle","url":"https://www.insitu.com/products/scaneagle"},{"label":"Boeing: first autonomous flight (2002)","url":"https://boeing.mediaroom.com/2002-06-20-Boeing-ScanEagle-UAV-Makes-First-Autonomous-Flight"},{"label":"Boeing acquires Insitu (2008)","url":"https://boeing.mediaroom.com/2008-07-22-Boeing-Acquires-Insitu-to-Expand-Capabilities-in-Unmanned-Systems"}])
+
+add(id="laserweeder-g2",name="LaserWeeder G2",maker="Carbon Robotics",country="United States",flag="🇺🇸",year=2025,categories=["agricultural"],tier="Epic",
+ tagline="AI-guided lasers that weed without touching the soil",
+ description="Carbon Robotics' second-generation LaserWeeder is a tractor-towed implement that finds weeds with cameras and kills them with lasers, without herbicides or soil disturbance.",
+ stats=[S("Widths","6.6–60 ft"),S("Lightest model","4,250 lb (1,928 kg)","G2 200"),S("Lasers","240 W","two per module"),S("Module shoot width","21 in (61 cm)"),S("Speed","up to 2×","vs. previous LaserWeeder")],
+ facts=["The G2 line was announced on 10 February 2025. Carbon Robotics is based in Seattle, and the machines are designed and manufactured in eastern Washington.","Models range from the compact G2 200 to the 60-foot G2 1800 for large organic corn and soybean farms.","The company says the system can cut weed-control costs by up to 80% compared with traditional methods.","Modules are fully liquid-cooled and can run day or night."],
+ image=art("implement",85),
+ sources=[{"label":"Carbon Robotics: LaserWeeder G2","url":"https://carbonrobotics.com/laserweeder-g2"},{"label":"Carbon Robotics press release (10 Feb 2025)","url":"https://www.businesswire.com/news/home/20250210556114/en/Carbon-Robotics-Introduces-Faster-Lighter-and-Modular-LaserWeeder-G2-Product-Line"}])
+
+add(id="phoenix",name="Phoenix",maker="Sanctuary AI",country="Canada",flag="🇨🇦",year=2023,categories=["humanoid"],tier="Epic",
+ tagline="A general-purpose work humanoid with a sense of touch",
+ description="Sanctuary AI's sixth-generation humanoid, unveiled in May 2023, is designed for a wide range of work and is powered by the company's Carbon AI control system.",
+ stats=[S("Height","5′7″"),S("Weight","155 lb"),S("Payload","55 lb"),S("Speed","3 mph"),S("Hands","20 DOF","total")],
+ facts=["Phoenix was unveiled on 16 May 2023, as Sanctuary's sixth-generation robot.","Sanctuary AI was founded in 2018 and is based in Vancouver, British Columbia.","Carbon is designed to turn natural language into action, with human-in-the-loop supervision and teleoperation.","The company said the unveiling came less than two months after it announced its first commercial deployment."],
+ image=art("humanoid",15),
+ sources=[{"label":"Sanctuary AI: Phoenix unveiling","url":"https://sanctuary.ai/news/sanctuary-ai-unveils-phoenix-a-humanoid-general-purpose-robot-designed-for-work/"},{"label":"PR Newswire (16 May 2023)","url":"https://www.prnewswire.com/news-releases/sanctuary-ai-unveils-phoenix---a-humanoid-general-purpose-robot-designed-for-work-301825379.html"}])
+
+add(id="cruz",name="Cruz",maker="A&K Robotics",country="Canada",flag="🇨🇦",year=2024,categories=["mobility"],tier="Rare",
+ tagline="A self-driving pod for airport terminals",
+ description="Cruz is a small electric autonomous mobility pod from Vancouver's A&K Robotics, built to carry guests through large indoor facilities such as airports. It uses cameras, sonar and LiDAR, and adapts its path to the crowd.",
+ stats=[S("Sensing","360° / 3D","cameras, sonar, LiDAR"),S("Passengers","1")],
+ facts=["A&K Robotics was founded in Vancouver in 2015.","Vancouver International Airport announced a Cruz pilot on 25 July 2024, with passenger trials expected in September 2024; a May 2026 account of the program says those trials began that September.","By April 2026, BetaKit reported that Cruz was serving travellers at YVR and Madrid-Barajas.","The company's software stack includes CruzMapping, CruzFleet and CruzRemote for wayfinding, dispatch and over-the-air updates."],
+ image=art("pod",195),
+ sources=[{"label":"A&K Robotics: Cruz","url":"https://www.aandkrobotics.com/product"},{"label":"Innovate BC / YVR announcement (25 Jul 2024)","url":"https://www.innovatebc.ca/en/news/robotic-pods-to-enhance-visitor-accessibility-at-vancouver-international-airport-through-bcs-integrated-marketplace"},{"label":"YVR news (25 Jul 2024)","url":"https://news.yvr.ca/self-driving-robotic-pods-coming-to-yvr/"},{"label":"BetaKit (21 Apr 2026)","url":"https://betakit.com/ak-robotics-closes-8-million-series-a-round-to-put-self-driving-pods-in-airports/"},{"label":"Daily Hive (passenger capacity)","url":"https://dailyhive.com/vancouver/vancouver-international-airport-yvr-self-driving-robotic-travel-mobility-pods"}])
 
 json.dump(R,open("../src/data/robots.json","w"),indent=1,ensure_ascii=False)
 print(len(R),"robots")

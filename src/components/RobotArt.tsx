@@ -38,7 +38,15 @@ export function RobotArt({ art, id }: { art: ArtImage; id: string }) {
         <path d="M150 6V30M150 250V274M22 140H46M254 140H278" strokeWidth="1.5" />
       </g>
       <g filter={`url(#${glow})`} stroke={`url(#${g}-l)`} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        {art.kind === 'humanoid' ? <Humanoid c={c1} /> : <Arm c={c1} />}
+        {art.kind === 'humanoid' ? (
+          <Humanoid c={c1} />
+        ) : art.kind === 'implement' ? (
+          <Implement c={c1} />
+        ) : art.kind === 'pod' ? (
+          <Pod c={c1} />
+        ) : (
+          <Arm c={c1} />
+        )}
       </g>
       <ellipse cx="150" cy="262" rx="86" ry="9" fill={c1} opacity="0.22" />
     </svg>
@@ -59,6 +67,35 @@ function Humanoid({ c }: { c: string }) {
       <path d="M166 156 L172 206 L168 252" />
       <path d="M126 252 H142 M158 252 H174" />
       <circle cx="150" cy="118" r="8" strokeWidth="3" />
+    </>
+  )
+}
+
+function Implement({ c }: { c: string }) {
+  return (
+    <>
+      <path d="M40 200 H250" />
+      <rect x="58" y="150" width="184" height="50" rx="8" fill={`${c}22`} />
+      <path d="M58 200 V230 M242 200 V230" />
+      <circle cx="58" cy="236" r="10" fill={`${c}33`} />
+      <circle cx="242" cy="236" r="10" fill={`${c}33`} />
+      <path d="M40 175 H20 M20 175 V155" />
+      <path d="M88 200 V248 M126 200 V248 M174 200 V248 M212 200 V248" strokeWidth="4" />
+      <path d="M80 248 L96 248 M118 248 L134 248 M166 248 L182 248 M204 248 L220 248" strokeWidth="3" />
+    </>
+  )
+}
+
+function Pod({ c }: { c: string }) {
+  return (
+    <>
+      <path d="M70 200 Q70 128 150 118 Q230 128 230 200 Z" fill={`${c}22`} />
+      <path d="M88 168 Q150 148 212 168 Q212 188 150 192 Q88 188 88 168 Z" />
+      <path d="M70 200 H230" />
+      <circle cx="96" cy="228" r="16" fill={`${c}33`} />
+      <circle cx="204" cy="228" r="16" fill={`${c}33`} />
+      <path d="M150 118 V96" />
+      <circle cx="150" cy="88" r="7" fill={`${c}33`} />
     </>
   )
 }
