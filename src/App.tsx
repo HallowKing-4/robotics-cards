@@ -66,10 +66,10 @@ export default function App() {
   }, [])
   const eras = useMemo(() => [...new Set(robots.map((r) => decadeOf(r.year)))].sort(), [])
   const countries = useMemo(
-    () => [...new Set(robots.flatMap((r) => (r.region ? [r.country, r.region] : [r.country])))].sort(),
+    () => [...new Set(robots.filter((r) => !r.special).flatMap((r) => (r.region ? [r.country, r.region] : [r.country])))].sort(),
     [],
   )
-  const makers = useMemo(() => [...new Set(robots.map((r) => r.maker))].sort((a, b) => a.localeCompare(b)), [])
+  const makers = useMemo(() => [...new Set(robots.filter((r) => !r.special).map((r) => r.maker))].sort((a, b) => a.localeCompare(b)), [])
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase()

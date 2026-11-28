@@ -24,7 +24,7 @@ export interface PhotoImage {
 
 export interface ArtImage {
   type: 'art'
-  kind: 'humanoid' | 'arm' | 'implement' | 'pod' | 'rover' | 'sub' | 'hand'
+  kind: 'humanoid' | 'arm' | 'implement' | 'pod' | 'rover' | 'sub' | 'hand' | 'tesseract'
   hue: number
 }
 
@@ -35,6 +35,10 @@ export interface Robot {
   maker: string
   country: string
   region?: string
+  /** 'dimensions' = a live interactive card (WebGL tesseract) instead of a robot photo */
+  special?: 'dimensions'
+  /** optional plain-language sections shown before Facts */
+  sections?: { title: string; body: string }[]
   flag: string
   year: number
   categories: string[]
@@ -64,6 +68,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   marine: 'Marine',
   medical: 'Medical & assistive',
   service: 'Service & logistics',
+  dimensions: 'Dimensions',
 }
 
 export const CATEGORY_ICONS: Record<string, string> = {
@@ -81,4 +86,5 @@ export const CATEGORY_ICONS: Record<string, string> = {
   marine: '🌊',
   medical: '🦿',
   service: '📦',
+  dimensions: '🌀',
 }
