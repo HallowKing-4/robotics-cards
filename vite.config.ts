@@ -31,7 +31,7 @@ export default defineConfig({
         navigateFallback: '/index.html',
         cleanupOutdatedCaches: true,
         globIgnores: ['**/vercel.json'],
-        cacheId: 'robocodex-v2',
+        cacheId: 'robocodex-v3',
         skipWaiting: true,
         clientsClaim: true,
       },

@@ -1,7 +1,7 @@
 {
   "name": "robotics-cards",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "scripts": {
     "restore-art": "node scripts/restore-art.mjs",
