@@ -3536,5 +3536,100 @@
     "url": "https://crobots.engineering.dartmouth.edu/papers/Crobots_ICRA_2006.pdf"
    }
   ]
+ },
+ {
+  "id": "tesseract",
+  "name": "Tesseract",
+  "shortName": "Tesseract",
+  "maker": "Mathematics · Hinton named it, Schläfli found it",
+  "country": "Hyperspace",
+  "flag": "🌀",
+  "year": 1888,
+  "categories": [
+   "dimensions"
+  ],
+  "tier": "Mythic",
+  "special": "dimensions",
+  "tagline": "A real 4D hypercube, rotating live in your hands",
+  "description": "Not a robot: the four-dimensional cube. Every frame this card rotates 16 real 4D points through a 4×4 matrix, projects them down to 3D and then to your screen. Drag to spin it; use two fingers to turn it through the fourth dimension.",
+  "stats": [
+   {
+    "label": "Vertices",
+    "value": "16"
+   },
+   {
+    "label": "Edges",
+    "value": "32"
+   },
+   {
+    "label": "Faces",
+    "value": "24",
+    "note": "squares"
+   },
+   {
+    "label": "Cells",
+    "value": "8",
+    "note": "cubes"
+   },
+   {
+    "label": "Dimensions",
+    "value": "4"
+   },
+   {
+    "label": "Schläfli symbol",
+    "value": "{4,3,3}"
+   }
+  ],
+  "sections": [
+   {
+    "title": "What is a tesseract?",
+    "body": "A tesseract is the four-dimensional version of a cube. Slide a point along a line to get a segment (2 vertices). Slide the segment sideways to get a square (4). Slide the square upward to get a cube (8). Now slide the cube in a fourth direction, at right angles to all three of the ones we can see, and you get a tesseract (16 vertices)."
+   },
+   {
+    "title": "The numbers",
+    "body": "16 vertices, 32 edges, 24 square faces and 8 cubic cells. Four edges meet at every vertex, and the 8 cubes that bound it fit together the way 6 squares bound a cube. Count them alternately, vertices minus edges plus faces minus cells, and you get 16 − 32 + 24 − 8 = 0, just as 8 − 12 + 6 = 2 for the cube. The 16-cell (8 / 24 / 32 / 16) and 24-cell (24 / 96 / 96 / 24) in the shape picker are two of its fellow regular 4D shapes."
+   },
+   {
+    "title": "How the picture is made",
+    "body": "Each corner is a point (x, y, z, w) with every coordinate ±1 (scaled to fit). Rotating in 4D happens in planes, not around axes: the six planes are XY, XZ, YZ and the three that involve w: XW, YW, ZW. An XW rotation mixes x and w the way a normal spin mixes x and y, which is why the cube seems to turn inside out. The app multiplies a 4×4 rotation matrix in float64 (you can watch it under the card). Then it flattens 4D to 3D with perspective, x′ = x · d / (d − w), so points with larger w look bigger, exactly like distance does in a photograph. A second divide does 3D to 2D. Colour comes from w, so the hue shows where each edge sits in the hidden direction."
+   },
+   {
+    "title": "What you are seeing",
+    "body": "A line in 4D stays a straight line after this perspective, so each edge is drawn as a straight glowing line. The big cube and the small one inside it are the 'near' and 'far' cells in w; as you rotate through XW, ZW or YW they trade places, the inner cube swelling while the outer one shrinks."
+   }
+  ],
+  "facts": [
+   "The word 'tesseract' was first used by Charles Howard Hinton in his 1888 book A New Era of Thought, from the Greek for 'four rays'.",
+   "The tesseract is one of six convex regular 4-polytopes, first described by Ludwig Schläfli in the mid-19th century.",
+   "Salvador Dalí's 1954 painting Corpus Hypercubus shows an unfolded tesseract, the 'Dalí cross' of 8 cubes.",
+   "A tesseract has 261 distinct nets (unfoldings) that can each tile 3-space."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "tesseract",
+   "hue": 270
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Tesseract",
+    "url": "https://en.wikipedia.org/wiki/Tesseract"
+   },
+   {
+    "label": "Wikipedia: 16-cell",
+    "url": "https://en.wikipedia.org/wiki/16-cell"
+   },
+   {
+    "label": "Wikipedia: 24-cell",
+    "url": "https://en.wikipedia.org/wiki/24-cell"
+   },
+   {
+    "label": "Wolfram MathWorld: Tesseract",
+    "url": "https://mathworld.wolfram.com/Tesseract.html"
+   },
+   {
+    "label": "Wikipedia: Corpus Hypercubus",
+    "url": "https://en.wikipedia.org/wiki/Corpus_Hypercubus"
+   }
+  ]
  }
 ]
