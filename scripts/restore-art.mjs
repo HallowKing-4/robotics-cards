@@ -1,12 +1,15 @@
 // Writes bundled binary assets (card photos, PWA icons, UI screenshots)
-// out of scripts/bundled-binaries.json. Runs automatically before dev/build.
-import { readFileSync, mkdirSync, writeFileSync, existsSync } from 'node:fs'
+// out of scripts/bundled-binaries*.json. Runs automatically before dev/build.
+import { readFileSync, readdirSync, mkdirSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const bundlePath = join(root, 'scripts/bundled-binaries.json')
-const bundle = JSON.parse(readFileSync(bundlePath, 'utf8'))
+// Bundles are split into several JSON files (scripts/bundled-binaries*.json) to stay under upload size limits.
+const bundle = {}
+for (const f of readdirSync(join(root, 'scripts')).filter((n) => /^bundled-binaries.*\.json$/.test(n)).sort()) {
+  Object.assign(bundle, JSON.parse(readFileSync(join(root, 'scripts', f), 'utf8')))
+}
 
 let written = 0
 let skipped = 0
