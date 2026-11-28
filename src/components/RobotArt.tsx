@@ -44,6 +44,12 @@ export function RobotArt({ art, id }: { art: ArtImage; id: string }) {
           <Implement c={c1} />
         ) : art.kind === 'pod' ? (
           <Pod c={c1} />
+        ) : art.kind === 'rover' ? (
+          <Rover c={c1} />
+        ) : art.kind === 'sub' ? (
+          <Sub c={c1} />
+        ) : art.kind === 'hand' ? (
+          <Hand c={c1} />
         ) : (
           <Arm c={c1} />
         )}
@@ -112,6 +118,47 @@ function Arm({ c }: { c: string }) {
       <path d="M112 124 L178 76" />
       <circle cx="182" cy="74" r="9" fill={`${c}33`} />
       <path d="M186 72 L214 62 M214 62 L226 46 M214 62 L230 72" strokeWidth="6" />
+    </>
+  )
+}
+
+function Rover({ c }: { c: string }) {
+  return (
+    <>
+      <path d="M62 196 H238 L226 150 H74 Z" fill={`${c}22`} />
+      <path d="M96 150 L108 118 H192 L204 150" />
+      <path d="M150 118 V92" />
+      <circle cx="150" cy="84" r="8" fill={`${c}33`} />
+      <path d="M118 134 H182" strokeWidth="5" />
+      <circle cx="90" cy="226" r="20" fill={`${c}33`} />
+      <circle cx="150" cy="230" r="16" fill={`${c}33`} />
+      <circle cx="210" cy="226" r="20" fill={`${c}33`} />
+      <path d="M90 196 V206 M150 196 V214 M210 196 V206" strokeWidth="5" />
+    </>
+  )
+}
+
+function Sub({ c }: { c: string }) {
+  return (
+    <>
+      <path d="M44 150 Q44 116 100 112 H206 Q256 116 256 150 Q256 184 206 188 H100 Q44 184 44 150 Z" fill={`${c}22`} />
+      <path d="M256 150 H276 M276 134 V166" strokeWidth="6" />
+      <path d="M44 150 H28" />
+      <circle cx="96" cy="150" r="9" fill={`${c}33`} strokeWidth="4" />
+      <path d="M130 150 H214" strokeWidth="4" strokeDasharray="4 8" />
+      <path d="M150 112 V92 H178 V112" strokeWidth="6" />
+      <path d="M96 230 Q120 218 144 230 T192 230 T240 230" strokeWidth="4" strokeOpacity="0.6" />
+    </>
+  )
+}
+
+function Hand({ c }: { c: string }) {
+  return (
+    <>
+      <path d="M112 252 V196 Q112 170 130 168 H176 Q198 170 198 196 V252" fill={`${c}22`} />
+      <path d="M126 168 V104 M146 164 V80 M168 164 V92 M188 172 V120" strokeWidth="11" />
+      <path d="M118 188 L78 150 L68 128" strokeWidth="11" />
+      <circle cx="154" cy="214" r="8" strokeWidth="3" />
     </>
   )
 }

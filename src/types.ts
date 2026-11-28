@@ -24,7 +24,7 @@ export interface PhotoImage {
 
 export interface ArtImage {
   type: 'art'
-  kind: 'humanoid' | 'arm' | 'implement' | 'pod'
+  kind: 'humanoid' | 'arm' | 'implement' | 'pod' | 'rover' | 'sub' | 'hand'
   hue: number
 }
 
@@ -34,6 +34,7 @@ export interface Robot {
   shortName?: string
   maker: string
   country: string
+  region?: string
   flag: string
   year: number
   categories: string[]
@@ -59,6 +60,10 @@ export const CATEGORY_LABELS: Record<string, string> = {
   consumer: 'Consumer',
   agricultural: 'Agricultural',
   mobility: 'Mobility',
+  polar: 'Polar',
+  marine: 'Marine',
+  medical: 'Medical & assistive',
+  service: 'Service & logistics',
 }
 
 export const CATEGORY_ICONS: Record<string, string> = {
@@ -72,4 +77,8 @@ export const CATEGORY_ICONS: Record<string, string> = {
   consumer: '🏠',
   agricultural: '🌾',
   mobility: '🛺',
+  polar: '🧊',
+  marine: '🌊',
+  medical: '🦿',
+  service: '📦',
 }

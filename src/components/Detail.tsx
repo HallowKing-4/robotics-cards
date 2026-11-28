@@ -91,7 +91,7 @@ export function Detail({
                           <div>
                             <dt>Country</dt>
                             <dd>
-                              {robot.flag} {robot.country}
+                              {robot.flag} {robot.region ? `${robot.region}, ` : ""}{robot.country}
                             </dd>
                           </div>
                           <div>

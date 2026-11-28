@@ -65,7 +65,10 @@ export default function App() {
     return [...m.entries()].sort((a, b) => b[1] - a[1])
   }, [])
   const eras = useMemo(() => [...new Set(robots.map((r) => decadeOf(r.year)))].sort(), [])
-  const countries = useMemo(() => [...new Set(robots.map((r) => r.country))].sort(), [])
+  const countries = useMemo(
+    () => [...new Set(robots.flatMap((r) => (r.region ? [r.country, r.region] : [r.country])))].sort(),
+    [],
+  )
   const makers = useMemo(() => [...new Set(robots.map((r) => r.maker))].sort((a, b) => a.localeCompare(b)), [])
 
   const filtered = useMemo(() => {
@@ -75,11 +78,11 @@ export default function App() {
       .filter(({ r }) => {
         if (cat !== 'all' && !r.categories.includes(cat)) return false
         if (era !== 'all' && decadeOf(r.year) !== era) return false
-        if (country !== 'all' && r.country !== country) return false
+        if (country !== 'all' && r.country !== country && r.region !== country) return false
         if (maker !== 'all' && r.maker !== maker) return false
         if (tier !== 'all' && r.tier !== tier) return false
         if (!needle) return true
-        const hay = [r.name, r.maker, r.country, r.tagline, r.description, String(r.year), ...r.categories.map((c) => CATEGORY_LABELS[c]), ...r.facts]
+        const hay = [r.name, r.maker, r.country, r.region ?? '', r.tagline, r.description, String(r.year), ...r.categories.map((c) => CATEGORY_LABELS[c]), ...r.facts]
           .join(' ')
           .toLowerCase()
         return needle.split(/\s+/).every((t) => hay.includes(t))
