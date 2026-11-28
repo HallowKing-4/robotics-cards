@@ -199,7 +199,7 @@ add(id="sophia",name="Sophia",maker="Hanson Robotics",country="Hong Kong",flag="
  image=photo("sophia","50% 30%"),
  sources=[{"label":"Wikipedia: Sophia (robot)","url":W+"Sophia_(robot)"},{"label":"Arab News (2017)","url":"https://www.arabnews.com/saudi-arabia/saudi-arabia-becomes-first-country-to-grant-citizenship-to-a-robot-1183166"}])
 
-add(id="ameca",name="Ameca",maker="Engineered Arts",country="United Kingdom",flag="🇬🇧",year=2021,categories=["humanoid"],tier="Rare",
+add(id="ameca",name="Ameca",maker="Engineered Arts",country="United Kingdom",region="England",flag="🇬🇧",year=2021,categories=["humanoid"],tier="Rare",
  tagline="The most expressive face in robotics",
  description="Ameca is a stationary humanoid interaction robot from Falmouth, Cornwall, famous for lifelike facial expressions. It was created in 2021 and shown at CES 2022.",
  stats=[S("Height","187 cm"),S("Weight","62 kg"),S("Degrees of freedom","61","27 in the head")],
@@ -287,6 +287,226 @@ add(id="cruz",name="Cruz",maker="A&K Robotics",country="Canada",flag="🇨🇦",
  facts=["A&K Robotics was founded in Vancouver in 2015.","Vancouver International Airport announced a Cruz pilot on 25 July 2024, with passenger trials expected in September 2024; a May 2026 account of the program says those trials began that September.","By April 2026, BetaKit reported that Cruz was serving travellers at YVR and Madrid-Barajas.","The company's software stack includes CruzMapping, CruzFleet and CruzRemote for wayfinding, dispatch and over-the-air updates."],
  image=art("pod",195),
  sources=[{"label":"A&K Robotics: Cruz","url":"https://www.aandkrobotics.com/product"},{"label":"Innovate BC / YVR announcement (25 Jul 2024)","url":"https://www.innovatebc.ca/en/news/robotic-pods-to-enhance-visitor-accessibility-at-vancouver-international-airport-through-bcs-integrated-marketplace"},{"label":"YVR news (25 Jul 2024)","url":"https://news.yvr.ca/self-driving-robotic-pods-coming-to-yvr/"},{"label":"BetaKit (21 Apr 2026)","url":"https://betakit.com/ak-robotics-closes-8-million-series-a-round-to-put-self-driving-pods-in-airports/"},{"label":"Daily Hive (passenger capacity)","url":"https://dailyhive.com/vancouver/vancouver-international-airport-yvr-self-driving-robotic-travel-mobility-pods"}])
+
+
+# ===================== Batch 3: France, UK nations, Ireland, China, Taiwan, Russia, Polar =====================
+UK=dict(country="United Kingdom",flag="🇬🇧")
+
+# ---------- France ----------
+add(id="atalante",name="Atalante",maker="Wandercraft",country="France",flag="🇫🇷",year=2019,categories=["medical"],tier="Epic",
+ tagline="A self-balancing exoskeleton that walks without crutches",
+ description="Atalante is a powered exoskeleton from Paris-based Wandercraft. It balances itself and takes steps for the person inside it, so patients can practise walking in rehabilitation without crutches.",
+ stats=[S("Actuated joints","12","3 per hip, 1 per knee, 2 per ankle"),S("Weight","≈75 kg (165 lb)"),S("Use","Supervised clinical rehabilitation")],
+ facts=["Wandercraft was founded in Paris in 2012.","The Atalante prototype was first demonstrated in 2017; in 2019 it became the first self-balancing walking exoskeleton to receive a CE mark in Europe, according to Wandercraft.","The US FDA cleared Atalante on 29 Dec 2022 (510(k) K221859) for stroke-related hemiplegia in rehabilitation institutions, under a trained operator's supervision.","Wandercraft reports later US clearances for spinal-cord injury and multiple sclerosis."],
+ image=art("humanoid",170),
+ sources=[{"label":"FDA 510(k) K221859","url":"https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221859.pdf"},{"label":"Wandercraft: About us","url":"https://www.wandercraft.eu/about-us"},{"label":"Engadget (Sept 2017)","url":"https://www.engadget.com/2017-09-27-wandercraft-exoskeleton-paraplegic-help-walk.html"},{"label":"TechCrunch (Jan 2022)","url":"https://techcrunch.com/2022/01/19/french-robotic-exoskeleton-maker-eyes-us-expansion-courtesy-of-a-45m-series-c/"}])
+
+add(id="skypod",name="Skypod",maker="Exotec",country="France",flag="🇫🇷",year=2015,categories=["service"],tier="Rare",
+ tagline="Warehouse robots that drive up the shelves",
+ description="Exotec's Skypod is a goods-to-person warehouse robot from Lille that drives along the floor, then climbs racks to fetch storage bins and deliver them to pickers.",
+ stats=[S("Top speed","4 m/s"),S("Payload","30 kg"),S("Climbing height","up to 14 m")],
+ facts=["Exotec was founded in 2015 and is headquartered in Lille, northern France.","Skypods climb the rack structure themselves, so the system can store goods vertically instead of sprawling across a floor.","Skypods are made in Lille."],
+ image=art("rover",30),
+ sources=[{"label":"Unitechnik: Skypod system from Exotec","url":"https://www.unitechnik.com/en/logistic-systems/technologies/skypod-system-from-exotec.html"},{"label":"Exotec: automated warehouse robots","url":"https://www.exotec.com/system/automated-warehouse-robots/"}])
+
+add(id="reachy-2",name="Reachy 2",maker="Pollen Robotics",country="France",flag="🇫🇷",year=2024,categories=["humanoid","research"],tier="Rare",
+ tagline="An open-source humanoid upper body for AI research",
+ description="Reachy 2 is a human-sized, wheeled humanoid upper body from Bordeaux-based Pollen Robotics, built for teleoperation, embodied-AI research and manipulation experiments.",
+ stats=[S("Height","136–166 cm","adjustable"),S("Weight","up to 50 kg"),S("Arm joints","7 DOF per arm"),S("Software","ROS 2 + Python SDK")],
+ facts=["Pollen Robotics describes Reachy 2's hardware and software as open source.","The original Reachy was shown at CES 2020.","Hugging Face announced its acquisition of Pollen Robotics in April 2025."],
+ image=art("humanoid",285),
+ sources=[{"label":"Pollen Robotics: Reachy 2","url":"https://www.pollen-robotics.com/reachy/"},{"label":"Hugging Face: acquisition announcement","url":"https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"}])
+
+# ---------- England ----------
+add(id="robothespian",name="RoboThespian",maker="Engineered Arts",region="England",**UK,year=2005,categories=["humanoid"],tier="Rare",
+ tagline="The Cornish actor-robot that hosts museums",
+ description="RoboThespian is a life-sized, interactive humanoid from Engineered Arts in Cornwall, built to perform, present and teach in museums, science centres and visitor attractions.",
+ stats=[S("Height","1.75 m (5′9″)"),S("Weight","33 kg","excluding base"),S("Axes of movement","30+"),S("Actuation","Air muscles + servos")],
+ facts=["Development began in January 2005, after Engineered Arts was commissioned for the Eden Project's Mechanical Theatre in Cornwall.","It was designed as a programmable robot actor, rather than a set of bespoke one-off figures."],
+ image=art("humanoid",45),
+ sources=[{"label":"Engineered Arts: RoboThespian","url":"https://engineeredarts.com/robot/robothespian/"},{"label":"New Atlas","url":"https://newatlas.com/robothespian-humanoid-robot/20481/"},{"label":"Engineered Arts wiki: RoboThespian technical spec","url":"https://wiki.engineeredarts.co.uk/RoboThespian_Technical_Spec"}])
+
+add(id="shadow-hand",name="Shadow Dexterous Hand",shortName="Shadow Hand",maker="Shadow Robot Company",region="England",**UK,year=2004,categories=["research"],tier="Epic",
+ tagline="A robot hand built to match a human's",
+ description="The Shadow Dexterous Hand is a tendon-driven, human-sized robot hand made in London. Research labs use it to study grasping, manipulation and learning from human demonstrations.",
+ stats=[S("Actuated joints","20","24 total movements"),S("Weight","≈4.3 kg","hand + forearm")],
+ facts=["Shadow Robot Company was founded in 1987 by robotics enthusiasts in north London.","The hand was first sold as a commercial product in 2004.","It is built to match the size and kinematics of a human hand, including a five-degree-of-freedom thumb."],
+ image=photo("shadowhand","50% 45%"),
+ sources=[{"label":"Shadow Robot: Dexterous Hand","url":"https://www.shadowrobot.com/dexterous-hand-series/"},{"label":"Origin of Bots: Shadow Robot","url":"https://www.originofbots.com/companies/models/shadow-robot-company"}])
+
+add(id="rosalind-franklin",name="Rosalind Franklin",maker="ESA / Airbus (Stevenage)",region="England",**UK,year=2028,categories=["space"],tier="Epic",
+ tagline="Europe's Mars rover, built in England, waiting to fly",
+ description="ESA's ExoMars rover is designed to drill up to 2 metres below the Martian surface in search of signs of past life. It was assembled in the UK and is planned to launch in 2028. The photo shows an earlier prototype.",
+ stats=[S("Mass","310 kg"),S("Drill depth","up to 2 m"),S("Launch","2028 (planned)","on a Falcon Heavy")],
+ facts=["ESA says the drill lets the rover search for life underground, away from the radiation that bathes the surface.","The rover is named after DNA pioneer Rosalind Franklin.","Airbus Defence and Space built the rover in Stevenage, England.","It has not launched yet: the card year is its planned launch year."],
+ image=photo("rosalind","50% 55%",note="An ExoMars prototype rover from 2009 – not the flight vehicle."),
+ sources=[{"label":"ESA: ExoMars factsheet","url":"https://www.esa.int/articles/exomars-factsheet"},{"label":"ESA: British-built rover gears up for Mars","url":"https://www.esa.int/articles/about-us/who-we-are/member-states/united-kingdom/british-built-rover-gears-up-for-mars"}])
+
+add(id="boaty",name="Boaty McBoatface",shortName="Boaty",maker="National Oceanography Centre",region="England",**UK,year=2016,categories=["polar","marine"],tier="Legendary",
+ tagline="The sub that inherited the internet's favourite name",
+ description="Boaty McBoatface is one of the UK National Oceanography Centre's Autosub Long Range underwater robots. In 2017 it flew through the deep Southern Ocean off Antarctica, measuring cold water spilling from the continent's seas.",
+ stats=[S("Length","3.62 m"),S("Weight","700 kg"),S("Depth rating","6,000 m"),S("Endurance","months-long missions","range of thousands of km")],
+ facts=["In March 2016 NERC asked the public to name its new polar research ship. #BoatyMcBoatface trended worldwide, so the ship became RRS Sir David Attenborough and one Autosub Long Range vehicle took the joke name.","In 2017 Boaty's DynOPO mission through the Orkney Passage tracked Antarctic Bottom Water and its turbulence.","A PNAS paper reports a 178 km track, flown about 91 m above the seabed over 75.4 hours.","NOC's stated aim for the Autosub fleet includes an under-ice crossing of the Arctic Ocean."],
+ image=art("sub",205),
+ sources=[{"label":"NOC: Autosub Long Range is Boaty McBoatface (Oct 2016)","url":"https://www.noc.ac.uk/news/nocs-autosub-long-range-boaty-mcboatface"},{"label":"PNAS (2019): abyssal boundary current mixing","url":"https://www.pnas.org/doi/full/10.1073/pnas.1904087116"}])
+
+# ---------- Scotland ----------
+add(id="freddy-ii",name="Freddy II",maker="University of Edinburgh",country="United Kingdom",region="Scotland",flag="🇬🇧",year=1973,categories=["research"],tier="Legendary",
+ tagline="An Edinburgh robot that assembled a toy boat by sight",
+ description="Freddy II was a pioneering hand-eye robot from the University of Edinburgh. Guided by a camera, it recognised wooden parts and assembled simple models such as a toy car or boat.",
+ stats=[S("Degrees of freedom","5"),S("Programming","POP-2")],
+ facts=["Freddy II was Edinburgh's 1973–76 robot, initiated and overseen by Donald Michie.","It could visually identify wooden parts and assemble a toy car or boat.","It appeared in the 1973 Lighthill debate on AI as an example of intelligent robotics.","The RAPT robot-programming language was later developed to describe assembly by geometric relationships."],
+ image=photo("freddy2","50% 45%",note="1973 photo, University of Edinburgh School of Informatics."),
+ sources=[{"label":"Edinburgh: Freddy robot project","url":"https://www.aiai.ed.ac.uk/project/freddy/"},{"label":"Wikipedia: Freddy II","url":W+"Freddy_II"},{"label":"National Museums Scotland: Freddy the Robot","url":"https://www.nms.ac.uk/discover-catalogue/freddy-the-robot"}])
+
+add(id="i-limb",name="i-limb",maker="Touch Bionics",country="United Kingdom",region="Scotland",flag="🇬🇧",year=2007,categories=["medical"],tier="Epic",
+ tagline="The first commercial prosthetic hand with five powered fingers",
+ description="Touch Bionics' i-limb hand came out of Scottish research. It gave amputees a myoelectric hand with five individually powered digits, replacing a simple claw with something that could grip in several ways.",
+ stats=[S("Powered digits","5","each individually driven"),S("Control","Myoelectric")],
+ facts=["It grew from research begun in 1963 at the Edinburgh Bioengineering Centre to help thalidomide-affected children; David Gow developed the powered-digit technology.","Touch Bionics of Mid Calder, Livingston launched the i-LIMB Hand in July 2007.","It won the Royal Academy of Engineering's MacRobert Award in 2008."],
+ image=art("hand",335),
+ sources=[{"label":"BBC News (2008): Bionic hand wins top tech prize","url":"http://news.bbc.co.uk/2/hi/science/nature/7443866.stm"},{"label":"The Telegraph: World's first commercial bionic hand","url":"https://www.telegraph.co.uk/news/science/science-news/3344056/Worlds-first-commercial-bionic-hand.html"}])
+
+# ---------- Ireland ----------
+add(id="violet",name="Violet",maker="Akara Robotics / Trinity College Dublin",country="Ireland",flag="🇮🇪",year=2020,categories=["medical"],tier="Rare",
+ tagline="An Irish UV-light robot built to disinfect hospital rooms",
+ description="Violet is an autonomous robot from Trinity College Dublin's team that sweeps ultraviolet-C light across surfaces to disinfect hospital rooms and equipment. It was announced in April 2020, during the COVID-19 pandemic.",
+ stats=[S("Disinfection","UV-C light"),S("Tested at","Midland Regional Hospital, Tullamore")],
+ facts=["The team was led by Dr Conor McGinn, who co-founded Akara Robotics.","It was tested in radiology rooms at Midland Regional Hospital in Tullamore.","The same Trinity lab previously built Stevie, a social robot for older adults in care homes.","Ireland is thin on well-documented robots; Violet is the one this deck can verify."],
+ image=art("rover",140),
+ sources=[{"label":"Trinity College Dublin news","url":"https://www.tcd.ie/news_events/articles/2020/trinity-researchers-develop-robot-to-disinfect-hospitals/"},{"label":"Akara Robotics","url":"https://www.akara.ai/"}])
+
+# ---------- China ----------
+add(id="yutu-2",name="Yutu-2",maker="CNSA",country="China",flag="🇨🇳",year=2019,categories=["space"],tier="Legendary",
+ tagline="The first rover to roam the Moon's far side",
+ description="Yutu-2 rolled off Chang'e-4 in January 2019, becoming the first rover on the lunar far side, and has outlasted every rover that came before it.",
+ stats=[S("Mass","140 kg"),S("Size","1.5 × 1.0 × 1.0 m"),S("Wheels","6"),S("Landing","3 Jan 2019","Von Kármán crater")],
+ facts=["It beat the 321-day lunar record set by Lunokhod 1 on 20 Nov 2019.","Its payload includes a ground-penetrating radar, panoramic camera and visible/near-infrared spectrometer.","It goes dormant during each lunar night; per Wikipedia it was still operating in 2025."],
+ image=photo("yutu2","50% 50%"),
+ sources=[{"label":"Wikipedia: Yutu-2","url":W+"Yutu-2"},{"label":"Wikipedia: Chang'e 4","url":W+"Chang%27e_4"}])
+
+add(id="zhurong",name="Zhurong",maker="CNSA",country="China",flag="🇨🇳",year=2021,categories=["space"],tier="Legendary",
+ tagline="China's first Mars rover, a solar-powered six-wheeler",
+ description="Zhurong landed on Mars in May 2021 on the Tianwen-1 mission, making China the second nation to operate a rover there. It carried six instruments and was named in a public vote.",
+ stats=[S("Mass","240 kg"),S("Height","1.85 m"),S("Wheels","6"),S("Power","4 solar panels"),S("Instruments","6")],
+ facts=["Landed on 14 May 2021 in Utopia Planitia and rolled onto the surface on 22 May.","Its payload includes ground-penetrating radar, multispectral camera, magnetometer and a weather station.","It went into planned hibernation in May 2022 and did not wake up as expected.","The photo is its group selfie with the lander, taken by a deployable remote camera."],
+ image=photo("zhurong","50% 65%"),
+ sources=[{"label":"CNSA: Mars rover continues scientific mission","url":"https://www.cnsa.gov.cn/english/n6465652/n6465653/c6812390/content.html"},{"label":"Wikipedia: Zhurong (rover)","url":W+"Zhurong_(rover)"}])
+
+add(id="mavic-pro",name="Mavic Pro",maker="DJI",country="China",flag="🇨🇳",year=2016,categories=["drone","consumer"],tier="Epic",
+ tagline="The foldable drone that fit in a jacket pocket",
+ description="DJI's Mavic Pro made serious camera-drone flight portable. Its arms fold in, and it combines a stabilised 4K camera with obstacle sensing in a package that fits in a bag.",
+ stats=[S("Weight","734 g"),S("Folded size","83 × 83 × 198 mm"),S("Flight time","27 min"),S("Top speed","65 km/h"),S("Camera","12 MP, 4K video")],
+ facts=["It launched at US$999 with a controller, or US$749 without one.","DJI listed a transmission range of up to 7 km with OcuSync.","It uses a FlightAutonomy obstacle-avoidance system."],
+ image=photo("mavicpro","50% 50%"),
+ sources=[{"label":"DJI press release","url":"https://www.prnewswire.com/news-releases/dji-revolutionizes-personal-flight-with-new-mavic-pro-drone-300334942.html"},{"label":"WIRED","url":"https://www.wired.com/2016/09/dji-mavic-pro/"}])
+
+add(id="cyberone",name="CyberOne",maker="Xiaomi",country="China",flag="🇨🇳",year=2022,categories=["humanoid"],tier="Rare",
+ tagline="Xiaomi's first humanoid, shown in August 2022",
+ description="CyberOne is a full-size humanoid from Xiaomi, revealed in Beijing in August 2022. The company positioned it as a research platform and a symbol of its in-house robotics ambitions.",
+ stats=[S("Height","177 cm"),S("Weight","52 kg"),S("Degrees of freedom","21"),S("Walking speed","up to 3.6 km/h")],
+ facts=["Xiaomi unveiled it in August 2022.","It has a curved OLED display, 3D vision and environmental-sound recognition.","IEEE Spectrum noted at the time that Xiaomi did not name a specific practical application."],
+ image=art("humanoid",25),
+ sources=[{"label":"IEEE Spectrum","url":"https://spectrum.ieee.org/humanoid-robot-xiaomi-cyberone"}])
+
+add(id="fourier-gr1",name="GR-1",maker="Fourier Intelligence",country="China",flag="🇨🇳",year=2023,categories=["humanoid"],tier="Rare",
+ tagline="A Shanghai humanoid from a rehabilitation-robot company",
+ description="GR-1 is a general-purpose humanoid from Shanghai's Fourier, a company that began with rehabilitation robots and exoskeletons.",
+ stats=[S("Height","1.65 m"),S("Weight","55 kg"),S("Walking speed","5 km/h"),S("Carrying load","50 kg"),S("Hands","11 DOF")],
+ facts=["Fourier was founded in 2015 and built its actuators for rehabilitation robots first.","Fourier announced GR-1 at the 2023 World Artificial Intelligence Conference.","Published sources disagree on its total degrees of freedom (40 versus 44) and peak joint torque, so those are left blank."],
+ image=art("humanoid",200),
+ sources=[{"label":"Yicai Global: WAIC 2023 debut","url":"https://www.yicaiglobal.com/news/20230706-04-chinas-fourier-intelligence-debuts-general-purpose-humanoid-robot-at-world-ai-conference"},{"label":"The Robot Report","url":"https://www.therobotreport.com/fourier-intelligence-launches-production-version-of-gr-1-humanoid-robot/"}])
+
+# ---------- Taiwan ----------
+add(id="techman-tm5",name="TM5",maker="Techman Robot",country="Taiwan",flag="🇹🇼",year=2016,categories=["industrial"],tier="Rare",
+ tagline="A cobot with a camera built into its wrist",
+ description="Techman Robot's TM5 is a collaborative robot arm with an integrated vision system, so it can see parts without extra cameras. Techman is a Taiwanese company and a subsidiary of Quanta.",
+ stats=[S("TM5-700 payload","6 kg"),S("TM5-700 reach","700 mm"),S("TM5-900 payload","4 kg"),S("TM5-900 reach","900 mm"),S("Repeatability","±0.05 mm")],
+ facts=["Techman Robot is based in Taiwan and is a subsidiary of Quanta.","The built-in vision system is the TM series' signature feature.","OMRON sells the same TM series under its own brand."],
+ image=art("arm",215),
+ sources=[{"label":"OMRON: TM series","url":"https://robotics.omron.com/products/collaborative-robots/tm-series/"},{"label":"Techman Robot","url":"https://www.tm-robot.com/en/"}])
+
+add(id="zenbo",name="Zenbo",maker="ASUS",country="Taiwan",flag="🇹🇼",year=2016,categories=["consumer"],tier="Rare",
+ tagline="ASUS's friendly rolling home companion",
+ description="Zenbo is a wheeled home robot from ASUS, with a touchscreen face, voice control and an Android brain. It was aimed at families, with help for older people and children.",
+ stats=[S("Size","37 × 37 × 62 cm"),S("Weight","10 kg"),S("Screen","10.1 in touchscreen"),S("Battery","95 Wh"),S("Announced price","US$599")],
+ facts=["ASUS chairman Jonney Shih unveiled Zenbo at Computex 2016 in Taipei.","It targets voice assistance, entertainment, elder monitoring and smart-home control."],
+ image=art("pod",330),
+ sources=[{"label":"ASUS press room","url":"https://press.asus.com/news/press-releases/84"},{"label":"PCWorld","url":"https://www.pcworld.com/article/415014/asus-unveils-zenbo-a-cute-robot-for-the-home-priced-at-599.html"}])
+
+# ---------- Russia ----------
+add(id="fedor",name="FEDOR (Skybot F-850)",shortName="FEDOR",maker="NPO Android Technika / Fund for Advanced Studies",country="Russia",flag="🇷🇺",year=2017,categories=["humanoid","space"],tier="Epic",
+ tagline="The Russian humanoid that flew to the ISS",
+ description="FEDOR, called Skybot F-850 on its spaceflight, is a Russian humanoid designed to mimic an operator's movements. In August 2019 it rode a Soyuz to the International Space Station as the only passenger.",
+ stats=[S("Height","≈1.8 m"),S("Flight","22 Aug – 6 Sept 2019")],
+ facts=["It launched on 22 Aug 2019 on an uncrewed Soyuz MS-14, reached the ISS on 26 Aug after an aborted first docking, and returned on 6 Sept 2019.","FEDOR stands for Final Experimental Demonstration Object Research.","Operators control it by wearing exoskeleton-like gear and VR equipment.","Published sources disagree on its weight, so it is left blank."],
+ image=art("humanoid",350),
+ sources=[{"label":"Spaceflight Now: Soyuz MS-14 docking","url":"https://spaceflightnow.com/2019/08/27/second-times-the-charm-for-soyuz-docking/"},{"label":"Spaceflight Now: landing (6 Sept 2019)","url":"https://spaceflightnow.com/2019/09/06/soyuz-spacecraft-humanoid-robot-return-to-earth-after-16-day-test-flight/"},{"label":"Wikipedia: FEDOR (robot)","url":W+"FEDOR_(robot)"}])
+
+add(id="lunokhod-1",name="Lunokhod 1",maker="Lavochkin / USSR",country="Russia",flag="🇷🇺",year=1970,categories=["space"],tier="Mythic",
+ tagline="The first rover to drive on another world",
+ description="A remote-driven Soviet lunar rover that landed in Mare Imbrium aboard Luna 17 in November 1970. Crews on Earth steered it across the Moon for months, far beyond its planned life. The photo shows a museum mock-up.",
+ stats=[S("Mass","840 kg"),S("Size","1.7 × 1.6 × 1.35 m","L × W × H"),S("Wheels","8"),S("Distance","10.54 km"),S("Operated","321 Earth days","11 lunar days")],
+ facts=["Landed on 17 Nov 1970 after Luna 17 launched on 10 Nov.","It was designed to work for three lunar days and ran for eleven.","Its 321-day record stood until Yutu-2 beat it in November 2019.","It carried a French-supplied laser reflector."],
+ image=photo("lunokhod1","50% 55%",note="Mock-up of Lunokhod 1 – not the flight vehicle."),
+ sources=[{"label":"Wikipedia: Lunokhod 1","url":W+"Lunokhod_1"},{"label":"NASA NSSDCA: Lunokhod 1","url":"https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-095A"}])
+
+add(id="lunokhod-2",name="Lunokhod 2",maker="Lavochkin / USSR",country="Russia",flag="🇷🇺",year=1973,categories=["space"],tier="Legendary",
+ tagline="The Soviet Moon rover that drove 39 km",
+ description="Lunokhod 2 landed on the Moon on 15 January 1973 aboard Luna 21 and operated for about four months, setting a long off-Earth driving record. The photo shows a full-scale mock-up.",
+ stats=[S("Distance","≈39 km","agreed final figure"),S("Operated","≈4 months"),S("Images","86 panoramas, 80,000+ TV pictures")],
+ facts=["Soviet estimates once gave 37 km from wheel rotations, later revised to 42.2 km; US and Russian teams agreed on about 39 km.","It held the off-Earth roving record until NASA's Opportunity passed it on 27 July 2014.","It ran on the lunar day and stopped to recharge its batteries from its solar panels."],
+ image=photo("lunokhod2","45% 50%",note="Full-scale 1:1 mock-up, per the photographer."),
+ sources=[{"label":"Wikipedia: Lunokhod 2","url":W+"Lunokhod_2"}])
+
+add(id="promobot",name="Promobot",maker="Promobot",country="Russia",flag="🇷🇺",year=2015,categories=["service"],tier="Rare",
+ tagline="A service robot from Perm for desks, lobbies and shops",
+ description="Promobot is a family of service robots from Perm, Russia. The V.4 is a wheeled, screen-faced robot made for guiding visitors, answering questions and handling simple transactions. The photo shows the earlier V.2.",
+ stats=[S("V.4 weight","up to 130 kg"),S("V.4 height","1,485–1,585 mm","adjustable up to 2,060 mm")],
+ facts=["Promobot was founded in 2015 in Perm.","Oleg Kivokurtsev is its co-founder.","The photo is a Promobot V.2 from 2015 shown in a Spanish museum."],
+ image=photo("promobot","50% 40%",note="Promobot V.2 (2015), an earlier model than the V.4 specs above."),
+ sources=[{"label":"Promobot: About us","url":"https://promo-bot.ai/about-us/"},{"label":"Promobot V.4 user manual","url":"https://promo-bot.ai/wp-content/uploads/2024/10/ENG-Rukovodstvo-polzovatelya-Promobot-V.4-07-10-2024.pdf"}])
+
+add(id="yandex-rover",name="Yandex Rover",maker="Yandex",country="Russia",flag="🇷🇺",year=2019,categories=["service"],tier="Rare",
+ tagline="Sidewalk delivery robots on Moscow streets",
+ description="Yandex Rover is a six-wheeled sidewalk courier from Moscow-based Yandex. It carries food and parcels short distances and combines lidar, cameras and radar to navigate. The photo is the third generation.",
+ stats=[S("R3 weight","70 kg","empty"),S("R3 top speed","8 km/h"),S("R3 sensors","64-beam lidar, 5 cameras, 2 radars, 9 ultrasonic sensors")],
+ facts=["Yandex began testing the robot in November 2019, around its Moscow headquarters.","The third generation (R3) is the version covered by these specs."],
+ image=photo("yandexrover","50% 55%"),
+ sources=[{"label":"Yandex on Habr: third-generation rover (in Russian)","url":"https://habr.com/ru/companies/yandex/articles/590997/"},{"label":"Yandex Autonomy: delivery robot","url":"https://autonomy.yandex.ru/products/robot"}])
+
+add(id="marker-ugv",name="Marker",maker="NPO Android Technika / Fund for Advanced Studies",country="Russia",flag="🇷🇺",year=2022,categories=["research"],tier="Rare",
+ tagline="A Russian research ground robot for group autonomy",
+ description="Marker is a Russian unmanned ground vehicle project built to study autonomous operation and coordination between robots. It has been demonstrated on both tracked and wheeled platforms.",
+ stats=[S("Weight","≈3 t"),S("Platforms built","2 tracked + 3 wheeled")],
+ facts=["RIA Novosti reported the project, by NPO Android Technika with the Fund for Advanced Studies, was completed in January 2022; its key result was autonomous group interaction between ground robots.","In October 2021 a wheeled version patrolled autonomously at the Vostochny Cosmodrome."],
+ image=art("rover",120),
+ sources=[{"label":"RIA Novosti (11 Jan 2022, in Russian)","url":"https://ria.ru/20220111/marker-1767278502.html"},{"label":"RIA Novosti: Vostochny trials (21 Oct 2021, in Russian)","url":"https://ria.ru/20211021/robot-1755545911.html"}])
+
+# ---------- Polar ----------
+add(id="icefin",name="Icefin",maker="Georgia Tech / Schmidt lab",country="United States",flag="🇺🇸",year=2020,categories=["polar","marine"],tier="Epic",
+ tagline="A torpedo-shaped robot that swam under Thwaites Glacier",
+ description="Icefin is a slim underwater robot designed to be lowered through boreholes in Antarctic ice. In January 2020 it entered the ocean beneath Thwaites Glacier and observed the ice base and seafloor.",
+ stats=[S("Width","24 cm","9.5 in"),S("Borehole","≈35 cm","14 in"),S("Thwaites hole depth","≈590 m")],
+ facts=["It was deployed through a borehole melted by a hot-water drill in January 2020.","A 2023 Nature paper used Icefin data to measure ocean conditions near Thwaites' grounding zone."],
+ image=art("sub",185),
+ sources=[{"label":"Nature (2023)","url":"https://www.nature.com/articles/s41586-022-05691-0"},{"label":"Cornell Schmidt lab: 2019 field season","url":"https://schmidt.astro.cornell.edu/category/2019-field/"}])
+
+add(id="nereid-ui",name="Nereid Under Ice",shortName="Nereid UI",maker="Woods Hole Oceanographic Institution",country="United States",flag="🇺🇸",year=2014,categories=["polar","marine"],tier="Epic",
+ tagline="A hybrid ROV that cruised beneath Arctic sea ice",
+ description="Nereid Under Ice is a hybrid remotely operated vehicle from Woods Hole. In 2014 it explored beneath moving Arctic sea ice, tethered to a ship by an extremely thin fibre-optic line.",
+ stats=[S("Tether","20 km","thin fibre-optic"),S("Dive range","800 m from ship","July 2014")],
+ facts=["In July 2014, aboard the research icebreaker Polarstern near the Gakkel Ridge, it completed four under-ice dives, travelling up to 800 m from the ship and surveying up to 3.7 km beneath moving sea ice.","The tether failed on three of the four dives, after which the vehicle was recovered acoustically.","It is both an ROV and a battery-powered autonomous vehicle."],
+ image=art("sub",215),
+ sources=[{"label":"WHOI: Nereid Under Ice news release","url":"https://www.whoi.edu/press-room/news-release/nereidui/"},{"label":"UNH CCOM: preliminary polar sea trials","url":"https://scholars.unh.edu/ccom/61"}])
+
+add(id="yeti",name="Yeti",maker="Dartmouth College / CRREL",country="United States",flag="🇺🇸",year=2013,categories=["polar"],tier="Rare",
+ tagline="A GPS-guided rover that scans Antarctic ice for crevasses",
+ description="Yeti is an autonomous, battery-powered rover that tows ground-penetrating radar across the polar ice sheet to find hidden crevasses ahead of traverse convoys. It was built by Dartmouth and the Army's Cold Regions Lab.",
+ stats=[S("Drive","Four-wheel, battery-powered"),S("Payload","Ground-penetrating radar")],
+ facts=["Yeti is a four-wheel-drive, GPS-waypoint-following rover developed by US Army CRREL and Dartmouth's Thayer School.","NSF reported in March 2013 that Yeti had been deployed on Greenland's Inland Traverse and the 1,031-mile South Pole Traverse from McMurdo Station.","Researchers said it was probably the first robot to successfully identify hazards hidden under thin snow cover in the field.","Its predecessor, the solar-powered Cool Robot, was first validated at Summit Camp, Greenland, in 2005."],
+ image=art("rover",195),
+ sources=[{"label":"Dartmouth Engineering: Yeti","url":"https://engineering.dartmouth.edu/news/yeti-helps-conquer-some-abominable-polar-hazards"},{"label":"US Army ERDC: Robotic rovers","url":"https://www.erdc.usace.army.mil/Media/Fact-Sheets/Fact-Sheet-Article-View/Article/476652/robotic-rovers/"},{"label":"Dartmouth: Cool Robot performance paper (ICRA 2006)","url":"https://crobots.engineering.dartmouth.edu/papers/Crobots_ICRA_2006.pdf"}])
 
 json.dump(R,open("../src/data/robots.json","w"),indent=1,ensure_ascii=False)
 print(len(R),"robots")
