@@ -1,0 +1,48 @@
+# RoboCodex — Robotics Encyclopedia Cards
+
+An installable PWA that presents real robots and robotics tech as collectible holographic cards.
+Vite + React + TypeScript, plain CSS, `vite-plugin-pwa` (offline after first load). No runtime network calls; every image and font is bundled.
+
+```bash
+npm install
+npm run dev        # local dev
+npm run build      # type-check + production build into dist/ (also generates the service worker)
+npm run preview    # serve dist/ on :4173
+```
+
+## Adding a card
+
+All content lives in **`src/data/robots.json`** (an array). Add an object:
+
+```jsonc
+{
+  "id": "my-robot",                // unique, used in the URL hash (#my-robot)
+  "name": "My Robot",
+  "shortName": "Robot",            // optional, shorter name for the compact grid card
+  "maker": "Maker Inc.",
+  "country": "United States", "flag": "🇺🇸",
+  "year": 2024,
+  "categories": ["humanoid"],      // humanoid | quadruped | industrial | space | surgical | drone | research | consumer
+  "tier": "Epic",                  // Common | Rare | Epic | Legendary | Mythic (flair / holo level)
+  "tagline": "One-line hook",
+  "description": "Two sentences.",
+  "stats": [{ "label": "Height", "value": "1.5 m", "note": "optional qualifier" }],   // only verified specs; leave out what you can't source
+  "facts": ["Notable fact."],
+  "image": { "type": "photo", "src": "art/my-robot.webp", "position": "50% 40%", "studio": false,
+             "credit": { "title": "File.jpg", "author": "…", "license": "CC BY 4.0", "licenseUrl": "…", "source": "https://commons.wikimedia.org/wiki/File:…" } },
+  // or a stylized fallback with no photo:  "image": { "type": "art", "kind": "humanoid" | "arm", "hue": 200 },
+  "sources": [{ "label": "Wikipedia", "url": "https://…" }]
+}
+```
+
+Put the image in `public/art/` (WebP, ≤1000px). Set `"studio": true` for photos with a white background (they get a light studio backdrop).
+Category names/icons are in `src/types.ts`. The grid/filters adapt automatically to whatever is in the JSON.
+
+## Content pipeline (optional)
+
+`research/build_data.py` is the authoring script that generated `robots.json` (stats were checked against NASA, manufacturer pages and Wikipedia); `research/imgs.py` downloads the Wikimedia Commons / NASA images and records their licenses.
+`scripts/make-icons.mjs` regenerates the PWA icons.
+
+## Image & data credits
+
+Photo credits, authors and licenses are shown on each card's detail view and stored in `robots.json`.

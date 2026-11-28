@@ -1,0 +1,191 @@
+import { useEffect, useRef, useState } from 'react'
+import type { Robot } from '../types'
+import { CATEGORY_ICONS, CATEGORY_LABELS } from '../types'
+import { useTilt } from '../hooks'
+import { CardFront } from './Card'
+
+export function Detail({
+  robot,
+  index,
+  onClose,
+  onPrev,
+  onNext,
+}: {
+  robot: Robot
+  index: number
+  onClose: () => void
+  onPrev: () => void
+  onNext: () => void
+}) {
+  const [flipped, setFlipped] = useState(false)
+  const { ref, handlers, style } = useTilt<HTMLDivElement>(10)
+  const sheet = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    setFlipped(false)
+    sheet.current?.scrollTo({ top: 0 })
+  }, [robot.id])
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+      if (e.key === 'ArrowLeft') onPrev()
+      if (e.key === 'ArrowRight') onNext()
+      if (e.key === 'f' || e.key === 'F') setFlipped((f) => !f)
+    }
+    window.addEventListener('keydown', onKey)
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      document.body.style.overflow = prev
+    }
+  }, [onClose, onPrev, onNext])
+
+  const credit = robot.image.type === 'photo' ? robot.image.credit : null
+  const note = robot.image.type === 'photo' ? robot.image.note : undefined
+
+  return (
+    <div className="overlay" role="dialog" aria-modal="true" aria-label={robot.name}>
+      <div className="backdrop" onClick={onClose} />
+      <div className={`sheet tier-${robot.tier.toLowerCase()}`} ref={sheet}>
+        <div className="sheet-bar">
+          <button className="icon-btn" onClick={onClose} aria-label="Close">
+            ✕
+          </button>
+          <div className="sheet-nav">
+            <button className="icon-btn" onClick={onPrev} aria-label="Previous card">
+              ‹
+            </button>
+            <button className="icon-btn" onClick={onNext} aria-label="Next card">
+              ›
+            </button>
+          </div>
+        </div>
+
+        <div className="sheet-body">
+          <div className="hero">
+            <div className="flip-wrap" ref={ref} style={style} {...handlers}>
+              <div
+                className={`flip${flipped ? ' flipped' : ''}`}
+                onClick={() => setFlipped((f) => !f)}
+                role="button"
+                tabIndex={0}
+                aria-label={flipped ? 'Flip card to front' : 'Flip card to see spec sheet'}
+                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), setFlipped((f) => !f))}
+              >
+                <div className={`card big tier-${robot.tier.toLowerCase()}`}>
+                  <div className="card-inner">
+                    <CardFront robot={robot} index={index} large />
+                    <div className="face back">
+                      <div className="frame">
+                        <header className="card-head">
+                          <span className="no">SPEC SHEET</span>
+                          <span className="tier-badge">
+                            <i className="gem" />
+                            {robot.tier}
+                          </span>
+                        </header>
+                        <h3 className="card-name">{robot.name}</h3>
+                        <dl className="spec-list">
+                          <div>
+                            <dt>Maker</dt>
+                            <dd>{robot.maker}</dd>
+                          </div>
+                          <div>
+                            <dt>Country</dt>
+                            <dd>
+                              {robot.flag} {robot.country}
+                            </dd>
+                          </div>
+                          <div>
+                            <dt>Year</dt>
+                            <dd>{robot.year}</dd>
+                          </div>
+                          {robot.stats.slice(0, 6).map((s) => (
+                            <div key={s.label}>
+                              <dt>{s.label}</dt>
+                              <dd>{s.value}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                        <div className="back-sigil">◈</div>
+                      </div>
+                      <span className="foil" aria-hidden />
+                      <span className="glare" aria-hidden />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button className="flip-hint" onClick={() => setFlipped((f) => !f)}>
+              ⟲ {flipped ? 'Show card' : 'Flip for spec sheet'}
+            </button>
+          </div>
+
+          <div className="info">
+            <p className="eyebrow">
+              {robot.flag} {robot.maker} · {robot.year}
+            </p>
+            <h2>{robot.name}</h2>
+            <p className="lead">{robot.tagline}</p>
+            <div className="chips">
+              {robot.categories.map((c) => (
+                <span key={c} className="chip static">
+                  {CATEGORY_ICONS[c]} {CATEGORY_LABELS[c]}
+                </span>
+              ))}
+              <span className="chip static tier-chip">{robot.tier}</span>
+            </div>
+            <p className="desc">{robot.description}</p>
+
+            <h4>Specs</h4>
+            <dl className="stat-grid">
+              {robot.stats.map((s) => (
+                <div key={s.label} className="stat">
+                  <dd>{s.value}</dd>
+                  <dt>
+                    {s.label}
+                    {s.note ? <em> · {s.note}</em> : null}
+                  </dt>
+                </div>
+              ))}
+            </dl>
+
+            <h4>Notable facts</h4>
+            <ul className="facts">
+              {robot.facts.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+
+            <h4>Sources</h4>
+            <ul className="sources">
+              {robot.sources.map((s) => (
+                <li key={s.url}>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer">
+                    {s.label} ↗
+                  </a>
+                </li>
+              ))}
+            </ul>
+
+            <p className="credit">
+              {credit ? (
+                <>
+                  Image{note ? ` (${note.toLowerCase()})` : ''}:{' '}
+                  <a href={credit.source} target="_blank" rel="noopener noreferrer">
+                    {credit.title}
+                  </a>{' '}
+                  by {credit.author}, {credit.licenseUrl ? <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a> : credit.license}, via Wikimedia Commons.
+                </>
+              ) : (
+                <>Illustration: original stylized artwork (no licensed photo bundled yet).</>
+              )}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
