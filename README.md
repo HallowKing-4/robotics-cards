@@ -46,3 +46,7 @@ Category names/icons are in `src/types.ts`. The grid/filters adapt automatically
 ## Image & data credits
 
 Photo credits, authors and licenses are shown on each card's detail view and stored in `robots.json`.
+
+## Bundled images
+
+Card photos, PWA icons and UI screenshots live in `scripts/bundled-binaries.json` (base64) so they can be committed as text. `npm run dev`, `npm run build`, or `npm run restore-art` writes them into `public/art/`, `public/icons/`, `public/apple-touch-icon.png`, and `docs/screenshots/`.

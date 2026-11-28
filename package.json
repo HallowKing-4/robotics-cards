@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "restore-art": "node scripts/restore-art.mjs",
+    "predev": "node scripts/restore-art.mjs",
+    "prebuild": "node scripts/restore-art.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
