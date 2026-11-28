@@ -316,3 +316,43 @@ button.face.front { z-index: 2; border: 0; padding: 0; width: 100%; height: 100%
   .flip .face.front, .flip.flipped .face.back { transform: none !important; -webkit-transform: none !important; }
   .flip .face.back, .flip.flipped .face.front { transform: none !important; -webkit-transform: none !important; }
 }
+
+/* ---------- Dimensions card: live WebGL tesseract ---------- */
+.tess-wrap, .tess-fallback { position: absolute; inset: 0; background: #03040a; }
+.tess-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.tess-canvas:active { cursor: grabbing; }
+.tess-label { position: absolute; pointer-events: none; font-family: var(--font-d); letter-spacing: 0.08em; text-transform: uppercase; border-radius: 99px; background: rgba(5, 8, 20, 0.62); border: 1px solid rgba(255, 255, 255, 0.14); white-space: nowrap; }
+.tess-label { left: 2cqw; top: 2cqw; padding: 0.7cqw 2.2cqw; font-size: 2.9cqw; font-weight: 700; color: #cfe4ff; }
+.tess-fallback p { position: absolute; left: 0; right: 0; bottom: 2cqw; margin: 0; text-align: center; font-size: 2.9cqw; color: #aeb7de; }
+.face.front.live .foil { opacity: calc(var(--foil-idle) * 0.35 + var(--o) * 0.2); }
+.face.front.live .glare { opacity: calc(var(--o) * 0.5); }
+.face.front.live .art { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 4cqw rgba(var(--glow), 0.5); }
+.flip-badge.as-button { pointer-events: auto; border: 0; cursor: pointer; bottom: 3cqw; z-index: 4; touch-action: manipulation; font: inherit; font-family: var(--font-d); font-size: max(11px, 3.2cqw); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #041018; background: var(--accent); padding: 1.2cqw 3.4cqw; border-radius: 99px; }
+.card:not(.big) .face.front.live .flip-badge { display: none; }
+.back-p { margin: 0 0 1.4cqw; font-size: max(12px, 3.5cqw); line-height: 1.4; color: #d4d9f3; }
+
+.tess-controls { width: min(86vw, 360px); box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 16px;
+  background: linear-gradient(180deg, rgba(20, 26, 54, 0.85), rgba(10, 13, 30, 0.9)); border: 1px solid var(--line); box-shadow: 0 0 30px rgba(120, 90, 255, 0.18); }
+.tc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tc-label { font-family: var(--font-d); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); min-width: 78px; }
+.tc-chip { min-height: 36px; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--line); background: rgba(20, 26, 54, 0.9); color: #dfe6ff; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; touch-action: manipulation; }
+.tc-chip.plane { padding: 6px 11px; font-family: var(--font-d); font-size: 12px; letter-spacing: 0.06em; }
+.tc-chip.on { background: var(--accent); color: #041018; border-color: transparent; box-shadow: 0 0 14px rgba(94, 231, 255, 0.45); }
+.tc-chip.w { border-color: rgba(255, 140, 220, 0.55); }
+.tc-chip.w.on { background: linear-gradient(90deg, #ff7ad9, #ffb86b); box-shadow: 0 0 14px rgba(255, 130, 200, 0.5); }
+.tc-counts { margin: 0; font-size: 13px; line-height: 1.35; color: #c4cbec; }
+.tc-counts b { color: #fff; font-family: var(--font-d); letter-spacing: 0.04em; }
+.tc-note { margin: -4px 0 0; font-size: 12px; color: var(--dim); line-height: 1.35; }
+.tc-speed { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 150px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
+.tc-speed input { flex: 1; min-width: 80px; accent-color: #7ee7ff; height: 32px; }
+.tc-matrix summary { cursor: pointer; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); padding: 4px 0; }
+.tc-matrix pre { margin: 6px 0 0; padding: 10px; border-radius: 10px; background: #05070f; border: 1px solid rgba(255, 255, 255, 0.08); color: #9ff0ff; font-size: 11.5px; line-height: 1.45; overflow-x: auto; font-family: ui-monospace, 'SF Mono', Menlo, monospace; white-space: pre; }
+.tess-mode { position: absolute; left: 50%; bottom: 2cqw; transform: translateX(-50%); z-index: 3; padding: 1.1cqw 3.2cqw; border-radius: 99px; border: 1px solid rgba(94, 231, 255, 0.55); background: rgba(5, 8, 20, 0.72); color: #bff4ff; font-family: var(--font-d); font-size: max(11px, 3cqw); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.tess-mode.w { border-color: rgba(255, 140, 220, 0.7); color: #ffd1f1; box-shadow: 0 0 14px rgba(255, 120, 210, 0.4); }
+.face.front.live .year-chip, .face.front.live .cat-chip { display: none; }
+/* GPU/CPU budget: the live WebGL card drops the always-repainting border + foil animations
+   (they force a repaint every frame on top of the canvas and heat the phone). */
+.card.live-card .face { animation: none; }
+.card.live-card .foil { animation: none; background-position: 40% 40%, 0 0; }
+/* While a card is open, freeze the animated page/grid layers underneath it (saves battery). */
+html.detail-open .cosmos::before, html.detail-open .cosmos::after, html.detail-open main.grid .face, html.detail-open main.grid .foil { animation-play-state: paused; }

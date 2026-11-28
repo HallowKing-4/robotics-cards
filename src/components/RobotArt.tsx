@@ -1,7 +1,9 @@
 import type { ArtImage } from '../types'
+import { TesseractStatic } from '../tesseract/TesseractStatic'
 
 // Stylized vector art used when no properly licensed photo is bundled.
 export function RobotArt({ art, id }: { art: ArtImage; id: string }) {
+  if (art.kind === 'tesseract') return <TesseractStatic id={id} />
   const h = art.hue
   const c1 = `hsl(${h} 95% 62%)`
   const c2 = `hsl(${(h + 40) % 360} 95% 70%)`

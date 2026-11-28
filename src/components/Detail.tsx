@@ -3,6 +3,9 @@ import type { Robot } from '../types'
 import { CATEGORY_ICONS, CATEGORY_LABELS } from '../types'
 import { useTilt } from '../hooks'
 import { CardFront } from './Card'
+import { TessController } from '../tesseract/controller'
+import { TesseractCanvas } from '../tesseract/TesseractCanvas'
+import { TesseractControls } from '../tesseract/TesseractControls'
 
 export function Detail({
   robot,
@@ -20,6 +23,8 @@ export function Detail({
   const [flipped, setFlipped] = useState(false)
   const { ref, handlers, style } = useTilt<HTMLDivElement>(10)
   const sheet = useRef<HTMLDivElement>(null)
+  const [ctl] = useState(() => new TessController())
+  const live = robot.special === 'dimensions'
 
   const toggleFlip = () => setFlipped((f) => !f)
 
@@ -38,9 +43,11 @@ export function Detail({
     window.addEventListener('keydown', onKey)
     const prev = document.body.style.overflow
     document.body.style.overflow = 'hidden'
+    document.documentElement.classList.add('detail-open')
     return () => {
       window.removeEventListener('keydown', onKey)
       document.body.style.overflow = prev
+      document.documentElement.classList.remove('detail-open')
     }
   }, [onClose, onPrev, onNext])
 
@@ -69,9 +76,15 @@ export function Detail({
           <div className="hero">
             <div className="flip-wrap" ref={ref} style={style} {...handlers}>
               <div className={`flip${flipped ? ' flipped' : ''}`}>
-                <div className={`card big tier-${robot.tier.toLowerCase()}`}>
+                <div className={`card big tier-${robot.tier.toLowerCase()}${live ? ' live-card' : ''}`}>
                   <div className="card-inner">
-                    <CardFront robot={robot} index={index} large onFlip={toggleFlip} />
+                    <CardFront
+                      robot={robot}
+                      index={index}
+                      large
+                      onFlip={toggleFlip}
+                      liveArt={live ? <TesseractCanvas ctl={ctl} active={!flipped} /> : undefined}
+                    />
                     <div className="face back">
                       <div className="frame">
                         <header className="card-head">
@@ -108,6 +121,12 @@ export function Detail({
                             </div>
                           ))}
                         </dl>
+                        {robot.sections?.map((sec) => (
+                          <div key={sec.title}>
+                            <h4 className="back-h">{sec.title}</h4>
+                            <p className="back-p">{sec.body}</p>
+                          </div>
+                        ))}
                         {robot.facts.length > 0 && (
                           <>
                             <h4 className="back-h">Facts</h4>
@@ -144,6 +163,8 @@ export function Detail({
                                 credit.license
                               )}
                             </>
+                          ) : live ? (
+                            <>Live render: original WebGL code. All 4D math is computed in float64.</>
                           ) : (
                             <>Illustration: original stylized artwork.</>
                           )}
@@ -157,8 +178,9 @@ export function Detail({
               </div>
             </div>
             <button type="button" className="flip-hint" onClick={toggleFlip} aria-pressed={flipped}>
-              {flipped ? 'Show front of card' : 'Flip for specs, facts & sources'}
+              {flipped ? 'Show front of card' : live ? 'Flip for the explanation' : 'Flip for specs, facts & sources'}
             </button>
+            {live && <TesseractControls ctl={ctl} />}
           </div>
 
           <div className="info">
@@ -189,6 +211,13 @@ export function Detail({
                 </div>
               ))}
             </dl>
+
+            {robot.sections?.map((sec) => (
+              <div key={sec.title}>
+                <h4>{sec.title}</h4>
+                <p className="desc">{sec.body}</p>
+              </div>
+            ))}
 
             <h4>Notable facts</h4>
             <ul className="facts">

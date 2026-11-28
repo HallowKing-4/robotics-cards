@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { Robot } from '../types'
 import { CATEGORY_ICONS, CATEGORY_LABELS } from '../types'
 import { useTilt } from '../hooks'
@@ -38,19 +39,23 @@ export function CardFront({
   index,
   large = false,
   onFlip,
+  liveArt,
 }: {
   robot: Robot
   index: number
   large?: boolean
   onFlip?: () => void
+  /** interactive art (e.g. the WebGL tesseract) shown instead of the static image */
+  liveArt?: ReactNode
 }) {
   const cat = robot.categories[0]
   const topStats = robot.stats.slice(0, large ? 3 : 2)
-  const Root = onFlip ? 'button' : 'div'
+  // A live canvas needs its own touches (drag to rotate), so the face is not one big flip button then.
+  const Root = onFlip && !liveArt ? 'button' : 'div'
   return (
     <Root
-      className="face front"
-      {...(onFlip
+      className={`face front${liveArt ? ' live' : ''}`}
+      {...(onFlip && !liveArt
         ? { type: 'button' as const, onClick: onFlip, 'aria-label': 'Flip card to see spec sheet' }
         : {})}
     >
@@ -64,8 +69,8 @@ export function CardFront({
         </header>
         <h3 className="card-name">{large ? robot.name : (robot.shortName ?? robot.name)}</h3>
         <div className={`art${robot.image.type === 'photo' && robot.image.studio ? ' art-studio' : ''}`}>
-          <CardArt robot={robot} />
-          <span className="art-fade" />
+          {liveArt ?? <CardArt robot={robot} />}
+          {!liveArt && <span className="art-fade" />}
           <span className="year-chip">{robot.year}</span>
           <span className="cat-chip">
             {CATEGORY_ICONS[cat]} {CATEGORY_LABELS[cat]}
@@ -87,7 +92,12 @@ export function CardFront({
         </footer>
       </div>
       <Shine />
-      {onFlip ? <span className="flip-badge">Tap to flip</span> : null}
+      {onFlip && !liveArt ? <span className="flip-badge">Tap to flip</span> : null}
+      {onFlip && liveArt ? (
+        <button type="button" className="flip-badge as-button" onClick={onFlip}>
+          Flip ⟲ explain
+        </button>
+      ) : null}
     </Root>
   )
 }
