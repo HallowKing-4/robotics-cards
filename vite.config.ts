@@ -7,6 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      // Bump cacheId so installed home-screen PWAs drop the old precache.
       includeAssets: ['apple-touch-icon.png', 'favicon.svg'],
       manifest: {
         name: 'RoboCodex: Robotics Encyclopedia Cards',
@@ -30,6 +31,9 @@ export default defineConfig({
         navigateFallback: '/index.html',
         cleanupOutdatedCaches: true,
         globIgnores: ['**/vercel.json'],
+        cacheId: 'robocodex-v2',
+        skipWaiting: true,
+        clientsClaim: true,
       },
     }),
   ],
