@@ -21,6 +21,8 @@ export function Detail({
   const { ref, handlers, style } = useTilt<HTMLDivElement>(10)
   const sheet = useRef<HTMLDivElement>(null)
 
+  const toggleFlip = () => setFlipped((f) => !f)
+
   useEffect(() => {
     setFlipped(false)
     sheet.current?.scrollTo({ top: 0 })
@@ -50,14 +52,14 @@ export function Detail({
       <div className="backdrop" onClick={onClose} />
       <div className={`sheet tier-${robot.tier.toLowerCase()}`} ref={sheet}>
         <div className="sheet-bar">
-          <button className="icon-btn" onClick={onClose} aria-label="Close">
+          <button type="button" className="icon-btn" onClick={onClose} aria-label="Close">
             ✕
           </button>
           <div className="sheet-nav">
-            <button className="icon-btn" onClick={onPrev} aria-label="Previous card">
+            <button type="button" className="icon-btn" onClick={onPrev} aria-label="Previous card">
               ‹
             </button>
-            <button className="icon-btn" onClick={onNext} aria-label="Next card">
+            <button type="button" className="icon-btn" onClick={onNext} aria-label="Next card">
               ›
             </button>
           </div>
@@ -66,27 +68,21 @@ export function Detail({
         <div className="sheet-body">
           <div className="hero">
             <div className="flip-wrap" ref={ref} style={style} {...handlers}>
-              <div
-                className={`flip${flipped ? ' flipped' : ''}`}
-                onClick={() => setFlipped((f) => !f)}
-                role="button"
-                tabIndex={0}
-                aria-label={flipped ? 'Flip card to front' : 'Flip card to see spec sheet'}
-                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), setFlipped((f) => !f))}
-              >
+              <div className={`flip${flipped ? ' flipped' : ''}`}>
                 <div className={`card big tier-${robot.tier.toLowerCase()}`}>
                   <div className="card-inner">
-                    <CardFront robot={robot} index={index} large />
+                    <CardFront robot={robot} index={index} large onFlip={toggleFlip} />
                     <div className="face back">
                       <div className="frame">
                         <header className="card-head">
-                          <span className="no">SPEC SHEET</span>
+                          <span className="no">Spec sheet</span>
                           <span className="tier-badge">
                             <i className="gem" />
                             {robot.tier}
                           </span>
                         </header>
-                        <h3 className="card-name">{robot.name}</h3>
+                        <h3 className="card-name back-name">{robot.name}</h3>
+                        <p className="back-lead">{robot.tagline}</p>
                         <dl className="spec-list">
                           <div>
                             <dt>Maker</dt>
@@ -102,14 +98,56 @@ export function Detail({
                             <dt>Year</dt>
                             <dd>{robot.year}</dd>
                           </div>
-                          {robot.stats.slice(0, 6).map((s) => (
+                          {robot.stats.map((s) => (
                             <div key={s.label}>
-                              <dt>{s.label}</dt>
+                              <dt>
+                                {s.label}
+                                {s.note ? <em> · {s.note}</em> : null}
+                              </dt>
                               <dd>{s.value}</dd>
                             </div>
                           ))}
                         </dl>
-                        <div className="back-sigil">◈</div>
+                        {robot.facts.length > 0 && (
+                          <>
+                            <h4 className="back-h">Facts</h4>
+                            <ul className="back-facts">
+                              {robot.facts.map((f) => (
+                                <li key={f}>{f}</li>
+                              ))}
+                            </ul>
+                          </>
+                        )}
+                        <h4 className="back-h">Sources</h4>
+                        <ul className="back-sources">
+                          {robot.sources.map((s) => (
+                            <li key={s.url}>
+                              <a href={s.url} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>
+                                {s.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                        <p className="back-credit">
+                          {credit ? (
+                            <>
+                              Image{note ? ` (${note.toLowerCase()})` : ''}:{' '}
+                              <a href={credit.source} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>
+                                {credit.title}
+                              </a>{' '}
+                              · {credit.author} ·{' '}
+                              {credit.licenseUrl ? (
+                                <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>
+                                  {credit.license}
+                                </a>
+                              ) : (
+                                credit.license
+                              )}
+                            </>
+                          ) : (
+                            <>Illustration: original stylized artwork.</>
+                          )}
+                        </p>
                       </div>
                       <span className="foil" aria-hidden />
                       <span className="glare" aria-hidden />
@@ -118,8 +156,8 @@ export function Detail({
                 </div>
               </div>
             </div>
-            <button className="flip-hint" onClick={() => setFlipped((f) => !f)}>
-              ⟲ {flipped ? 'Show card' : 'Flip for spec sheet'}
+            <button type="button" className="flip-hint" onClick={toggleFlip} aria-pressed={flipped}>
+              {flipped ? 'Show front of card' : 'Flip for specs, facts & sources'}
             </button>
           </div>
 

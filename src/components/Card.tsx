@@ -33,11 +33,27 @@ function Shine() {
   )
 }
 
-export function CardFront({ robot, index, large = false }: { robot: Robot; index: number; large?: boolean }) {
+export function CardFront({
+  robot,
+  index,
+  large = false,
+  onFlip,
+}: {
+  robot: Robot
+  index: number
+  large?: boolean
+  onFlip?: () => void
+}) {
   const cat = robot.categories[0]
   const topStats = robot.stats.slice(0, large ? 3 : 2)
+  const Root = onFlip ? 'button' : 'div'
   return (
-    <div className="face front">
+    <Root
+      className="face front"
+      {...(onFlip
+        ? { type: 'button' as const, onClick: onFlip, 'aria-label': 'Flip card to see spec sheet' }
+        : {})}
+    >
       <div className="frame">
         <header className="card-head">
           <span className="no">No.{String(index + 1).padStart(3, '0')}</span>
@@ -71,7 +87,8 @@ export function CardFront({ robot, index, large = false }: { robot: Robot; index
         </footer>
       </div>
       <Shine />
-    </div>
+      {onFlip ? <span className="flip-badge">Tap to flip</span> : null}
+    </Root>
   )
 }
 
