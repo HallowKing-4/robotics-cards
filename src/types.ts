@@ -24,7 +24,7 @@ export interface PhotoImage {
 
 export interface ArtImage {
   type: 'art'
-  kind: 'humanoid' | 'arm'
+  kind: 'humanoid' | 'arm' | 'implement' | 'pod'
   hue: number
 }
 
@@ -57,6 +57,8 @@ export const CATEGORY_LABELS: Record<string, string> = {
   drone: 'Drone',
   research: 'Research',
   consumer: 'Consumer',
+  agricultural: 'Agricultural',
+  mobility: 'Mobility',
 }
 
 export const CATEGORY_ICONS: Record<string, string> = {
@@ -68,4 +70,6 @@ export const CATEGORY_ICONS: Record<string, string> = {
   drone: '🚁',
   research: '🔬',
   consumer: '🏠',
+  agricultural: '🌾',
+  mobility: '🛺',
 }

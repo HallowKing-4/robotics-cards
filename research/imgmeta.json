@@ -286,5 +286,29 @@
   "alpha": false,
   "outw": 1000,
   "outh": 666
+ },
+ "cassie": {
+  "title": "Cassie the robot 02.jpg",
+  "author": "Oregon State University",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cassie_the_robot_02.jpg",
+  "w": 1380,
+  "h": 1268,
+  "alpha": false,
+  "outw": 1000,
+  "outh": 919
+ },
+ "scaneagle": {
+  "title": "ScanEagle UAV catapult launcher 2005-04-16.jpg",
+  "author": "Gunnery Sergeant Shannon Arledge of the 2nd Marine Aircraft Wing",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:ScanEagle_UAV_catapult_launcher_2005-04-16.jpg",
+  "w": 3008,
+  "h": 1960,
+  "alpha": false,
+  "outw": 1000,
+  "outh": 652
  }
 }

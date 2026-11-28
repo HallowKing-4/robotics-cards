@@ -31,6 +31,8 @@ M={
 "pepper":"SoftBank pepper.JPG",
 "nao":"NAO Robot .jpg",
 "anymal":"ANYbotics robot dog ANYmal.jpg",
+"cassie":"Cassie the robot 02.jpg",
+"scaneagle":"ScanEagle UAV catapult launcher 2005-04-16.jpg",
 }
 out={}
 for k,f in M.items():

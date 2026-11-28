@@ -22,7 +22,7 @@ All content lives in **`src/data/robots.json`** (an array). Add an object:
   "maker": "Maker Inc.",
   "country": "United States", "flag": "🇺🇸",
   "year": 2024,
-  "categories": ["humanoid"],      // humanoid | quadruped | industrial | space | surgical | drone | research | consumer
+  "categories": ["humanoid"],      // humanoid | quadruped | industrial | space | surgical | drone | research | consumer | agricultural | mobility
   "tier": "Epic",                  // Common | Rare | Epic | Legendary | Mythic (flair / holo level)
   "tagline": "One-line hook",
   "description": "Two sentences.",
@@ -30,7 +30,7 @@ All content lives in **`src/data/robots.json`** (an array). Add an object:
   "facts": ["Notable fact."],
   "image": { "type": "photo", "src": "art/my-robot.webp", "position": "50% 40%", "studio": false,
              "credit": { "title": "File.jpg", "author": "…", "license": "CC BY 4.0", "licenseUrl": "…", "source": "https://commons.wikimedia.org/wiki/File:…" } },
-  // or a stylized fallback with no photo:  "image": { "type": "art", "kind": "humanoid" | "arm", "hue": 200 },
+  // or a stylized fallback with no photo:  "image": { "type": "art", "kind": "humanoid" | "arm" | "implement" | "pod", "hue": 200 },
   "sources": [{ "label": "Wikipedia", "url": "https://…" }]
 }
 ```
