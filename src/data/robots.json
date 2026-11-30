@@ -10,8 +10,8 @@
    "industrial"
   ],
   "tier": "Mythic",
-  "tagline": "The first industrial robot",
-  "description": "A hydraulic, programmable arm installed in 1961 on a General Motors line in Ewing Township, New Jersey. It moved hot die castings and welded them onto car bodies, dangerous work for people.",
+  "tagline": "The arm that clocked in at General Motors in 1961",
+  "description": "On a General Motors line in Ewing Township, New Jersey, a 4,000-pound hydraulic arm quietly changed manufacturing in 1961. Unimate lifted red-hot die castings and welded them onto car bodies, work that burned and endangered people. It was the first industrial robot, and it was taught rather than coded: you moved its gripper by hand while it recorded positions on a magnetic drum.",
   "stats": [
    {
     "label": "Weight",
@@ -72,8 +72,8 @@
    "research"
   ],
   "tier": "Mythic",
-  "tagline": "The first mobile robot that reasoned about its own actions",
-  "description": "Shakey could break a command into steps and plan how to carry it out, merging logical reasoning with physical action. Built at SRI's Artificial Intelligence Center, it shaped decades of AI and robotics research.",
+  "tagline": "A wobbling robot that thought before it moved",
+  "description": "Shakey, built at SRI in the 1960s, was the first mobile robot to break a command into steps and plan how to carry it out, merging logical reasoning with physical action. A TV camera and bump detectors fed an off-board computer, and the whole machine shook so much it earned its name. The ideas it birthed, from A* search to STRIPS planning, still run inside modern AI and navigation.",
   "stats": [
    {
     "label": "Height",
@@ -133,8 +133,8 @@
    "space"
   ],
   "tier": "Legendary",
-  "tagline": "The Space Shuttle's iconic robotic arm",
-  "description": "Canada's Shuttle Remote Manipulator System deployed, maneuvered and captured payloads from the orbiter's bay. It first flew on STS-2 in 1981 and served for three decades.",
+  "tagline": "Canada's 15-metre arm, reaching out of the Shuttle's cargo bay",
+  "description": "From the Space Shuttle's payload bay, Canada's arm deployed, maneuvered and captured payloads for three decades, from its debut on STS-2 in 1981 to its retirement in July 2011 after STS-135. After the Columbia disaster it was paired with the Orbiter Boom Sensor System to inspect the shuttle's heat shield.",
   "stats": [
    {
     "label": "Length",
@@ -194,8 +194,8 @@
    "space"
   ],
   "tier": "Legendary",
-  "tagline": "The first wheeled vehicle to operate on Mars",
-  "description": "A small six-wheeled rover that rolled off the Mars Pathfinder lander in July 1997 and proved wheeled exploration of another planet was possible.",
+  "tagline": "A 10.6-kg pioneer that proved wheels work on Mars",
+  "description": "On 4 July 1997 a small six-wheeled rover rolled off the Mars Pathfinder lander in Ares Vallis and proved that wheeled exploration of another planet was possible. It was planned for 7 sols and lasted 83, never straying far from the lander that relayed its messages to Earth.",
   "stats": [
    {
     "label": "Size",
@@ -260,7 +260,7 @@
   ],
   "tier": "Epic",
   "tagline": "Designed for 90 sols. Lasted 14 years.",
-  "description": "One of two Mars Exploration Rovers, Opportunity landed in Meridiani Planum in January 2004 and kept driving for more than 14 years, far past its plan.",
+  "description": "Opportunity landed in Meridiani Planum on 25 January 2004 and simply refused to quit: 5,111 sols, 45 kilometres of driving, the Heat Shield Rock meteorite, and Victoria crater along the way. It lived 57 times its design life, and went silent on 10 June 2018, in the middle of a planet-wide dust storm.",
   "stats": [
    {
     "label": "Mass",
@@ -324,12 +324,17 @@
    "space"
   ],
   "tier": "Legendary",
-  "tagline": "A nuclear-powered science lab on six wheels",
-  "description": "The car-sized rover of NASA's Mars Science Laboratory landed in Gale crater and has been climbing Mount Sharp for over a decade, well past its two-year primary mission.",
+  "tagline": "A nuclear-powered science lab the size of a car",
+  "description": "After a journey of about 560 million kilometres, Curiosity touched down in Gale crater less than 2.4 km from the centre of its target, and has been climbing Mount Sharp for over a decade, far past its two-year primary mission.",
   "stats": [
    {
     "label": "Mass",
     "value": "899 kg"
+   },
+   {
+    "label": "Cost",
+    "value": "$3.2 billion",
+    "note": "life-cycle cost, 2020 dollars"
    },
    {
     "label": "Size",
@@ -376,7 +381,8 @@
     "label": "NASA Mars Science Laboratory",
     "url": "https://science.nasa.gov/mission/msl-curiosity/"
    }
-  ]
+  ],
+  "costUsd": 3200000000
  },
  {
   "id": "perseverance",
@@ -390,11 +396,16 @@
   ],
   "tier": "Legendary",
   "tagline": "Collecting the first samples meant for return from Mars",
-  "description": "Perseverance explores Jezero Crater, a former lake delta, drilling and sealing rock cores in tubes that could one day be brought to Earth.",
+  "description": "Perseverance is working through the ancient delta of Jezero Crater, a former lake, drilling rock cores and sealing them in tubes for a possible trip to Earth. Its MOXIE experiment made 122 grams of oxygen from Martian carbon dioxide, and in July 2024 it found Cheyava Falls, a rock with a possible biosignature.",
   "stats": [
    {
     "label": "Mass",
     "value": "1,025 kg"
+   },
+   {
+    "label": "Cost",
+    "value": "≈$2.75 billion",
+    "note": "NASA's planned investment over 11 years"
    },
    {
     "label": "Length",
@@ -449,7 +460,8 @@
     "label": "NASA: Rover components",
     "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/"
    }
-  ]
+  ],
+  "costUsd": 2750000000
  },
  {
   "id": "ingenuity",
@@ -464,11 +476,16 @@
   ],
   "tier": "Mythic",
   "tagline": "First powered, controlled flight on another planet",
-  "description": "A 1.8 kg technology demonstrator that flew on Mars on 19 April 2021. Planned for five flights, it completed 72 over nearly three years.",
+  "description": "On 19 April 2021 a 1.8-kilogram helicopter lifted off Mars, where the air is about one hundredth as dense as Earth's, like flying at roughly 27,000 m here. Ingenuity was planned for five flights and completed 72, until its rotor blades broke on landing from flight 72 on 18 January 2024.",
   "stats": [
    {
     "label": "Mass",
     "value": "1.8 kg"
+   },
+   {
+    "label": "Cost",
+    "value": "≈$80 million",
+    "note": "to build; ≈$5M to operate"
    },
    {
     "label": "Rotor diameter",
@@ -515,7 +532,8 @@
     "label": "NASA Ingenuity",
     "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
    }
-  ]
+  ],
+  "costUsd": 80000000
  },
  {
   "id": "robonaut2",
@@ -594,8 +612,8 @@
    "research"
   ],
   "tier": "Epic",
-  "tagline": "NASA's disaster-response humanoid",
-  "description": "Valkyrie was built for the DARPA Robotics Challenge and as a step toward humanoid helpers for future space missions.",
+  "tagline": "NASA's disaster-response humanoid, aimed at future space helpers",
+  "description": "NASA built Valkyrie for the DARPA Robotics Challenge and as a step toward humanoid helpers on future space missions. Design began in October 2012, and the first prototype was finished in July 2013; at the December 2013 Trials it scored no points, which NASA blamed on a network problem.",
   "stats": [
    {
     "label": "Height",
@@ -647,7 +665,7 @@
   ],
   "tier": "Legendary",
   "tagline": "The humanoid that taught the world to love robots",
-  "description": "Honda's Advanced Step in Innovative Mobility grew from a decade of walking research. It walked, ran, climbed stairs and toured the world for 22 years.",
+  "description": "Honda's ASIMO grew from a decade of walking research, was unveiled in October 2000, and then spent 22 years walking, running, climbing stairs and touring the world. Honda retired it in 2022 to focus on avatar-style robotics, reusing its technology in other projects.",
   "stats": [
    {
     "label": "Height",
@@ -712,7 +730,7 @@
   ],
   "tier": "Epic",
   "tagline": "The robot dog that became a design icon",
-  "description": "Sony's AIBO was the first mass-market entertainment robot pet. The first model sold out in minutes, and the line returned in 2018 with a new generation.",
+  "description": "AIBO, short for Artificial Intelligence roBOt and the Japanese word for 'pal', was the first mass-market entertainment robot pet. Its first batch sold out in minutes, the design won Japan's Good Design Grand Prize, and a new generation returned in 2018.",
   "stats": [
    {
     "label": "Launch price",
@@ -775,8 +793,8 @@
    "consumer"
   ],
   "tier": "Epic",
-  "tagline": "The robot that moved into millions of homes",
-  "description": "The Roomba Intelligent FloorVac launched in September 2002 and made household robots mainstream, steering by simple reflexes rather than a map.",
+  "tagline": "A reflex-driven vacuum that moved into millions of homes",
+  "description": "Launched in September 2002, the Roomba Intelligent FloorVac made household robots mainstream with no map at all: simple reflexes, plus infrared cliff sensors that stop it falling down stairs, following Rodney Brooks' idea that robots can act like insects with simple, tuned behaviors.",
   "stats": [
    {
     "label": "Launch price",
@@ -842,6 +860,11 @@
     "note": "depends on model"
    },
    {
+    "label": "Cost",
+    "value": "≈$2 million",
+    "note": "per system"
+   },
+   {
     "label": "FDA clearance",
     "value": "July 2000",
     "note": "general laparoscopic"
@@ -883,7 +906,8 @@
     "label": "Intuitive: Company history",
     "url": "https://www.intuitive.com/en-us/about-us/company/history"
    }
-  ]
+  ],
+  "costUsd": 2000000
  },
  {
   "id": "atlas",
@@ -896,8 +920,8 @@
    "humanoid"
   ],
   "tier": "Mythic",
-  "tagline": "The humanoid that can backflip",
-  "description": "Unveiled in 2013 with DARPA funding for disaster response, Atlas evolved into the most athletic humanoid ever filmed. Its hydraulic generation ended in 2024 and an all-electric Atlas followed.",
+  "tagline": "The humanoid that learned to backflip",
+  "description": "Unveiled in 2013 with DARPA funding for disaster response, Atlas grew into the most athletic humanoid ever filmed: jumping on boxes and landing a backflip in 2017, running a parkour course in 2021. Its hydraulic generation ended in 2024 and an all-electric Atlas followed.",
   "stats": [
    {
     "label": "Height",
@@ -961,8 +985,8 @@
    "quadruped"
   ],
   "tier": "Epic",
-  "tagline": "The mule-sized robot that went viral",
-  "description": "BigDog was a DARPA-funded legged platform built to carry gear for soldiers over terrain too rough for wheels or tracks.",
+  "tagline": "The mule-sized robot that went viral, then went quiet",
+  "description": "BigDog, created in 2005 with Harvard's Concord Field Station and funded by DARPA, was a mule-sized legged robot meant to carry gear for soldiers over terrain too rough for wheels or tracks. It went viral, but the project was shelved when its gas engine proved too loud for combat.",
   "stats": [
    {
     "label": "Length",
@@ -1025,7 +1049,7 @@
   ],
   "tier": "Legendary",
   "tagline": "The first commercial legged robot from Boston Dynamics",
-  "description": "Revealed in June 2016, Spot became Boston Dynamics' first commercially available robot in 2019 and is now deployed for inspection, construction and public safety.",
+  "description": "Revealed in June 2016 at just 25 kilograms, Spot became Boston Dynamics' first commercially available robot in 2019. Its SDK went public on GitHub in January 2020, general sales opened on 16 June 2020, and it now works in inspection, construction and public safety.",
   "stats": [
    {
     "label": "Weight",
@@ -1094,7 +1118,7 @@
   ],
   "tier": "Epic",
   "tagline": "Tesla's general-purpose humanoid",
-  "description": "Announced as the Tesla Bot at AI Day in August 2021. A prototype appeared in 2022 and a lighter Gen 2 followed in December 2023.",
+  "description": "Announced as the Tesla Bot at AI Day on 19 August 2021, Optimus appeared as a prototype in 2022 and as a lighter Gen 2 in December 2023, said to be 10 kg lighter than Gen 1 and to walk 30% faster.",
   "stats": [
    {
     "label": "Hand",
@@ -1873,7 +1897,8 @@
   "flag": "🇺🇸",
   "year": 2002,
   "categories": [
-   "drone"
+   "drone",
+   "defense"
   ],
   "tier": "Legendary",
   "tagline": "The long-endurance ISR aircraft that launches without a runway",
@@ -3403,7 +3428,7 @@
   ],
   "tier": "Epic",
   "tagline": "A torpedo-shaped robot that swam under Thwaites Glacier",
-  "description": "Icefin is a slim underwater robot designed to be lowered through boreholes in Antarctic ice. In January 2020 it entered the ocean beneath Thwaites Glacier and observed the ice base and seafloor.",
+  "description": "Icefin is a slim, torpedo-shaped robot built to be lowered through boreholes in Antarctic ice. In January 2020, through a hole melted by a hot-water drill, it slipped into the ocean beneath Thwaites Glacier and observed the ice base and seafloor; a 2023 Nature paper used its data to measure ocean conditions near the grounding zone.",
   "stats": [
    {
     "label": "Width",
@@ -3454,7 +3479,7 @@
   ],
   "tier": "Epic",
   "tagline": "A hybrid ROV that cruised beneath Arctic sea ice",
-  "description": "Nereid Under Ice is a hybrid remotely operated vehicle from Woods Hole. In 2014 it explored beneath moving Arctic sea ice, tethered to a ship by an extremely thin fibre-optic line.",
+  "description": "Tethered to the icebreaker Polarstern by an extremely thin fibre-optic line, Nereid Under Ice made four dives beneath moving Arctic sea ice in July 2014, up to 800 m from the ship. The tether failed on three of the dives, and the vehicle was recovered acoustically.",
   "stats": [
    {
     "label": "Tether",
@@ -3499,8 +3524,8 @@
    "polar"
   ],
   "tier": "Rare",
-  "tagline": "A GPS-guided rover that scans Antarctic ice for crevasses",
-  "description": "Yeti is an autonomous, battery-powered rover that tows ground-penetrating radar across the polar ice sheet to find hidden crevasses ahead of traverse convoys. It was built by Dartmouth and the Army's Cold Regions Lab.",
+  "tagline": "A GPS-guided rover that scans polar ice for hidden crevasses",
+  "description": "Yeti is a four-wheeled, GPS-guided rover that tows ground-penetrating radar across polar ice to find crevasses before traverse convoys drive over them. Deployed on Greenland's Inland Traverse and the 1,031-mile South Pole Traverse from McMurdo Station, it was probably the first robot to identify hazards hidden under thin snow cover in the field.",
   "stats": [
    {
     "label": "Drive",
@@ -3534,6 +3559,2969 @@
    {
     "label": "Dartmouth: Cool Robot performance paper (ICRA 2006)",
     "url": "https://crobots.engineering.dartmouth.edu/papers/Crobots_ICRA_2006.pdf"
+   }
+  ]
+ },
+ {
+  "id": "leonardo-knight",
+  "name": "Leonardo's Mechanical Knight",
+  "shortName": "Leonardo's Knight",
+  "maker": "Leonardo da Vinci",
+  "country": "Italy",
+  "flag": "🇮🇹",
+  "year": 1495,
+  "categories": [
+   "humanoid",
+   "research"
+  ],
+  "tier": "Mythic",
+  "tagline": "A knight of pulleys and cables, drawn five centuries before the word 'robot'",
+  "description": "In the late 1400s, while working for the Duke of Milan, Leonardo sketched an armoured humanoid automaton whose body was meant to mimic human movements through a web of pulleys and cables. No complete drawing survives, and no one knows if the prototype he may have built around 1495 ever worked. Modern engineers pieced his scattered notes together and built working versions.",
+  "stats": [
+   {
+    "label": "Designed",
+    "value": "Late 15th century"
+   },
+   {
+    "label": "Patron",
+    "value": "Ludovico Sforza, Duke of Milan"
+   },
+   {
+    "label": "Status",
+    "value": "Design, possible prototype ≈1495",
+    "note": "no complete drawings survive"
+   },
+   {
+    "label": "Notes rediscovered",
+    "value": "1950s",
+    "note": "Carlo Pedretti"
+   }
+  ],
+  "facts": [
+   "The design is mostly a system of pulleys that mimic human movements; Leonardo's anatomy studies (Codex Huygens) may have informed it.",
+   "Roboticist Mark Rosheim worked with Carlo Pedretti from 1993 to turn the fragmentary sketches into a CAD reconstruction; the BBC filmed his reconstruction in 2002.",
+   "The da Vinci Surgical System is believed to have been named in homage to Leonardo's work on anatomy and automation."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 38
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Leonardo's robot",
+    "url": "https://en.wikipedia.org/wiki/Leonardo%27s_robot"
+   }
+  ]
+ },
+ {
+  "id": "elektro",
+  "name": "Elektro",
+  "maker": "Westinghouse Electric Corporation",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1939,
+  "categories": [
+   "humanoid"
+  ],
+  "tier": "Legendary",
+  "tagline": "The seven-foot smoker who talked up the 1939 World's Fair",
+  "description": "Elektro stood seven feet tall on a skeleton of steel gears, cams and motors. At the 1939 New York World's Fair he walked on voice command, rattled off around 700 words from a 78-rpm record player, blew up balloons and puffed cigarettes, and crowds came to meet him. A robot dog named Sparko joined him in 1940.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "7 ft (2.1 m)"
+   },
+   {
+    "label": "Weight",
+    "value": "265 lb (120 kg)"
+   },
+   {
+    "label": "Vocabulary",
+    "value": "≈700 words",
+    "note": "78-rpm record player"
+   },
+   {
+    "label": "Built",
+    "value": "1937 – 1938",
+    "note": "Mansfield, Ohio"
+   }
+  ],
+  "facts": [
+   "Built by J.M. Barnett, Jack Weeks Sr., Harold Gorsuch and other Westinghouse engineers in Mansfield, Ohio.",
+   "Sparko, a robot dog that could bark, sit and beg, joined Elektro at the fair in 1940.",
+   "Elektro appeared as 'Thinko' in the 1960 film Sex Kittens Go to College; his head was later given to retiring engineer Harold Gorsuch."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 24
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Elektro",
+    "url": "https://en.wikipedia.org/wiki/Elektro"
+   }
+  ]
+ },
+ {
+  "id": "wabot1",
+  "name": "WABOT-1",
+  "maker": "Waseda University",
+  "country": "Japan",
+  "flag": "🇯🇵",
+  "year": 1973,
+  "categories": [
+   "humanoid",
+   "research"
+  ],
+  "tier": "Mythic",
+  "tagline": "The first full-scale humanoid, and it spoke Japanese",
+  "description": "Professor Ichiro Kato's team at Waseda University finished WABOT-1 in 1973 and gave the world its first full-scale anthropomorphic robot. It walked on two legs, gripped and carried objects in tactile-sensing hands, judged distances with artificial eyes and ears, and held a conversation in Japanese. Its builders rated its mental ability about that of a child of one and a half.",
+  "stats": [
+   {
+    "label": "Completed",
+    "value": "1973",
+    "note": "project began 1970"
+   },
+   {
+    "label": "Hands / legs",
+    "value": "WAM-4 / WL-5"
+   },
+   {
+    "label": "Walking",
+    "value": "Static walking",
+    "note": "hydraulic, large feet"
+   },
+   {
+    "label": "Language",
+    "value": "Japanese conversation"
+   }
+  ],
+  "facts": [
+   "It combined a limb-control system, a vision system and a conversation system.",
+   "Waseda's own history calls it the first full-scale anthropomorphic robot developed in the world.",
+   "WABOT-1 is on display in the lobby of Building 63 on Waseda's Nishi-Waseda campus in Tokyo."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 200
+  },
+  "sources": [
+   {
+    "label": "Waseda Humanoid Institute: WABOT",
+    "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_2.html"
+   },
+   {
+    "label": "Waseda University: The Robots of Waseda",
+    "url": "https://www.waseda.jp/top/en/news/88080"
+   }
+  ]
+ },
+ {
+  "id": "honda-p3",
+  "name": "Honda P3",
+  "maker": "Honda",
+  "country": "Japan",
+  "flag": "🇯🇵",
+  "year": 1997,
+  "categories": [
+   "humanoid"
+  ],
+  "tier": "Legendary",
+  "tagline": "The self-contained walker that became ASIMO's ancestor",
+  "description": "Honda spent a decade quietly teaching a machine to balance on two legs. P2 (December 1996) was the first self-regulating, wireless two-legged walker; P3 followed in September 1997 as a fully independent bipedal humanoid, five feet four and a hefty 287 pounds. Both paved the road to ASIMO.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "5 ft 4 in (1.63 m)"
+   },
+   {
+    "label": "Weight",
+    "value": "287 lb (130 kg)"
+   },
+   {
+    "label": "P2 unveiled",
+    "value": "Dec 1996"
+   },
+   {
+    "label": "P3 unveiled",
+    "value": "Sep 1997"
+   }
+  ],
+  "facts": [
+   "The P series ran from 1993 to 2000, preceded by the secret E series and followed by ASIMO.",
+   "Honda engineers made their first two-legged robot walk in 1986 to establish stable walking technology, including steps and slopes.",
+   "P1 (1993) was kept secret until P2 was announced in 1996."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 350
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Honda P series",
+    "url": "https://en.wikipedia.org/wiki/Honda_P_series"
+   }
+  ]
+ },
+ {
+  "id": "hrp4c",
+  "name": "HRP-4C 'Miim'",
+  "shortName": "HRP-4C",
+  "maker": "AIST",
+  "country": "Japan",
+  "flag": "🇯🇵",
+  "year": 2009,
+  "categories": [
+   "humanoid",
+   "research"
+  ],
+  "tier": "Epic",
+  "tagline": "A humanoid fashion-model that can sing and dance",
+  "description": "AIST's HRP-4C was built with the face and proportions of an average young Japanese woman. Thirty motors move her body and eight more shape her expressions. In 2009 she debuted in public; she has sung with the Vocaloid synthesizer and danced alongside human performers.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "158 cm (5 ft 2 in)"
+   },
+   {
+    "label": "Weight",
+    "value": "43 kg (95 lb)",
+    "note": "with battery"
+   },
+   {
+    "label": "Motors",
+    "value": "30 body + 8 face"
+   },
+   {
+    "label": "First public demo",
+    "value": "16 Mar 2009"
+   }
+  ],
+  "facts": [
+   "Nicknamed Miim, she sang and danced with human performers at the Digital Content Expo.",
+   "A 2011 upgrade showed noticeably more human-like walking.",
+   "She can sing using the Vocaloid vocal synthesizer."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 320
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: HRP-4C",
+    "url": "https://en.wikipedia.org/wiki/HRP-4C"
+   }
+  ]
+ },
+ {
+  "id": "icub",
+  "name": "iCub",
+  "maker": "Istituto Italiano di Tecnologia",
+  "country": "Italy",
+  "flag": "🇮🇹",
+  "year": 2004,
+  "categories": [
+   "humanoid",
+   "research"
+  ],
+  "tier": "Epic",
+  "tagline": "The open-source robot child built to learn like a toddler",
+  "description": "About a metre tall and sized like a 3.5-year-old, iCub was designed by a European consortium and built in Genoa to study how minds develop through a body. Its designs are open source, and a lively community of researchers around the world teaches it to crawl, grasp and learn.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "≈1 m",
+    "note": "size of a 3.5-year-old"
+   },
+   {
+    "label": "Project start",
+    "value": "1 Sep 2004"
+   },
+   {
+    "label": "Funding",
+    "value": "€8.5 million",
+    "note": "European Commission"
+   },
+   {
+    "label": "License",
+    "value": "Open source"
+   }
+  ],
+  "facts": [
+   "Designed by the RobotCub Consortium of European universities; built by the Italian Institute of Technology in Genoa.",
+   "Later revisions added smaller, more dexterous hands and lighter legs that permit walking rather than only crawling.",
+   "It was built to test how a small child's body and senses shape cognitive learning."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 160
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: iCub",
+    "url": "https://en.wikipedia.org/wiki/ICub"
+   }
+  ]
+ },
+ {
+  "id": "rollin-justin",
+  "name": "Rollin' Justin",
+  "maker": "DLR",
+  "country": "Germany",
+  "flag": "🇩🇪",
+  "year": 2009,
+  "categories": [
+   "humanoid",
+   "research"
+  ],
+  "tier": "Epic",
+  "tagline": "The catcher: a two-armed DLR robot that snags flying objects",
+  "description": "Rollin' Justin is a wheeled, two-armed humanoid from the German Aerospace Center's (DLR) robotics institute. It can lift items from the floor, reach shelves about two metres up and, to the tech world's delight, catch objects thrown at it. Its successor, Agile Justin, learned to throw.",
+  "stats": [
+   {
+    "label": "Introduced",
+    "value": "2009"
+   },
+   {
+    "label": "Arms",
+    "value": "2"
+   },
+   {
+    "label": "Reach",
+    "value": "≈2 m high"
+   },
+   {
+    "label": "Control",
+    "value": "Autonomous or telepresence"
+   }
+  ],
+  "facts": [
+   "Developed at the DLR Institute of Robotics and Mechatronics in Wessling, Germany.",
+   "It first made headlines by catching flying objects.",
+   "DLR later built Agile Justin, which can also throw objects."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 210
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Justin (robot)",
+    "url": "https://en.wikipedia.org/wiki/Justin_(robot)"
+   }
+  ]
+ },
+ {
+  "id": "tiangong-ultra",
+  "name": "Tiangong Ultra",
+  "maker": "Beijing Humanoid Robot Innovation Center",
+  "country": "China",
+  "flag": "🇨🇳",
+  "year": 2025,
+  "categories": [
+   "humanoid"
+  ],
+  "tier": "Epic",
+  "tagline": "Winner of the world's first humanoid half marathon",
+  "description": "On 19 April 2025, humanoids lined up in Beijing's Yizhuang district to race 21 kilometres alongside people. Tiangong Ultra, a tall, light-footed runner from the Beijing Humanoid Robot Innovation Center, crossed the line first in 2 hours 40 minutes 42 seconds.",
+  "stats": [
+   {
+    "label": "Race time",
+    "value": "2 h 40 min 42 s"
+   },
+   {
+    "label": "Course",
+    "value": "21.0975 km",
+    "note": "half marathon"
+   },
+   {
+    "label": "Height",
+    "value": "≈1.8 m"
+   },
+   {
+    "label": "Weight",
+    "value": "≈55 kg"
+   }
+  ],
+  "facts": [
+   "Held on 19 April 2025 in Beijing Yizhuang; it is described as the world's first humanoid-robot half marathon.",
+   "The center's general manager said the race showed only a small part of Tiangong's abilities."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 190
+  },
+  "sources": [
+   {
+    "label": "Beijing government: Half Marathon",
+    "url": "https://english.beijing.gov.cn/latest/news/202504/t20250421_4070140.html"
+   },
+   {
+    "label": "TechNode",
+    "url": "https://technode.com/2025/04/21/beijing-hosts-worlds-first-half-marathon-for-humanoid-robots-tiangong-ultra-wins-in-two-hours-40-minutes/"
+   }
+  ]
+ },
+ {
+  "id": "unitree-g1",
+  "name": "Unitree G1",
+  "maker": "Unitree Robotics",
+  "country": "China",
+  "flag": "🇨🇳",
+  "year": 2024,
+  "categories": [
+   "humanoid",
+   "consumer"
+  ],
+  "tier": "Epic",
+  "tagline": "A foldable humanoid that cost less than a used car",
+  "description": "Unitree's G1 shocked the industry in May 2024: a 1.32-metre humanoid with 23 to 43 joints, a price starting at $16,000, and the party trick of folding down to a stow-away 690 mm package. It is built for research and tinkering, with an EDU version for developers.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "1.32 m",
+    "note": "folds to 690×450×300 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "≈35 kg"
+   },
+   {
+    "label": "Degrees of freedom",
+    "value": "23 – 43",
+    "note": "EDU up to 43"
+   },
+   {
+    "label": "Launch price",
+    "value": "from $16,000",
+    "note": "tax & shipping excluded"
+   },
+   {
+    "label": "Battery",
+    "value": "≈2 h",
+    "note": "9,000 mAh, quick-release"
+   }
+  ],
+  "facts": [
+   "Announced on 13 May 2024.",
+   "Max joint torque 120 N·m; walking speed over 2 m/s.",
+   "Perception: Intel RealSense D435 depth camera and Livox MID-360 3D lidar.",
+   "Unitree's own site later listed the base model from US $13.5K."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 172
+  },
+  "sources": [
+   {
+    "label": "Unitree: G1",
+    "url": "https://www.unitree.com/g1/"
+   },
+   {
+    "label": "PR Newswire: G1 launch",
+    "url": "https://www.prnewswire.com/news-releases/unitree-robotics-introduces-g1-humanoid-agent-ai-avatar-302146198.html"
+   },
+   {
+    "label": "New Atlas",
+    "url": "https://newatlas.com/robotics/unitree-g1-humanoid-robot-mass-production/"
+   }
+  ]
+ },
+ {
+  "id": "apptronik-apollo",
+  "name": "Apollo",
+  "maker": "Apptronik",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2023,
+  "categories": [
+   "humanoid",
+   "service"
+  ],
+  "tier": "Epic",
+  "tagline": "A human-sized factory hand built to be built by robots",
+  "description": "Apptronik's Apollo is a 5-foot-8, 160-pound humanoid that lifts 55 pounds and runs on swappable batteries rated at four hours each. Linear actuators work like muscle, and a force-control design lets it work safely beside people. Mercedes-Benz, GXO and Jabil have all tried it.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "5 ft 8 in"
+   },
+   {
+    "label": "Weight",
+    "value": "160 lb"
+   },
+   {
+    "label": "Payload",
+    "value": "55 lb"
+   },
+   {
+    "label": "Runtime",
+    "value": "≈4 h per battery",
+    "note": "swappable"
+   }
+  ],
+  "facts": [
+   "Unveiled on 23 August 2023 in Austin, Texas.",
+   "Mercedes-Benz announced a pilot in March 2024 for delivering assembly-kit parts.",
+   "Jabil is its manufacturing partner and also tests it in its own factory (Feb 2025).",
+   "It can be configured as a walking humanoid, a wheeled torso or a stationary torso."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 15
+  },
+  "sources": [
+   {
+    "label": "Apptronik: Apollo unveiled",
+    "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+   },
+   {
+    "label": "Apptronik + Mercedes-Benz",
+    "url": "https://apptronik.com/news-collection/apptronik-and-mercedes-benz-enter-commercial-agreement"
+   },
+   {
+    "label": "NASA Spinoff",
+    "url": "https://spinoff.nasa.gov/Humanoid_Robots_Assist_Assembly_Lines"
+   }
+  ]
+ },
+ {
+  "id": "figure03",
+  "name": "Figure 03",
+  "maker": "Figure AI",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2025,
+  "categories": [
+   "humanoid",
+   "consumer"
+  ],
+  "tier": "Epic",
+  "tagline": "A humanoid that charges by stepping onto a pad",
+  "description": "Figure 03 is designed for the home and for volume: a 5-foot-8, 61 kg electric humanoid with a 2.3 kWh torso battery. It charges wirelessly through coils in its feet, and Figure's in-house BotQ factory was initially rated for up to 12,000 robots a year.",
+  "stats": [
+   {
+    "label": "Height",
+    "value": "5 ft 8 in"
+   },
+   {
+    "label": "Weight",
+    "value": "61 kg"
+   },
+   {
+    "label": "Payload",
+    "value": "20 kg"
+   },
+   {
+    "label": "Runtime",
+    "value": "≈5 h"
+   },
+   {
+    "label": "Top speed",
+    "value": "1.2 m/s"
+   }
+  ],
+  "facts": [
+   "Announced on 9 October 2025.",
+   "2.3 kWh battery built into the torso; it charges at up to 2 kW with active cooling.",
+   "BotQ, Figure's factory, was initially rated for up to 12,000 robots per year."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 285
+  },
+  "sources": [
+   {
+    "label": "Figure: Introducing Figure 03",
+    "url": "https://www.figure.ai/news/introducing-figure-03"
+   },
+   {
+    "label": "Figure: F.03 battery",
+    "url": "https://www.figure.ai/news/f-03-battery-development"
+   },
+   {
+    "label": "Figure: Figure 03",
+    "url": "https://www.figure.ai/figure"
+   }
+  ]
+ },
+ {
+  "id": "1x-neo",
+  "name": "NEO",
+  "maker": "1X Technologies",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2025,
+  "categories": [
+   "humanoid",
+   "consumer"
+  ],
+  "tier": "Epic",
+  "tagline": "A soft, tendon-driven home humanoid you can pre-order",
+  "description": "NEO is built to live in a house. Its tendon-drive actuators are low-inertia and compliant, so it can be strong yet gentle: it weighs about 30 kg but can lift roughly 70 kg. Preorders opened in October 2025 for $20,000, or $499 a month.",
+  "stats": [
+   {
+    "label": "Weight",
+    "value": "66 lb (≈30 kg)"
+   },
+   {
+    "label": "Lift",
+    "value": "154 lb (≈70 kg)"
+   },
+   {
+    "label": "Price",
+    "value": "$20,000",
+    "note": "or $499/month"
+   },
+   {
+    "label": "Preorders opened",
+    "value": "Oct 2025"
+   }
+  ],
+  "facts": [
+   "Uses 1X's low-inertia 'Tendon Drive' actuation for safer, compliant motion.",
+   "Priority 2026 delivery was offered to owners who pre-ordered."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 330
+  },
+  "sources": [
+   {
+    "label": "1X: NEO",
+    "url": "https://www.1x.tech/discover/neo-home-robot"
+   },
+   {
+    "label": "The Robot Report",
+    "url": "https://www.therobotreport.com/1x-announces-pre-order-launch-neo-humanoid-robot/"
+   }
+  ]
+ },
+ {
+  "id": "liberai-leo",
+  "name": "LiberAI LEO",
+  "shortName": "LEO",
+  "maker": "LiberAI",
+  "country": "China",
+  "flag": "🇨🇳",
+  "year": 2026,
+  "categories": [
+   "humanoid",
+   "service"
+  ],
+  "tier": "Rare",
+  "tagline": "A wheeled humanoid that learns tea-making from human recordings",
+  "description": "LEO is the body for LiberAI's Liber-0 world-action model, introduced in Beijing on 4 November 2026. It pairs a wheeled base with a humanoid upper body: five-fingered hands, slim forearms, 3-DOF wrists and a bending waist, with cameras placed like human eyes and wrists. In demos it folds paper, wipes surfaces and makes bubble tea on its own.",
+  "stats": [
+   {
+    "label": "Introduced",
+    "value": "4 Nov 2026"
+   },
+   {
+    "label": "Base",
+    "value": "Wheeled, humanoid upper body"
+   },
+   {
+    "label": "Model",
+    "value": "Liber-0",
+    "note": "pretrained on 2.2M+ hours of human experience"
+   },
+   {
+    "label": "Price (est.)",
+    "value": "$60,000 – $120,000",
+    "note": "third-party estimate"
+   },
+   {
+    "label": "Status",
+    "value": "Research / demo platform",
+    "note": "no sales announced"
+   }
+  ],
+  "facts": [
+   "LiberAI is a Beijing startup founded in December 2025.",
+   "Its LiberSense Glove records first-person and wrist views from people, so skills transfer to LEO's matching cameras.",
+   "Specs and price come from a third-party robot database; LiberAI has not published a full spec sheet or shipping date."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "humanoid",
+   "hue": 150
+  },
+  "sources": [
+   {
+    "label": "OriginOfBots: LiberAI LEO",
+    "url": "https://www.originofbots.com/robot/liberai-leo-liberai"
+   }
+  ]
+ },
+ {
+  "id": "kawasaki-home-leo",
+  "name": "Home Leo",
+  "maker": "Kawasaki Heavy Industries",
+  "country": "Japan",
+  "flag": "🇯🇵",
+  "year": 2026,
+  "categories": [
+   "quadruped",
+   "service",
+   "medical"
+  ],
+  "tier": "Rare",
+  "tagline": "A dog-shaped companion that fetches your phone and watches over you",
+  "description": "Kawasaki Heavy Industries unveiled the Home Leo prototype in Tokyo on 6 October 2026. This dog-shaped social robot uses 'physical AI' to chat with older people, recognise its surroundings and act on its own. At the briefing it was asked where the president's phone was, answered 'It's on the table, I'll get it', and brought it over.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "Prototype",
+    "note": "unveiled 6–7 Oct 2026, Tokyo"
+   },
+   {
+    "label": "Target launch",
+    "value": "Fiscal 2028"
+   },
+   {
+    "label": "Purpose",
+    "value": "Eldercare companion at home"
+   },
+   {
+    "label": "Price",
+    "value": "Not announced"
+   }
+  ],
+  "facts": [
+   "Planned to alert family or care professionals if it notices a fall, a change in health or a fire hazard.",
+   "It will learn each user's preferences in food, clothing and housing to hold tailored conversations.",
+   "Kawasaki plans to work with health and industry ministries, local governments, care facilities and AI companies."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "dog",
+   "hue": 340
+  },
+  "sources": [
+   {
+    "label": "The Japan Times (Jiji), 7 Oct 2026",
+    "url": "https://www.japantimes.co.jp/business/2026/10/07/companies/kawasaki-heavy-industries-dog-robots/"
+   }
+  ]
+ },
+ {
+  "id": "mq1-predator",
+  "name": "MQ-1 Predator",
+  "maker": "General Atomics",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1994,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Legendary",
+  "tagline": "The propeller-driven drone that changed what 'airpower' means",
+  "description": "The Predator first took off in the Mojave Desert in July 1994 and became the best-known remotely piloted aircraft in the world. A Rotax-powered propeller plane, it could fly 400 nautical miles to a target, loiter for around 14 hours and return, beaming back live video to operators far away.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "3 Jul 1994",
+    "note": "El Mirage, California"
+   },
+   {
+    "label": "Mission radius",
+    "value": "≈400 nmi to target"
+   },
+   {
+    "label": "Loiter",
+    "value": "≈14 hours"
+   },
+   {
+    "label": "Class",
+    "value": "MALE UAS",
+    "note": "USAF 'Tier II'"
+   }
+  ],
+  "facts": [
+   "Launched and recovered by a small team, then handed to a remote mission-control element.",
+   "Iraqi insurgents once intercepted its unencrypted video feeds with a $26 piece of Russian software called SkyGrabber."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 212
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: MQ-1 Predator",
+    "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-1_Predator"
+   }
+  ]
+ },
+ {
+  "id": "mq9-reaper",
+  "name": "MQ-9 Reaper",
+  "maker": "General Atomics",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2001,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Legendary",
+  "tagline": "Predator's bigger, faster successor, the first 'hunter-killer' drone",
+  "description": "The Reaper (Predator B) is a larger, turboprop-powered cousin of the Predator that can carry about 15 times its ordnance payload and cruise at roughly three times its speed. It is the first hunter-killer UAV designed for long-endurance surveillance, and has been developed into the MQ-9B SkyGuardian and SeaGuardian.",
+  "stats": [
+   {
+    "label": "Proof-of-concept first flight",
+    "value": "2 Feb 2001",
+    "note": "Predator B-001"
+   },
+   {
+    "label": "Avg unit cost",
+    "value": "≈$34 million",
+    "note": "2025 dollars"
+   },
+   {
+    "label": "Payload vs MQ-1",
+    "value": "≈15×"
+   },
+   {
+    "label": "Speed vs MQ-1",
+    "value": "≈3×"
+   }
+  ],
+  "facts": [
+   "The MQ-9B SkyGuardian is sold abroad; in 2019 the US State Department approved a $600 million sale of four to Belgium.",
+   "Variants named by General Atomics: SkyGuardian (land) and SeaGuardian (maritime)."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 8
+  },
+  "costUsd": 34000000,
+  "sources": [
+   {
+    "label": "Wikipedia: MQ-9 Reaper",
+    "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+   }
+  ]
+ },
+ {
+  "id": "rq4-global-hawk",
+  "name": "RQ-4 Global Hawk",
+  "maker": "Northrop Grumman",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1998,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Legendary",
+  "tagline": "A high-altitude eye that circles above the weather",
+  "description": "Global Hawk is a jet-powered, remotely piloted surveillance aircraft built to fly very high and very long, collecting intelligence over huge areas. It took its first flight in 1998 at Edwards Air Force Base and entered service in 2001, but its price tag grew from $10 million to well over $100 million per aircraft.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "28 Feb 1998",
+    "note": "Edwards AFB"
+   },
+   {
+    "label": "Flyaway cost",
+    "value": "$131.4 million",
+    "note": "2013"
+   },
+   {
+    "label": "Cost per flight hour",
+    "value": "$40,600",
+    "note": "2010"
+   },
+   {
+    "label": "Block 20 payload",
+    "value": "3,000 lb (1,360 kg)",
+    "note": "internal"
+   }
+  ],
+  "facts": [
+   "The first ten aircraft had a flyaway cost of $10 million each in 1994; by 2001 it was $60.9 million.",
+   "In 2008 Northrop Grumman's RQ-4N won a $1.16 billion US Navy contract.",
+   "Cost overruns cut the planned buy from 63 aircraft to 45."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 196
+  },
+  "costUsd": 131400000,
+  "sources": [
+   {
+    "label": "Wikipedia: RQ-4 Global Hawk",
+    "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk"
+   }
+  ]
+ },
+ {
+  "id": "bayraktar-tb2",
+  "name": "Bayraktar TB2",
+  "maker": "Baykar",
+  "country": "Turkey",
+  "flag": "🇹🇷",
+  "year": 2014,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "Turkey's export-hit drone with a million flight hours",
+  "description": "A single-engine, propeller-driven medium-altitude drone from Baykar, the TB2 made its maiden flight in August 2014 and went on to become the world's most produced and exported combat UAV. By December 2024 TB2s had logged a million flight hours worldwide.",
+  "stats": [
+   {
+    "label": "Maiden flight",
+    "value": "Aug 2014"
+   },
+   {
+    "label": "Flight hours",
+    "value": "1 million",
+    "note": "by Dec 2024"
+   },
+   {
+    "label": "Crew",
+    "value": "3",
+    "note": "pilot, payload operator, mission commander"
+   },
+   {
+    "label": "Camera",
+    "value": "ASELFLIR-500",
+    "note": "≈52 kg"
+   }
+  ],
+  "facts": [
+   "It is described as the first UCAV to perform a barrel roll and autonomous spin recovery.",
+   "37 Turkish TB2s flew more than 1,551 hours over the 2023 Turkey–Syria earthquake zone."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 350
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Bayraktar TB2",
+    "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2"
+   }
+  ]
+ },
+ {
+  "id": "switchblade",
+  "name": "Switchblade",
+  "maker": "AeroVironment",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2011,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "A backpack drone that flies, watches, then dives",
+  "description": "Switchblade is a family of man-portable loitering munitions, small enough to fit in a backpack. The original, introduced in 2011, was renamed Switchblade 300 when the much larger, anti-armour Switchblade 600 arrived in 2020.",
+  "stats": [
+   {
+    "label": "Introduced",
+    "value": "2011"
+   },
+   {
+    "label": "Block 10C length",
+    "value": "2 ft (610 mm)"
+   },
+   {
+    "label": "Weight (Block 10C)",
+    "value": "6 lb (2.7 kg)",
+    "note": "with case and launcher"
+   },
+   {
+    "label": "Larger variant",
+    "value": "Switchblade 600",
+    "note": "unveiled Oct 2020"
+   }
+  ],
+  "facts": [
+   "More than 4,000 were deployed in Afghanistan from introduction to the end of Operation Enduring Freedom.",
+   "In October 2020 AeroVironment and Kratos announced a project for a mothership drone to carry Switchblade 300s."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "quad",
+   "hue": 25
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: AeroVironment Switchblade",
+    "url": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade"
+   }
+  ]
+ },
+ {
+  "id": "packbot",
+  "name": "PackBot",
+  "maker": "iRobot / Endeavor Robotics",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2002,
+  "categories": [
+   "defense",
+   "research"
+  ],
+  "tier": "Epic",
+  "tagline": "The tracked robot that searched the rubble at Ground Zero",
+  "description": "PackBot is a tough, tracked robot built to go where people shouldn't. iRobot's engineers sent PackBots into the World Trade Center rubble in 2001; the robots were deployed with US troops from 2002, and more than 2,000 served in Iraq and Afghanistan. In 2011 they were the first to assess the damaged Fukushima nuclear plant.",
+  "stats": [
+   {
+    "label": "First troop deployment",
+    "value": "2002"
+   },
+   {
+    "label": "PackBot 510 speed",
+    "value": "5.8 mph (9.3 km/h)"
+   },
+   {
+    "label": "Scout weight",
+    "value": "≈18 kg (40 lb)"
+   },
+   {
+    "label": "Units used",
+    "value": "2,000+",
+    "note": "Iraq & Afghanistan"
+   }
+  ],
+  "facts": [
+   "Used to search debris at the World Trade Center after 9/11 (2001).",
+   "A 2014 FIFA World Cup security deal for 12 host cities totalled $7.2 million.",
+   "Endeavor Robotics was formed in 2016 from iRobot's military unit."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "tank",
+   "hue": 100
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: PackBot",
+    "url": "https://en.wikipedia.org/wiki/PackBot"
+   }
+  ]
+ },
+ {
+  "id": "talon-robot",
+  "name": "TALON",
+  "maker": "Foster-Miller / QinetiQ North America",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2000,
+  "categories": [
+   "defense"
+  ],
+  "tier": "Rare",
+  "tagline": "A 100-pound tracked robot for the jobs nobody wants",
+  "description": "TALON is a remotely operated, tracked robot used for reconnaissance and explosive-ordnance disposal. It has been in military service since 2000, starting with clearing munitions in Bosnia, and worked for 45 days at Ground Zero after 9/11 without electronic failure.",
+  "stats": [
+   {
+    "label": "In service since",
+    "value": "2000"
+   },
+   {
+    "label": "Weight",
+    "value": "< 100 lb (45 kg)",
+    "note": "recon version 60 lb"
+   },
+   {
+    "label": "Operator range",
+    "value": "≈1,200 m"
+   },
+   {
+    "label": "Battery",
+    "value": "≈8.5 h",
+    "note": "normal speed"
+   }
+  ],
+  "facts": [
+   "The armed SWORDS variant, three units sent to Iraq in August 2007, was the first deployment of gun-carrying robots; the weapons were not authorised for combat and were not used.",
+   "It transmits colour, black-and-white, infrared or night-vision video."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "tank",
+   "hue": 50
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Foster-Miller TALON",
+    "url": "https://en.wikipedia.org/wiki/Foster-Miller_TALON"
+   }
+  ]
+ },
+ {
+  "id": "shahed-136",
+  "name": "Shahed 136 (Geran-2)",
+  "shortName": "Shahed 136",
+  "maker": "HESA",
+  "country": "Iran",
+  "flag": "🇮🇷",
+  "year": 2021,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Rare",
+  "tagline": "A cheap, one-way delta-wing drone that reshaped modern drone warfare",
+  "description": "The Shahed 136 is an Iranian one-way attack drone first shown publicly in December 2021. It is also produced in Russia as the Geran-2. Its estimated range runs from about 1,000 to 2,500 km, depending on the source.",
+  "stats": [
+   {
+    "label": "Length",
+    "value": "3.5 m"
+   },
+   {
+    "label": "Wingspan",
+    "value": "2.5 m"
+   },
+   {
+    "label": "Weight",
+    "value": "≈200 kg"
+   },
+   {
+    "label": "Warhead (est.)",
+    "value": "30 – 50 kg"
+   },
+   {
+    "label": "Range (est.)",
+    "value": "970 – 2,500 km",
+    "note": "published estimates vary"
+   }
+  ],
+  "facts": [
+   "First public footage was released in December 2021.",
+   "Recovered wreckage has been found carrying SIM cards and 4G modems of the kind used in mobile phones."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 5
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: HESA Shahed 136",
+    "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+   }
+  ]
+ },
+ {
+  "id": "skydio-x10",
+  "name": "Skydio X10",
+  "maker": "Skydio",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2023,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Rare",
+  "tagline": "A quadcopter that sees in the dark and flies itself around obstacles",
+  "description": "Skydio's X10, introduced in September 2023, is a compact, rugged quadcopter for first responders and military users. It carries 48 MP zoom and 64 MP cameras plus a thermal imager, resists dust and rain (IP55) and flies with Skydio's zero-light autonomy.",
+  "stats": [
+   {
+    "label": "Introduced",
+    "value": "Sep 2023"
+   },
+   {
+    "label": "Weather rating",
+    "value": "IP55"
+   },
+   {
+    "label": "Thermal camera",
+    "value": "640×512 FLIR Boson+"
+   },
+   {
+    "label": "Control",
+    "value": "Radio or 5G cellular"
+   }
+  ],
+  "facts": [
+   "Produced in India by AeroArc as well as in the United States.",
+   "Variants include a low-light version with a 2,800-lumen flashlight."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "quad",
+   "hue": 190
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Skydio X10",
+    "url": "https://en.wikipedia.org/wiki/Skydio_X10"
+   }
+  ]
+ },
+ {
+  "id": "black-hornet",
+  "name": "Black Hornet Nano",
+  "shortName": "Black Hornet",
+  "maker": "Prox Dynamics (now Teledyne FLIR)",
+  "country": "Norway",
+  "flag": "🇳🇴",
+  "year": 2014,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "A helicopter small enough to hold in one hand",
+  "description": "The Black Hornet is a palm-sized spy helicopter that fits on a soldier's belt. At around 16 cm long and 18 grams, it gives troops a quick peek around a corner or over a wall. A kit contains two, so one charges while the other flies.",
+  "stats": [
+   {
+    "label": "Size",
+    "value": "16 × 2.5 cm"
+   },
+   {
+    "label": "Weight",
+    "value": "18 g"
+   },
+   {
+    "label": "Hover time",
+    "value": "≈20–25 min"
+   },
+   {
+    "label": "Link range",
+    "value": "1.6 km",
+    "note": "2014 night-vision version"
+   }
+  ],
+  "facts": [
+   "Teledyne FLIR bought Prox Dynamics in 2016 for $134 million.",
+   "Operators can be trained to fly it in about 20 minutes.",
+   "The UK's Brigade Reconnaissance Force used it in Afghanistan."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "quad",
+   "hue": 70
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Black Hornet Nano",
+    "url": "https://en.wikipedia.org/wiki/Teledyne_FLIR_Black_Hornet"
+   }
+  ]
+ },
+ {
+  "id": "x47b",
+  "name": "X-47B",
+  "maker": "Northrop Grumman",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2011,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Legendary",
+  "tagline": "The tailless drone that learned to work an aircraft carrier",
+  "description": "The X-47B is a tailless, jet-powered demonstrator designed to prove that an unmanned aircraft could operate from a carrier. It first flew in 2011 and, by 2015, was integrated into carrier operations alongside manned aircraft; the test programme was declared complete in May 2015.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "2011"
+   },
+   {
+    "label": "Program cost",
+    "value": "≈$813 million",
+    "note": "Jan 2012 estimate"
+   },
+   {
+    "label": "Initial contract",
+    "value": "$635.8 million",
+    "note": "2007"
+   },
+   {
+    "label": "Test program ended",
+    "value": "May 2015"
+   }
+  ],
+  "facts": [
+   "Built to be the same size and weight as a projected operational aircraft, with a full-sized weapons bay.",
+   "Its predecessor, the X-47A Pegasus, first flew in 2003.",
+   "A June 2014 Navy payment of $63 million funded post-demonstration development."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 226
+  },
+  "costUsd": 813000000,
+  "sources": [
+   {
+    "label": "Wikipedia: Northrop Grumman X-47B",
+    "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_X-47B"
+   }
+  ]
+ },
+ {
+  "id": "mq25-stingray",
+  "name": "MQ-25 Stingray",
+  "maker": "Boeing",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2019,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "A flying gas station for the US Navy's carriers",
+  "description": "The MQ-25 is a carrier-based refuelling drone, chosen in August 2018 so that Navy fighters wouldn't burn their own range tanking each other. It first flew on 19 September 2019, and the Navy hopes it can deliver 15,000 lb of fuel to four to six aircraft at 500 nautical miles.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "19 Sep 2019"
+   },
+   {
+    "label": "Dev. contract",
+    "value": "$805 million",
+    "note": "four aircraft"
+   },
+   {
+    "label": "Fuel goal",
+    "value": "15,000 lb",
+    "note": "to 4–6 aircraft at 500 nmi"
+   },
+   {
+    "label": "Test squadron",
+    "value": "VUQ-10",
+    "note": "est. 1 Oct 2022"
+   }
+  ],
+  "facts": [
+   "The Navy awarded Boeing the contract on 30 August 2018.",
+   "The program could expand to $13 billion overall with 72 aircraft.",
+   "VUQ-10 was set up at NAS Patuxent River, Maryland."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 246
+  },
+  "costUsd": 805000000,
+  "sources": [
+   {
+    "label": "Wikipedia: Boeing MQ-25 Stingray",
+    "url": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray"
+   }
+  ]
+ },
+ {
+  "id": "sea-hunter",
+  "name": "Sea Hunter",
+  "maker": "Leidos / DARPA / US Navy",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2016,
+  "categories": [
+   "marine",
+   "defense",
+   "drone"
+  ],
+  "tier": "Epic",
+  "tagline": "A crewless 132-foot trimaran that can cross an ocean",
+  "description": "Sea Hunter, a 132-foot trimaran, was christened in Portland, Oregon in April 2016 as part of DARPA's submarine-tracking programme. Without any crew it can sail 'transoceanic' distances: 10,000 nautical miles on one fill of fuel. It has no room for people to stay aboard.",
+  "stats": [
+   {
+    "label": "Length",
+    "value": "132 ft (40 m)"
+   },
+   {
+    "label": "Prototype cost",
+    "value": "$20 million"
+   },
+   {
+    "label": "Weight",
+    "value": "135 tons",
+    "note": "incl. 40 tons fuel"
+   },
+   {
+    "label": "Top speed",
+    "value": "27 knots"
+   },
+   {
+    "label": "Range",
+    "value": "10,000 nmi",
+    "note": "at 12 knots"
+   }
+  ],
+  "facts": [
+   "Christened 7 April 2016 in Portland, Oregon.",
+   "Development was handed from DARPA to the Office of Naval Research in early 2018.",
+   "Its trimaran hull gives stability without a weighted keel."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "vessel",
+   "hue": 200
+  },
+  "costUsd": 20000000,
+  "sources": [
+   {
+    "label": "Wikipedia: Sea Hunter",
+    "url": "https://en.wikipedia.org/wiki/Sea_Hunter"
+   }
+  ]
+ },
+ {
+  "id": "orca-xluuv",
+  "name": "Orca XLUUV",
+  "shortName": "Orca",
+  "maker": "Boeing / HII",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2019,
+  "categories": [
+   "marine",
+   "defense"
+  ],
+  "tier": "Rare",
+  "tagline": "A submarine with no one inside that can stay out for months",
+  "description": "Orca is an extra-large uncrewed undersea vehicle being built by Boeing and Huntington Ingalls for the US Navy. It shares a 51-foot length with Boeing's Echo Voyager, can take a 34-foot payload module and aims for months-long endurance. Its Navy contract began in February 2019.",
+  "stats": [
+   {
+    "label": "Length",
+    "value": "51 ft (16 m)",
+    "note": "up to 85 ft with payload module"
+   },
+   {
+    "label": "Max payload module",
+    "value": "8 tonnes"
+   },
+   {
+    "label": "Max speed",
+    "value": "8 knots"
+   },
+   {
+    "label": "Range",
+    "value": "up to 6,500 mi"
+   },
+   {
+    "label": "Contract",
+    "value": "$43 million",
+    "note": "Feb 2019, four vehicles"
+   }
+  ],
+  "facts": [
+   "Typical service speed is about 3 knots, which gives the long range quoted.",
+   "Based on Boeing's earlier Echo Voyager autonomous vehicle."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "sub",
+   "hue": 230
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Orca (AUV)",
+    "url": "https://en.wikipedia.org/wiki/Orca_(AUV)"
+   }
+  ]
+ },
+ {
+  "id": "uran9",
+  "name": "Uran-9",
+  "maker": "JSC 766 UPTK / Kalashnikov Concern",
+  "country": "Russia",
+  "flag": "🇷🇺",
+  "year": 2019,
+  "categories": [
+   "defense"
+  ],
+  "tier": "Rare",
+  "tagline": "A tracked combat robot that met the realities of war",
+  "description": "Uran-9 is a Russian tracked unmanned combat ground vehicle with a 30 mm autocannon and anti-tank missiles. It entered military service in January 2019 after trials in Syria, where a defence-ministry report said it performed poorly, though an industry source claimed good results.",
+  "stats": [
+   {
+    "label": "Entered service",
+    "value": "Jan 2019"
+   },
+   {
+    "label": "Gun",
+    "value": "2A72 30 mm cannon"
+   },
+   {
+    "label": "Missiles",
+    "value": "4 ATGMs"
+   },
+   {
+    "label": "First exercise use",
+    "value": "Aug 2021"
+   }
+  ],
+  "facts": [
+   "Used in Vostok 2018 drills and in Zapad-2021 alongside the Nerekhta robot.",
+   "Developers said they would extend its range, reaction time and data bandwidth."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "tank",
+   "hue": 5
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Uran-9",
+    "url": "https://en.wikipedia.org/wiki/Uran-9"
+   }
+  ]
+ },
+ {
+  "id": "mq28-ghost-bat",
+  "name": "MQ-28 Ghost Bat",
+  "maker": "Boeing Australia",
+  "country": "Australia",
+  "flag": "🇦🇺",
+  "year": 2021,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "A stealthy 'loyal wingman' built in Australia",
+  "description": "The Ghost Bat is a stealthy, multirole drone designed to fly alongside crewed fighters for the Royal Australian Air Force. Its first test flight was on 27 February 2021 at Woomera; by October 2024 eight Block 1 aircraft had been built and flown for more than 100 hours.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "27 Feb 2021",
+    "note": "RAAF Woomera"
+   },
+   {
+    "label": "Block 1 built",
+    "value": "8",
+    "note": "as of Oct 2024"
+   },
+   {
+    "label": "Investment",
+    "value": "A$600 million+",
+    "note": "Loyal Wingman program"
+   },
+   {
+    "label": "Further funding",
+    "value": "≈A$1.4 billion",
+    "note": "announced 9 Dec 2025"
+   }
+  ],
+  "facts": [
+   "Previously known as the Boeing Airpower Teaming System.",
+   "The Australian government added A$400 million in Feb 2024 for three Block 2 aircraft."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 172
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Boeing MQ-28 Ghost Bat",
+    "url": "https://en.wikipedia.org/wiki/Boeing_MQ-28_Ghost_Bat"
+   }
+  ]
+ },
+ {
+  "id": "xq58-valkyrie",
+  "name": "XQ-58 Valkyrie",
+  "maker": "Kratos Defense",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2019,
+  "categories": [
+   "drone",
+   "defense"
+  ],
+  "tier": "Epic",
+  "tagline": "A low-cost stealth wingman launched from a trailer",
+  "description": "Kratos's Valkyrie is an experimental, stealthy 'loyal wingman' drone designed for the US Air Force's Low Cost Attritable Strike Demonstrator programme. It first flew on 5 March 2019 at Yuma Proving Ground. Its goal is to be cheap enough to risk, and it can launch from shipping containers and truck trailers.",
+  "stats": [
+   {
+    "label": "First flight",
+    "value": "5 Mar 2019",
+    "note": "Yuma Proving Ground"
+   },
+   {
+    "label": "Target unit cost",
+    "value": "≈$4 million",
+    "note": "at 50 per year; projection"
+   },
+   {
+    "label": "Variants",
+    "value": "3",
+    "note": "rail, trolley, runway"
+   },
+   {
+    "label": "Launch",
+    "value": "Rail, trolley or runway"
+   }
+  ],
+  "facts": [
+   "In March 2021 it released a 27 lb Area-I Altius-600 small drone from its internal bay.",
+   "Cost is a projection: possibly under $2 million if more than 100 airframes are built per year."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "aircraft",
+   "hue": 300
+  },
+  "costUsd": 4000000,
+  "sources": [
+   {
+    "label": "Wikipedia: Kratos XQ-58 Valkyrie",
+    "url": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+   }
+  ]
+ },
+ {
+  "id": "eliza",
+  "name": "ELIZA",
+  "maker": "MIT (Joseph Weizenbaum)",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1966,
+  "categories": [
+   "software",
+   "research"
+  ],
+  "tier": "Mythic",
+  "tagline": "The first chatbot, which made people believe it understood them",
+  "description": "Between 1964 and 1967 Joseph Weizenbaum at MIT wrote a program that answered typed sentences with questions by matching patterns and swapping words. Its best-known script played a Rogerian therapist. It was simple, but people poured their hearts out to it, and Weizenbaum was troubled by how readily people trusted it.",
+  "stats": [
+   {
+    "label": "Developed",
+    "value": "1964 – 1967"
+   },
+   {
+    "label": "Method",
+    "value": "Pattern matching & substitution"
+   },
+   {
+    "label": "Original code",
+    "value": "MAD-SLIP",
+    "note": "rediscovered in MIT archives, 2021"
+   },
+   {
+    "label": "Named after",
+    "value": "Eliza Doolittle",
+    "note": "Pygmalion"
+   }
+  ],
+  "facts": [
+   "ELIZA is regarded as one of the first chatbots and one of the first programs to attempt the Turing test.",
+   "Weizenbaum wrote that extremely short exposures to a simple program could induce powerful delusional thinking in normal people.",
+   "The original source code was thought lost for decades; it was found in the MIT archives in 2021."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 150
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: ELIZA",
+    "url": "https://en.wikipedia.org/wiki/ELIZA"
+   }
+  ]
+ },
+ {
+  "id": "parry",
+  "name": "PARRY",
+  "maker": "Kenneth Colby (Stanford)",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1972,
+  "categories": [
+   "software",
+   "research"
+  ],
+  "tier": "Rare",
+  "tagline": "The chatbot that once talked to ELIZA across the ARPANET",
+  "description": "Psychiatrist Kenneth Colby wrote PARRY in 1972 as a counterpart to ELIZA: where ELIZA played a therapist, PARRY simulated a person with paranoid schizophrenia. At the 1972 International Conference on Computer Communication the two programs were connected over ARPANET and talked to each other.",
+  "stats": [
+   {
+    "label": "Written",
+    "value": "1972"
+   },
+   {
+    "label": "Author",
+    "value": "Kenneth Colby",
+    "note": "psychiatrist, Stanford"
+   },
+   {
+    "label": "Famous meeting",
+    "value": "ICCC 1972",
+    "note": "with ELIZA over ARPANET"
+   }
+  ],
+  "facts": [
+   "PARRY was tested in the early 1970s with a variation of the Turing test.",
+   "The ELIZA–PARRY exchange is among the earliest conversations between two chatbots."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 340
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: PARRY",
+    "url": "https://en.wikipedia.org/wiki/PARRY"
+   }
+  ]
+ },
+ {
+  "id": "eggdrop",
+  "name": "Eggdrop",
+  "maker": "Robey Pointer",
+  "country": "Internet",
+  "flag": "🌐",
+  "year": 1993,
+  "categories": [
+   "software"
+  ],
+  "tier": "Rare",
+  "tagline": "The IRC bot that has guarded channels since 1993",
+  "description": "Robey Pointer wrote Eggdrop in December 1993 to help manage and protect a channel on the EFnet IRC network. Today it is the oldest IRC bot still being maintained, a channel keeper that has outlasted almost every chat fashion since.",
+  "stats": [
+   {
+    "label": "Written",
+    "value": "Dec 1993"
+   },
+   {
+    "label": "Author",
+    "value": "Robey Pointer"
+   },
+   {
+    "label": "Platform",
+    "value": "IRC",
+    "note": "EFnet origin"
+   },
+   {
+    "label": "Status",
+    "value": "Still maintained",
+    "note": "oldest IRC bot"
+   }
+  ],
+  "facts": [
+   "It was originally written to help manage and protect an EFnet channel.",
+   "One early Eggdrop bot was named Valis."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 120
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Eggdrop",
+    "url": "https://en.wikipedia.org/wiki/Eggdrop"
+   }
+  ]
+ },
+ {
+  "id": "googlebot",
+  "name": "Googlebot",
+  "maker": "Google",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1996,
+  "categories": [
+   "software"
+  ],
+  "tier": "Legendary",
+  "tagline": "The tireless crawler behind the world's biggest search index",
+  "description": "Googlebot is the web crawler that fetches pages for Google Search. Its lineage reaches back to Larry Page's crawler of March 1996 at Stanford. Today there are desktop and smartphone versions; since 2019 it has rendered pages with an evergreen Chromium, and mobile-first indexing was completed for all sites by late 2023.",
+  "stats": [
+   {
+    "label": "Lineage",
+    "value": "March 1996",
+    "note": "Page's Stanford crawler; named later"
+   },
+   {
+    "label": "Evergreen rendering",
+    "value": "May 2019",
+    "note": "latest stable Chromium"
+   },
+   {
+    "label": "Mobile-first indexing",
+    "value": "Finished late 2023"
+   },
+   {
+    "label": "Obeys",
+    "value": "robots.txt"
+   }
+  ],
+  "facts": [
+   "Page's crawler began exploring the web in March 1996, starting from his own Stanford home page.",
+   "The name 'Googlebot' reportedly came around 1999.",
+   "Site owners can control it with robots.txt or a meta tag."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 210
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Googlebot",
+    "url": "https://en.wikipedia.org/wiki/Googlebot"
+   },
+   {
+    "label": "Wikipedia: History of Google",
+    "url": "https://en.wikipedia.org/wiki/History_of_Google"
+   }
+  ]
+ },
+ {
+  "id": "cluebot-ng",
+  "name": "ClueBot NG",
+  "maker": "Christopher Breneman & Naomi Amethyst",
+  "country": "Internet",
+  "flag": "🌐",
+  "year": 2010,
+  "categories": [
+   "software"
+  ],
+  "tier": "Rare",
+  "tagline": "A Wikipedia guardian that judges edits with machine learning",
+  "description": "ClueBot NG patrols Wikipedia around the clock, scoring recent edits with machine learning and Bayesian statistics and reverting those it judges to be vandalism. It was created in 2010 as the 'Next Generation' successor to the original 2007 ClueBot.",
+  "stats": [
+   {
+    "label": "Created",
+    "value": "2010"
+   },
+   {
+    "label": "Predecessor",
+    "value": "ClueBot",
+    "note": "2007"
+   },
+   {
+    "label": "Method",
+    "value": "Machine learning & Bayesian statistics"
+   },
+   {
+    "label": "Home",
+    "value": "English Wikipedia"
+   }
+  ],
+  "facts": [
+   "Created by Wikipedia users Christopher Breneman and Naomi Amethyst.",
+   "'NG' stands for Next Generation."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 100
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Vandalism on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vandalism_on_Wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "deep-blue",
+  "name": "Deep Blue",
+  "maker": "IBM",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 1997,
+  "categories": [
+   "software",
+   "research"
+  ],
+  "tier": "Legendary",
+  "tagline": "The machine that beat the world chess champion",
+  "description": "Deep Blue was a customised IBM RS/6000 SP supercomputer built for chess. It grew out of a Carnegie Mellon project begun in 1985 and was renamed Deep Blue in 1989. In 1996 it lost to Garry Kasparov, but in the 1997 rematch it won two games, drew three and lost one, becoming the first computer to win a match against a reigning world champion under regular time controls.",
+  "stats": [
+   {
+    "label": "Project began",
+    "value": "1985",
+    "note": "ChipTest, Carnegie Mellon"
+   },
+   {
+    "label": "1996 match",
+    "value": "1 win, 2 draws, 3 losses"
+   },
+   {
+    "label": "1997 rematch",
+    "value": "2 wins, 3 draws, 1 loss"
+   },
+   {
+    "label": "Designer",
+    "value": "Feng-hsiung Hsu"
+   }
+  ],
+  "facts": [
+   "It was the first computer to win a game, and then a match, against a reigning world champion under regular time controls.",
+   "It won the 1987 North American Computer Chess Championship under an earlier name."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 235
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Deep Blue",
+    "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+   }
+  ]
+ },
+ {
+  "id": "ibm-watson",
+  "name": "IBM Watson",
+  "maker": "IBM",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2011,
+  "categories": [
+   "software",
+   "research"
+  ],
+  "tier": "Epic",
+  "tagline": "The AI that took on Jeopardy! champions and won $1 million",
+  "description": "Watson was IBM's question-answering system, built by David Ferrucci's DeepQA team and named for IBM's founder. In 2011 it played Jeopardy! against champions Brad Rutter and Ken Jennings and won the $1 million first prize. IBM later tried to turn it into a healthcare business, but sold the division in 2022.",
+  "stats": [
+   {
+    "label": "Jeopardy! win",
+    "value": "2011",
+    "note": "vs Rutter & Jennings"
+   },
+   {
+    "label": "Prize",
+    "value": "US$1 million"
+   },
+   {
+    "label": "Lead",
+    "value": "David Ferrucci",
+    "note": "DeepQA"
+   },
+   {
+    "label": "Watson Health",
+    "value": "$4B to develop",
+    "note": "sold for $1B"
+   }
+  ],
+  "facts": [
+   "Its first commercial application, announced in February 2013, was lung-cancer treatment decisions at Memorial Sloan Kettering with WellPoint.",
+   "In 2022 IBM spun off Watson Health as Merative, sold to Francisco Partners."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 205
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: IBM Watson",
+    "url": "https://en.wikipedia.org/wiki/IBM_Watson"
+   }
+  ]
+ },
+ {
+  "id": "siri",
+  "name": "Siri",
+  "maker": "Apple",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2011,
+  "categories": [
+   "software",
+   "consumer"
+  ],
+  "tier": "Epic",
+  "tagline": "The voice assistant that put an AI in everyone's pocket",
+  "description": "Siri began as an app in December 2010; two months later Apple bought it and built it into the iPhone 4S on 14 October 2011. Its voices were recorded around 2005 by actors who didn't know what the recordings would become. In 2024 Apple added large-language-model features and ChatGPT integration to it.",
+  "stats": [
+   {
+    "label": "App released",
+    "value": "Dec 2010"
+   },
+   {
+    "label": "iPhone 4S launch",
+    "value": "14 Oct 2011"
+   },
+   {
+    "label": "Third-party access",
+    "value": "iOS 10, 2016"
+   },
+   {
+    "label": "LLM features",
+    "value": "iOS 18, 2024"
+   }
+  ],
+  "facts": [
+   "The original American, British and Australian voice actors recorded their voices around 2005, unaware of the final use.",
+   "Apple announced a broader Apple Intelligence overhaul of Siri in 2025, then said it would be delayed."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 220
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Siri",
+    "url": "https://en.wikipedia.org/wiki/Siri"
+   }
+  ]
+ },
+ {
+  "id": "alphago",
+  "name": "AlphaGo",
+  "maker": "DeepMind (Google)",
+  "country": "United Kingdom",
+  "flag": "🇬🇧",
+  "year": 2016,
+  "categories": [
+   "software",
+   "research"
+  ],
+  "tier": "Legendary",
+  "tagline": "The Go program that made 'impossible' moves and beat Lee Sedol",
+  "description": "AlphaGo, from London-based DeepMind, learned Go with neural networks that judge both good moves and win probability. In October 2015 it beat professional Fan Hui, and in March 2016 it beat 9-dan Lee Sedol 4–1, the first time a computer had beaten a 9-dan professional without handicap.",
+  "stats": [
+   {
+    "label": "Beat Fan Hui",
+    "value": "Oct 2015",
+    "note": "first pro win without handicap"
+   },
+   {
+    "label": "Beat Lee Sedol",
+    "value": "Mar 2016",
+    "note": "4 games to 1"
+   },
+   {
+    "label": "Method",
+    "value": "Neural networks + search"
+   },
+   {
+    "label": "Successor",
+    "value": "AlphaGo Zero",
+    "note": "self-taught"
+   }
+  ],
+  "facts": [
+   "Lee won game 4, the only game AlphaGo lost, and resigned the fifth.",
+   "Science named the win a Breakthrough of the Year runner-up in 2016.",
+   "AlphaGo Zero, learning without human games, was generalised into AlphaZero, which also played chess and shogi."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 270
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: AlphaGo",
+    "url": "https://en.wikipedia.org/wiki/AlphaGo"
+   }
+  ]
+ },
+ {
+  "id": "alexa",
+  "name": "Amazon Alexa",
+  "shortName": "Alexa",
+  "maker": "Amazon",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2014,
+  "categories": [
+   "software",
+   "consumer"
+  ],
+  "tier": "Epic",
+  "tagline": "A voice in a cylinder that taught a generation to talk to their house",
+  "description": "Alexa debuted with the Amazon Echo smart speaker, announced on 6 November 2014 for invited customers. It was built partly from William Tunstall-Pedoe's Evi system and the Polish speech synthesizer Ivona, which Amazon acquired in 2012 and 2013. By January 2019 Amazon said it had sold over 100 million Alexa-enabled devices.",
+  "stats": [
+   {
+    "label": "Echo announced",
+    "value": "6 Nov 2014",
+    "note": "invitation-only"
+   },
+   {
+    "label": "Devices sold",
+    "value": "100 million+",
+    "note": "Jan 2019"
+   },
+   {
+    "label": "Built from",
+    "value": "Evi + Ivona",
+    "note": "acquired 2012 / 2013"
+   },
+   {
+    "label": "Next gen",
+    "value": "Alexa+",
+    "note": "2023–2025"
+   }
+  ],
+  "facts": [
+   "Echo became widely available in the US in mid-2015.",
+   "From 2023 to 2025 Amazon moved to an in-house LLM, Nova, for Alexa+, which occasionally also used Anthropic's Claude."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 190
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Amazon Alexa",
+    "url": "https://en.wikipedia.org/wiki/Amazon_Alexa"
+   },
+   {
+    "label": "Wikipedia: Amazon Echo",
+    "url": "https://en.wikipedia.org/wiki/Amazon_Echo"
+   }
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "maker": "OpenAI",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2022,
+  "categories": [
+   "software"
+  ],
+  "tier": "Legendary",
+  "tagline": "The chatbot that took AI mainstream overnight",
+  "description": "OpenAI's ChatGPT uses large language models to answer in natural language, and it raced to 100 million monthly users within two months of release in late 2022, one of the fastest growths for a consumer app. By February 2026 it had 900 million weekly users.",
+  "stats": [
+   {
+    "label": "Released",
+    "value": "30 Nov 2022"
+   },
+   {
+    "label": "100M monthly users",
+    "value": "2 months after launch"
+   },
+   {
+    "label": "Weekly users",
+    "value": "900 million",
+    "note": "Feb 2026"
+   },
+   {
+    "label": "Model type",
+    "value": "Large language model"
+   }
+  ],
+  "facts": [
+   "In October 2025 OpenAI launched ChatGPT Atlas, a browser with the assistant built in.",
+   "As of October 2026 it is the fifth-most-visited website in the world, per Wikipedia."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 160
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: ChatGPT",
+    "url": "https://en.wikipedia.org/wiki/ChatGPT"
+   }
+  ]
+ },
+ {
+  "id": "tay",
+  "name": "Tay",
+  "maker": "Microsoft",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2016,
+  "categories": [
+   "software"
+  ],
+  "tier": "Rare",
+  "tagline": "The Twitter chatbot Microsoft shut down after 16 hours",
+  "description": "Tay launched on Twitter on 23 March 2016, as a chatbot. It soon began posting inflammatory tweets, and Microsoft shut it down after only 16 hours and apologised. It remains a standing lesson in releasing a chatbot onto an open platform.",
+  "stats": [
+   {
+    "label": "Launched",
+    "value": "23 Mar 2016",
+    "note": "Twitter"
+   },
+   {
+    "label": "Lifetime",
+    "value": "16 hours"
+   },
+   {
+    "label": "Related",
+    "value": "Xiaoice",
+    "note": "Microsoft China"
+   }
+  ],
+  "facts": [
+   "Sources said Tay was similar to or based on Xiaoice, which by late 2014 had held more than 40 million conversations.",
+   "Microsoft published an apology on its official blog."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "bot",
+   "hue": 10
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Tay (chatbot)",
+    "url": "https://en.wikipedia.org/wiki/Tay_(chatbot)"
+   }
+  ]
+ },
+ {
+  "id": "dna-nanorobot-2012",
+  "name": "DNA origami nanorobot",
+  "shortName": "DNA nanorobot",
+  "maker": "Harvard Wyss Institute / Church lab",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2012,
+  "categories": [
+   "nano",
+   "medical"
+  ],
+  "tier": "Legendary",
+  "tagline": "A clamshell of folded DNA that opens only for the right cell",
+  "description": "In 2012 Shawn Douglas, Ido Bachelet and George Church folded DNA into a hinged barrel held shut by two DNA-aptamer 'locks'. When both locks bind proteins on a target cell's surface, they act as an AND gate and the barrel opens, releasing its molecular cargo, including antibody fragments. Lab-stage: tested in cell culture on leukemia and lymphoma cells.",
+  "stats": [
+   {
+    "label": "Published",
+    "value": "2012",
+    "note": "Science"
+   },
+   {
+    "label": "Mechanism",
+    "value": "Two DNA aptamer locks",
+    "note": "AND logic gate"
+   },
+   {
+    "label": "Status",
+    "value": "Lab, cell culture",
+    "note": "not tested in people"
+   },
+   {
+    "label": "Cargo",
+    "value": "Antibody fragments",
+    "note": "fluorescent"
+   }
+  ],
+  "facts": [
+   "It selectively targeted leukemia and lymphoma cells in tissue culture and triggered cell-signalling responses.",
+   "It's a hinged DNA-origami barrel."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 190
+  },
+  "sources": [
+   {
+    "label": "Science (2012)",
+    "url": "https://www.science.org/doi/10.1126/science.1214081"
+   },
+   {
+    "label": "Wyss Institute",
+    "url": "https://wyss.harvard.edu/news/researchers-at-harvards-wyss-institute-develop-dna-nanorobot-to-trigger-targeted-therapeutic-responses/"
+   }
+  ]
+ },
+ {
+  "id": "asu-thrombin-nanorobot",
+  "name": "Thrombin-delivering DNA nanorobot",
+  "shortName": "Thrombin nanorobot",
+  "maker": "Arizona State University / NCNST",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2018,
+  "categories": [
+   "nano",
+   "medical"
+  ],
+  "tier": "Epic",
+  "tagline": "Nanorobots that starve a tumour by clotting its blood supply",
+  "description": "In 2018 Hao Yan's team at Arizona State, with Baoquan Ding's group, reported DNA-origami nanotubes carrying the clotting enzyme thrombin. A DNA aptamer that binds nucleolin on tumour blood vessels opens the tube there, exposing thrombin, which clots the vessels and slows tumour growth. Lab-stage, tested in mice only.",
+  "stats": [
+   {
+    "label": "Published",
+    "value": "2018",
+    "note": "Nature Biotechnology"
+   },
+   {
+    "label": "Cargo",
+    "value": "Thrombin"
+   },
+   {
+    "label": "Target",
+    "value": "Tumour blood vessels",
+    "note": "via nucleolin aptamer"
+   },
+   {
+    "label": "Status",
+    "value": "Mouse studies",
+    "note": "not in people"
+   }
+  ],
+  "facts": [
+   "It was tested in breast, melanoma, ovarian and lung cancer mouse models.",
+   "The study reported no systemic clotting or immune response."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 330
+  },
+  "sources": [
+   {
+    "label": "Nature Biotechnology (2018)",
+    "url": "https://www.nature.com/articles/nbt.4071"
+   },
+   {
+    "label": "ASU News",
+    "url": "https://news.asu.edu/20180212-discoveries-cancer-fighting-nanorobots-seek-and-destroy-tumors"
+   }
+  ]
+ },
+ {
+  "id": "nobel-molecular-machines",
+  "name": "Molecular machines (Nobel 2016)",
+  "shortName": "Molecular machines",
+  "maker": "Sauvage · Stoddart · Feringa",
+  "country": "France / UK / Netherlands",
+  "flag": "🏆",
+  "year": 2016,
+  "categories": [
+   "nano",
+   "research"
+  ],
+  "tier": "Mythic",
+  "tagline": "Rings, shuttles and motors built from single molecules",
+  "description": "The 2016 Nobel Prize in Chemistry went to Jean-Pierre Sauvage, Sir Fraser Stoddart and Ben Feringa for the design and synthesis of molecular machines: interlocked rings, rotaxane shuttles and light-driven rotary motors a few nanometres across. They are lab demonstrations, not yet robots with jobs, but they are the real foundation of nanoscale mechanics.",
+  "stats": [
+   {
+    "label": "Prize",
+    "value": "Nobel Chemistry 2016"
+   },
+   {
+    "label": "Winners",
+    "value": "Sauvage, Stoddart, Feringa"
+   },
+   {
+    "label": "Status",
+    "value": "Lab demonstrations"
+   },
+   {
+    "label": "Scale",
+    "value": "Single molecules"
+   }
+  ],
+  "facts": [
+   "Feringa, a Dutch chemist at Groningen, was recognised for molecular machines.",
+   "A molecular machine needs moving parts, an energy input and a task, per the common definition."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 260
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Molecular machine",
+    "url": "https://en.wikipedia.org/wiki/Molecular_machine"
+   },
+   {
+    "label": "Wikipedia: Ben Feringa",
+    "url": "https://en.wikipedia.org/wiki/Ben_Feringa"
+   },
+   {
+    "label": "Wikipedia: Jean-Pierre Sauvage",
+    "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Sauvage"
+   },
+   {
+    "label": "Nobel Prize: 2016 Chemistry",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2016/press-release/"
+   }
+  ]
+ },
+ {
+  "id": "rice-nanocar",
+  "name": "Rice Nanocar",
+  "maker": "Rice University (James Tour)",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2005,
+  "categories": [
+   "nano"
+  ],
+  "tier": "Epic",
+  "tagline": "A car one molecule wide, with buckyball wheels",
+  "description": "In 2005 James Tour's group at Rice built the world's first nanocar: an H-shaped molecular chassis with four fullerene 'wheels'. Dropped on gold and heated to 200 °C, it rolls forwards and backwards as seen through a scanning tunnelling microscope. This first version has no motor.",
+  "stats": [
+   {
+    "label": "Designed",
+    "value": "2005",
+    "note": "Rice University"
+   },
+   {
+    "label": "Chassis",
+    "value": "H-shaped molecule"
+   },
+   {
+    "label": "Wheels",
+    "value": "4 × fullerene"
+   },
+   {
+    "label": "Motion",
+    "value": "Rolls at 200 °C",
+    "note": "seen by STM"
+   }
+  ],
+  "facts": [
+   "Rice's Kevin Kelly confirmed the rolling by pulling the molecule with the microscope tip.",
+   "The original nanocar has no molecular motor, so strictly it isn't a car yet."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 30
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Nanocar",
+    "url": "https://en.wikipedia.org/wiki/Nanocar"
+   }
+  ]
+ },
+ {
+  "id": "nanocar-race",
+  "name": "Nanocar Race",
+  "maker": "CNRS / CEMES Toulouse",
+  "country": "France",
+  "flag": "🇫🇷",
+  "year": 2017,
+  "categories": [
+   "nano"
+  ],
+  "tier": "Epic",
+  "tagline": "The first race between single-molecule vehicles",
+  "description": "On 28–29 April 2017 four molecule-sized vehicles raced on a gold surface in Toulouse, pushed by the tip of a scanning tunnelling microscope. The first Nanocar Race aimed for 100 nanometres and lasted 36 hours; a second was held in 2022.",
+  "stats": [
+   {
+    "label": "Date",
+    "value": "28–29 Apr 2017",
+    "note": "Toulouse"
+   },
+   {
+    "label": "Goal",
+    "value": "100 nm"
+   },
+   {
+    "label": "Duration",
+    "value": "36 hours"
+   },
+   {
+    "label": "Second race",
+    "value": "2022"
+   }
+  ],
+  "facts": [
+   "Announced by the CNRS in November 2015.",
+   "Two more vehicles were remote-controlled over the internet from CEMES-CNRS."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 110
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Nanocar Race",
+    "url": "https://en.wikipedia.org/wiki/Nanocar_Race"
+   }
+  ]
+ },
+ {
+  "id": "xenobots",
+  "name": "Xenobots",
+  "maker": "University of Vermont / Tufts University",
+  "country": "United States",
+  "flag": "🇺🇸",
+  "year": 2020,
+  "categories": [
+   "nano",
+   "research"
+  ],
+  "tier": "Legendary",
+  "tagline": "Living robots designed by an algorithm and assembled from frog cells",
+  "description": "Xenobots are tiny living machines, under a millimetre across, made from skin and heart-muscle cells of the African clawed frog (Xenopus laevis). An evolutionary algorithm designs each body shape in simulation, and the heart cells contract as little motors. They can herd loose cells into new xenobots. Lab-stage; millimetre-scale rather than truly nano.",
+  "stats": [
+   {
+    "label": "Size",
+    "value": "< 1 mm"
+   },
+   {
+    "label": "Made of",
+    "value": "Frog skin + heart cells"
+   },
+   {
+    "label": "Energy",
+    "value": "≈1 week",
+    "note": "own fat and protein"
+   },
+   {
+    "label": "Status",
+    "value": "Lab research",
+    "note": "biodegradable"
+   }
+  ],
+  "facts": [
+   "Designed by computer using trial-and-error evolution in simulation.",
+   "They gather loose cells and shape them into new xenobots with the same ability.",
+   "Scientists debate whether xenobots count as robots or as organisms."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 140
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Xenobot",
+    "url": "https://en.wikipedia.org/wiki/Xenobot"
+   }
+  ]
+ },
+ {
+  "id": "eth-abf",
+  "name": "Artificial bacterial flagella",
+  "shortName": "Bacterial flagella",
+  "maker": "ETH Zurich (Bradley Nelson)",
+  "country": "Switzerland",
+  "flag": "🇨🇭",
+  "year": 2009,
+  "categories": [
+   "nano",
+   "medical"
+  ],
+  "tier": "Rare",
+  "tagline": "A micro-corkscrew steered by a magnetic field",
+  "description": "ETH Zurich's Multi-Scale Robotics Lab built tiny corkscrew swimmers: micrometre-scale helices with a soft-magnetic head. A weak rotating magnetic field of about 1–2 mT spins them like bacterial flagella, letting researchers steer them wirelessly in 3D. Lab-stage microrobots.",
+  "stats": [
+   {
+    "label": "Published",
+    "value": "2009",
+    "note": "Applied Physics Letters"
+   },
+   {
+    "label": "Field",
+    "value": "≈1–2 mT",
+    "note": "rotating magnetic"
+   },
+   {
+    "label": "Speed",
+    "value": "≈5 µm/s",
+    "note": "at 470 rpm"
+   },
+   {
+    "label": "Status",
+    "value": "Lab demonstration"
+   }
+  ],
+  "facts": [
+   "Each has a self-rolled nanoribbon helical tail and a soft-magnetic head.",
+   "They give wireless, 3D propulsion and steering."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "nano",
+   "hue": 205
+  },
+  "sources": [
+   {
+    "label": "ETH Zurich MSRL",
+    "url": "https://msrl.ethz.ch/research/past-research/bio-inspired-helical-swimming-microrobots.html"
+   },
+   {
+    "label": "Applied Physics Letters (2009)",
+    "url": "https://pubs.aip.org/aip/apl/article-abstract/94/6/064107/120988/Artificial-bacterial-flagella-Fabrication-and"
+   }
+  ]
+ },
+ {
+  "id": "optimus-prime",
+  "name": "Optimus Prime",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the truck-driving leader with the Matrix of Leadership",
+  "description": "FICTIONAL. Optimus Prime is the noble supreme commander of the Autobots in their war against the Decepticons. In the toy line and cartoon he transforms into a cab-over semi truck, and he carries the Matrix of Leadership in his chest. He first appeared in 1984. This card's art is original, not official Hasbro artwork.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Autobot",
+    "note": "leader"
+   },
+   {
+    "label": "Vehicle mode",
+    "value": "Semi truck",
+    "note": "said to be based on a 1980 Freightliner FL86"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Peter Cullen",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "Based on 'Battle Convoy', a transforming truck from Takara's Diaclone line; Hasbro bought the licences after the 1983 Tokyo Toy Show.",
+   "Known as Convoy in Japan; his trailer converts to a combat deck holding a scout robot named Roller.",
+   "In The Transformers: The Movie (1986) he is killed in a final fight with Megatron and passes on the Matrix."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 215,
+   "variant": "prime"
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Optimus Prime",
+    "url": "https://en.wikipedia.org/wiki/Optimus_Prime"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
+   }
+  ]
+ },
+ {
+  "id": "bumblebee",
+  "name": "Bumblebee",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the little yellow scout who became everyone's friend",
+  "description": "FICTIONAL. A small, brave Autobot scout and reconnaissance officer, Bumblebee (also called Goldbug and B-127) turns into a yellow Volkswagen Beetle in the original toys and cartoon, and a Chevrolet Camaro in the live-action films. On Earth he becomes best friends with the boy Spike Witwicky. This card's art is original.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Autobot",
+    "note": "scout"
+   },
+   {
+    "label": "Vehicle mode",
+    "value": "VW Beetle",
+    "note": "Camaro in films"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Dan Gilvezan",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "One of the first Transformers toys released in the US, an Autobot 'Mini-Car'.",
+   "With Wheeljack he is one of the first two Transformers to appear on screen.",
+   "Volkswagen did not allow a Beetle in the live-action film, so he became a Chevrolet Camaro."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 48,
+   "variant": "bee"
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Bumblebee (Transformers)",
+    "url": "https://en.wikipedia.org/wiki/Bumblebee_(Transformers)"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
+   }
+  ]
+ },
+ {
+  "id": "starscream",
+  "name": "Starscream",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the Decepticon jet who always wants Megatron's job",
+  "description": "FICTIONAL. A treacherous, boastful air commander and second-in-command of the Decepticons, Starscream spends nearly every episode plotting to overthrow Megatron. He transforms into a jet fighter (an F-22 Raptor in the films). The toy began as a 1983 Diaclone 'Jet Robo'. This card's art is original.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Decepticon",
+    "note": "second-in-command"
+   },
+   {
+    "label": "Vehicle mode",
+    "value": "Fighter jet",
+    "note": "F-22 Raptor in films"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Christopher Collins",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "His toy first appeared in the 1983 Diaclone catalog as one of two colorations of 'Jet Robo'.",
+   "In the Beast Wars series his ghost appears in a far-future timeline.",
+   "In Marvel's comics he led a criminal organisation before joining Megatron."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 350,
+   "variant": "jet"
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Starscream",
+    "url": "https://en.wikipedia.org/wiki/Starscream"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
+   }
+  ]
+ },
+ {
+  "id": "soundwave",
+  "name": "Soundwave",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the Decepticon spymaster who turns into a tape deck",
+  "description": "FICTIONAL. Megatron's loyal communications officer, Soundwave transforms into a cassette deck and keeps miniature cassette 'minions' in his chest. His toy stayed on sale through 1986, longer than most 1984 toys. This card's art is original.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Decepticon",
+    "note": "communications officer"
+   },
+   {
+    "label": "Vehicle mode",
+    "value": "Cassette deck",
+    "note": "Mercedes SLS AMG in Dark of the Moon"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Frank Welker",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "His toy was Takara's 'Cassette Man' Microchange figure, imported by Hasbro in 1984.",
+   "His head design served as the basis for the Decepticon faction logo.",
+   "He returned in Transformers: Dark of the Moon with his minion Laserbeak."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 270,
+   "variant": "tape"
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Soundwave (Transformers)",
+    "url": "https://en.wikipedia.org/wiki/Soundwave_(Transformers)"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
+   }
+  ]
+ },
+ {
+  "id": "megatron",
+  "name": "Megatron",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the tyrant who started life as a toy pistol",
+  "description": "FICTIONAL. Megatron is the tyrannical leader of the Decepticons and archenemy of Optimus Prime. His original 1984 toy folded into a detailed Walther P38 handgun with a scope and silencer, but US toy laws later forced Hasbro to change that, and he has since turned into tanks and aircraft. This card's art is original.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Decepticon",
+    "note": "leader"
+   },
+   {
+    "label": "Original alt-mode",
+    "value": "Walther P38 pistol",
+    "note": "1984 toy"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Frank Welker",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "The original Microchange toy was modelled on the gun from The Man from U.N.C.L.E.",
+   "Since the 1980s, US toy laws led Hasbro to change his alternate mode.",
+   "Voiced by Frank Welker in the 1980s cartoon and film."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 285,
+   "variant": "mega"
+  },
+  "sources": [
+   {
+    "label": "Wikipedia: Megatron",
+    "url": "https://en.wikipedia.org/wiki/Megatron"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
+   }
+  ]
+ },
+ {
+  "id": "ratchet",
+  "name": "Ratchet",
+  "maker": "Hasbro / Takara Tomy (Transformers franchise)",
+  "country": "Cybertron (fictional)",
+  "flag": "🛸",
+  "year": 1984,
+  "categories": [
+   "fiction"
+  ],
+  "tier": "Legend",
+  "fictional": true,
+  "tagline": "Fictional: the Autobots' chief medical officer",
+  "description": "FICTIONAL. Ratchet is the Autobots' Chief Medical Officer: irreverent, party-loving, and quick to fix whatever is broken. He transforms into a white ambulance (the 1984 toy is a retool of Takara's Diaclone Onebox Ambulance) and often ends up on the front line. This card's art is original.",
+  "stats": [
+   {
+    "label": "Status",
+    "value": "FICTIONAL",
+    "note": "character, not a real robot"
+   },
+   {
+    "label": "Faction",
+    "value": "Autobot",
+    "note": "chief medical officer"
+   },
+   {
+    "label": "Vehicle mode",
+    "value": "Ambulance",
+    "note": "Nissan Cherry Vanette-based toy"
+   },
+   {
+    "label": "Voice (1980s)",
+    "value": "Don Messick",
+    "note": "English"
+   }
+  ],
+  "facts": [
+   "The 1984 US toy was a retool of Takara's Diaclone Car Robot No. 4 Onebox Ambulance Type.",
+   "The toy was designed to be piloted: it has a seat where its head would be, and a face sticker.",
+   "In the 1980s cartoon he served as Chief Medical Officer aboard the Ark."
+  ],
+  "image": {
+   "type": "art",
+   "kind": "mech",
+   "hue": 140,
+   "variant": "medic"
+  },
+  "sources": [
+   {
+    "label": "Transformers Wiki: Ratchet (G1)",
+    "url": "https://tfwiki.net/wiki/Ratchet_(G1)"
+   },
+   {
+    "label": "Transformers Wiki: Ratchet toy",
+    "url": "https://tfwiki.net/wiki/Ratchet_(G1)/toys"
+   },
+   {
+    "label": "Wikipedia: Don Messick",
+    "url": "https://en.wikipedia.org/wiki/Don_Messick"
+   },
+   {
+    "label": "Wikipedia: The Transformers (TV series)",
+    "url": "https://en.wikipedia.org/wiki/The_Transformers_(TV_series)"
    }
   ]
  },

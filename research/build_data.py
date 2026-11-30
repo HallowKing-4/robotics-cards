@@ -508,6 +508,10 @@ add(id="yeti",name="Yeti",maker="Dartmouth College / CRREL",country="United Stat
  image=art("rover",195),
  sources=[{"label":"Dartmouth Engineering: Yeti","url":"https://engineering.dartmouth.edu/news/yeti-helps-conquer-some-abominable-polar-hazards"},{"label":"US Army ERDC: Robotic rovers","url":"https://www.erdc.usace.army.mil/Media/Fact-Sheets/Fact-Sheet-Article-View/Article/476652/robotic-rovers/"},{"label":"Dartmouth: Cool Robot performance paper (ICRA 2006)","url":"https://crobots.engineering.dartmouth.edu/papers/Crobots_ICRA_2006.pdf"}])
 
+# ===================== v5 expansion =====================
+for _f in ("more_hum_def.py","more_soft_nano.py","more_fiction.py"):
+    exec(open(_f).read())
+
 # ===================== Dimensions: the live 4D card =====================
 add(id="tesseract",name="Tesseract",shortName="Tesseract",maker="Mathematics · Hinton named it, Schläfli found it",country="Hyperspace",flag="🌀",year=1888,categories=["dimensions"],tier="Mythic",special="dimensions",
  tagline="A real 4D hypercube, rotating live in your hands",
@@ -522,6 +526,50 @@ add(id="tesseract",name="Tesseract",shortName="Tesseract",maker="Mathematics · 
  facts=["The word 'tesseract' was first used by Charles Howard Hinton in his 1888 book A New Era of Thought, from the Greek for 'four rays'.","The tesseract is one of six convex regular 4-polytopes, first described by Ludwig Schläfli in the mid-19th century.","Salvador Dalí's 1954 painting Corpus Hypercubus shows an unfolded tesseract, the 'Dalí cross' of 8 cubes.","A tesseract has 261 distinct nets (unfoldings) that can each tile 3-space."],
  image=art("tesseract",270),
  sources=[{"label":"Wikipedia: Tesseract","url":W+"Tesseract"},{"label":"Wikipedia: 16-cell","url":W+"16-cell"},{"label":"Wikipedia: 24-cell","url":W+"24-cell"},{"label":"Wolfram MathWorld: Tesseract","url":"https://mathworld.wolfram.com/Tesseract.html"},{"label":"Wikipedia: Corpus Hypercubus","url":W+"Corpus_Hypercubus"}])
+
+
+# ---------- v5: vivid rewrite of selected existing cards (facts unchanged) ----------
+REWRITE={
+"unimate":("The arm that clocked in at General Motors in 1961","On a General Motors line in Ewing Township, New Jersey, a 4,000-pound hydraulic arm quietly changed manufacturing in 1961. Unimate lifted red-hot die castings and welded them onto car bodies, work that burned and endangered people. It was the first industrial robot, and it was taught rather than coded: you moved its gripper by hand while it recorded positions on a magnetic drum."),
+"shakey":("A wobbling robot that thought before it moved","Shakey, built at SRI in the 1960s, was the first mobile robot to break a command into steps and plan how to carry it out, merging logical reasoning with physical action. A TV camera and bump detectors fed an off-board computer, and the whole machine shook so much it earned its name. The ideas it birthed, from A* search to STRIPS planning, still run inside modern AI and navigation."),
+"canadarm":("Canada's 15-metre arm, reaching out of the Shuttle's cargo bay","From the Space Shuttle's payload bay, Canada's arm deployed, maneuvered and captured payloads for three decades, from its debut on STS-2 in 1981 to its retirement in July 2011 after STS-135. After the Columbia disaster it was paired with the Orbiter Boom Sensor System to inspect the shuttle's heat shield."),
+"sojourner":("A 10.6-kg pioneer that proved wheels work on Mars","On 4 July 1997 a small six-wheeled rover rolled off the Mars Pathfinder lander in Ares Vallis and proved that wheeled exploration of another planet was possible. It was planned for 7 sols and lasted 83, never straying far from the lander that relayed its messages to Earth."),
+"opportunity":("Designed for 90 sols. Lasted 14 years.","Opportunity landed in Meridiani Planum on 25 January 2004 and simply refused to quit: 5,111 sols, 45 kilometres of driving, the Heat Shield Rock meteorite, and Victoria crater along the way. It lived 57 times its design life, and went silent on 10 June 2018, in the middle of a planet-wide dust storm."),
+"curiosity":("A nuclear-powered science lab the size of a car","After a journey of about 560 million kilometres, Curiosity touched down in Gale crater less than 2.4 km from the centre of its target, and has been climbing Mount Sharp for over a decade, far past its two-year primary mission."),
+"perseverance":("Collecting the first samples meant for return from Mars","Perseverance is working through the ancient delta of Jezero Crater, a former lake, drilling rock cores and sealing them in tubes for a possible trip to Earth. Its MOXIE experiment made 122 grams of oxygen from Martian carbon dioxide, and in July 2024 it found Cheyava Falls, a rock with a possible biosignature."),
+"ingenuity":("First powered, controlled flight on another planet","On 19 April 2021 a 1.8-kilogram helicopter lifted off Mars, where the air is about one hundredth as dense as Earth's, like flying at roughly 27,000 m here. Ingenuity was planned for five flights and completed 72, until its rotor blades broke on landing from flight 72 on 18 January 2024."),
+"valkyrie":("NASA's disaster-response humanoid, aimed at future space helpers","NASA built Valkyrie for the DARPA Robotics Challenge and as a step toward humanoid helpers on future space missions. Design began in October 2012, and the first prototype was finished in July 2013; at the December 2013 Trials it scored no points, which NASA blamed on a network problem."),
+"asimo":("The humanoid that taught the world to love robots","Honda's ASIMO grew from a decade of walking research, was unveiled in October 2000, and then spent 22 years walking, running, climbing stairs and touring the world. Honda retired it in 2022 to focus on avatar-style robotics, reusing its technology in other projects."),
+"aibo":("The robot dog that became a design icon","AIBO, short for Artificial Intelligence roBOt and the Japanese word for 'pal', was the first mass-market entertainment robot pet. Its first batch sold out in minutes, the design won Japan's Good Design Grand Prize, and a new generation returned in 2018."),
+"roomba":("A reflex-driven vacuum that moved into millions of homes","Launched in September 2002, the Roomba Intelligent FloorVac made household robots mainstream with no map at all: simple reflexes, plus infrared cliff sensors that stop it falling down stairs, following Rodney Brooks' idea that robots can act like insects with simple, tuned behaviors."),
+"atlas":("The humanoid that learned to backflip","Unveiled in 2013 with DARPA funding for disaster response, Atlas grew into the most athletic humanoid ever filmed: jumping on boxes and landing a backflip in 2017, running a parkour course in 2021. Its hydraulic generation ended in 2024 and an all-electric Atlas followed."),
+"bigdog":("The mule-sized robot that went viral, then went quiet","BigDog, created in 2005 with Harvard's Concord Field Station and funded by DARPA, was a mule-sized legged robot meant to carry gear for soldiers over terrain too rough for wheels or tracks. It went viral, but the project was shelved when its gas engine proved too loud for combat."),
+"spot":("The first commercial legged robot from Boston Dynamics","Revealed in June 2016 at just 25 kilograms, Spot became Boston Dynamics' first commercially available robot in 2019. Its SDK went public on GitHub in January 2020, general sales opened on 16 June 2020, and it now works in inspection, construction and public safety."),
+"optimus":("Tesla's general-purpose humanoid","Announced as the Tesla Bot at AI Day on 19 August 2021, Optimus appeared as a prototype in 2022 and as a lighter Gen 2 in December 2023, said to be 10 kg lighter than Gen 1 and to walk 30% faster."),
+"icefin":("A torpedo-shaped robot that swam under Thwaites Glacier","Icefin is a slim, torpedo-shaped robot built to be lowered through boreholes in Antarctic ice. In January 2020, through a hole melted by a hot-water drill, it slipped into the ocean beneath Thwaites Glacier and observed the ice base and seafloor; a 2023 Nature paper used its data to measure ocean conditions near the grounding zone."),
+"nereid-ui":("A hybrid ROV that cruised beneath Arctic sea ice","Tethered to the icebreaker Polarstern by an extremely thin fibre-optic line, Nereid Under Ice made four dives beneath moving Arctic sea ice in July 2014, up to 800 m from the ship. The tether failed on three of the dives, and the vehicle was recovered acoustically."),
+"yeti":("A GPS-guided rover that scans polar ice for hidden crevasses","Yeti is a four-wheeled, GPS-guided rover that tows ground-penetrating radar across polar ice to find crevasses before traverse convoys drive over them. Deployed on Greenland's Inland Traverse and the 1,031-mile South Pole Traverse from McMurdo Station, it was probably the first robot to identify hazards hidden under thin snow cover in the field."),
+}
+COST={ # id: (usd, value, note, source label, url)
+"perseverance":(2_750_000_000,"≈$2.75 billion","NASA's planned investment over 11 years","Wikipedia: Perseverance (rover)",W+"Perseverance_(rover)"),
+"curiosity":(3_200_000_000,"$3.2 billion","life-cycle cost, 2020 dollars","Wikipedia: Curiosity (rover)",W+"Curiosity_(rover)"),
+"ingenuity":(80_000_000,"≈$80 million","to build; ≈$5M to operate","Wikipedia: Ingenuity (helicopter)",W+"Ingenuity_(helicopter)"),
+"davinci":(2_000_000,"≈$2 million","per system","Wikipedia: da Vinci Surgical System",W+"Da_Vinci_Surgical_System"),
+}
+NEWCOST={"mq9-reaper":"Unit cost (avg)","rq4-global-hawk":"Flyaway cost","x47b":"Program cost","mq25-stingray":"Dev. contract","sea-hunter":"Prototype cost","xq58-valkyrie":"Target unit cost"}
+for r in R:
+    if r["id"] in REWRITE: r["tagline"],r["description"]=REWRITE[r["id"]]
+    if r["id"] in COST:
+        usd,val,note,lab,url=COST[r["id"]]
+        r["costUsd"]=usd
+        r["stats"].insert(1,S("Cost",val,note))
+        if all(x["url"]!=url for x in r["sources"]): r["sources"].append({"label":lab,"url":url})
+    if r["id"]=="scaneagle" and "defense" not in r["categories"]: r["categories"].append("defense")
+    # new high-roller cards: make sure the cost stat is the 2nd stat so it shows on the card face
+    if r["id"] in NEWCOST:
+        st=[x for x in r["stats"] if x["label"]==NEWCOST[r["id"]]]
+        if st:
+            r["stats"].remove(st[0]); r["stats"].insert(1,st[0])
 
 json.dump(R,open("../src/data/robots.json","w"),indent=1,ensure_ascii=False)
 print(len(R),"robots")
