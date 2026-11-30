@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import type { Robot } from '../types'
-import { CATEGORY_ICONS, CATEGORY_LABELS } from '../types'
+import { CATEGORY_ICONS, CATEGORY_LABELS, HIGH_ROLLER_USD } from '../types'
 import { useTilt } from '../hooks'
 import { RobotArt } from './RobotArt'
 
@@ -71,6 +71,8 @@ export function CardFront({
         <div className={`art${robot.image.type === 'photo' && robot.image.studio ? ' art-studio' : ''}`}>
           {liveArt ?? <CardArt robot={robot} />}
           {!liveArt && <span className="art-fade" />}
+          {robot.fictional && <span className="fic-ribbon">Fictional</span>}
+          {!robot.fictional && (robot.costUsd ?? 0) >= HIGH_ROLLER_USD && <span className="hr-ribbon">💰 High roller</span>}
           <span className="year-chip">{robot.year}</span>
           <span className="cat-chip">
             {CATEGORY_ICONS[cat]} {CATEGORY_LABELS[cat]}
@@ -121,7 +123,7 @@ export function RobotCard({
       className={`card tier-${robot.tier.toLowerCase()}${seen ? ' seen' : ''}`}
       style={style}
       onClick={() => onOpen(robot.id)}
-      aria-label={`${robot.name}, ${robot.tier} ${CATEGORY_LABELS[robot.categories[0]]}, ${robot.year}`}
+      aria-label={`${robot.name}${robot.fictional ? ' (fictional)' : ''}, ${robot.tier} ${CATEGORY_LABELS[robot.categories[0]]}, ${robot.year}`}
       {...handlers}
     >
       <div className="card-inner">

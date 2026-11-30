@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Robot } from '../types'
-import { CATEGORY_ICONS, CATEGORY_LABELS } from '../types'
+import { CATEGORY_ICONS, CATEGORY_LABELS, HIGH_ROLLER_USD } from '../types'
 import { useTilt } from '../hooks'
+import { useSpin } from '../useSpin'
 import { CardFront } from './Card'
 import { TessController } from '../tesseract/controller'
 import { TesseractCanvas } from '../tesseract/TesseractCanvas'
@@ -20,16 +21,21 @@ export function Detail({
   onPrev: () => void
   onNext: () => void
 }) {
-  const [flipped, setFlipped] = useState(false)
+  const [cssFlipped, setCssFlipped] = useState(false)
+  const [sbs, setSbs] = useState(false)
   const { ref, handlers, style } = useTilt<HTMLDivElement>(10)
   const sheet = useRef<HTMLDivElement>(null)
   const [ctl] = useState(() => new TessController())
   const live = robot.special === 'dimensions'
+  const spin = useSpin({ enabled: !live && !sbs, resetKey: robot.id })
+  const flipped = live ? cssFlipped : spin.flipped
 
-  const toggleFlip = () => setFlipped((f) => !f)
+  const toggleFlip = () => (live ? setCssFlipped((f) => !f) : spin.flip())
+  const flipRef = useRef(toggleFlip)
+  flipRef.current = toggleFlip
 
   useEffect(() => {
-    setFlipped(false)
+    setCssFlipped(false)
     sheet.current?.scrollTo({ top: 0 })
   }, [robot.id])
 
@@ -38,7 +44,7 @@ export function Detail({
       if (e.key === 'Escape') onClose()
       if (e.key === 'ArrowLeft') onPrev()
       if (e.key === 'ArrowRight') onNext()
-      if (e.key === 'f' || e.key === 'F') setFlipped((f) => !f)
+      if (e.key === 'f' || e.key === 'F') flipRef.current()
     }
     window.addEventListener('keydown', onKey)
     const prev = document.body.style.overflow
@@ -72,10 +78,10 @@ export function Detail({
           </div>
         </div>
 
-        <div className="sheet-body">
-          <div className="hero">
-            <div className="flip-wrap" ref={ref} style={style} {...handlers}>
-              <div className={`flip${flipped ? ' flipped' : ''}`}>
+        <div className={`sheet-body${sbs ? ' sbs' : ''}`}>
+          <div className={`hero${sbs ? ' sbs' : ''}`}>
+            <div className={`flip-wrap${live ? '' : ' spinnable'}`} ref={ref} style={style} {...handlers} {...(live ? {} : spin.handlers)}>
+              <div ref={spin.rootRef} className={`flip${live ? ' css-flip' : ''}${flipped ? ' flipped' : ''}`}>
                 <div className={`card big tier-${robot.tier.toLowerCase()}${live ? ' live-card' : ''}`}>
                   <div className="card-inner">
                     <CardFront
@@ -166,7 +172,7 @@ export function Detail({
                           ) : live ? (
                             <>Live render: original WebGL code. All 4D math is computed in float64.</>
                           ) : (
-                            <>Illustration: original stylized artwork.</>
+                            <>{robot.fictional ? 'FICTIONAL character. Original stylized art, not official artwork.' : 'Illustration: original stylized artwork.'}</>
                           )}
                         </p>
                       </div>
@@ -177,9 +183,19 @@ export function Detail({
                 </div>
               </div>
             </div>
-            <button type="button" className="flip-hint" onClick={toggleFlip} aria-pressed={flipped}>
-              {flipped ? 'Show front of card' : live ? 'Flip for the explanation' : 'Flip for specs, facts & sources'}
-            </button>
+            <div className="hero-actions">
+              {!sbs && (
+                <button type="button" className="flip-hint" onClick={toggleFlip} aria-pressed={flipped}>
+                  {flipped ? 'Show front' : live ? 'Flip for the explanation' : 'Flip card'}
+                </button>
+              )}
+              {!live && (
+                <button type="button" className={`flip-hint alt${sbs ? ' wide' : ''}`} onClick={() => setSbs((v) => !v)} aria-pressed={sbs}>
+                  {sbs ? 'Back to 3D card' : 'Side by side'}
+                </button>
+              )}
+            </div>
+            {!live && !sbs && <p className="spin-hint">Drag or flick the card to spin it</p>}
             {live && <TesseractControls ctl={ctl} />}
           </div>
 
@@ -196,7 +212,14 @@ export function Detail({
                 </span>
               ))}
               <span className="chip static tier-chip">{robot.tier}</span>
+              {(robot.costUsd ?? 0) >= HIGH_ROLLER_USD && !robot.fictional && <span className="chip static rich">💰 High roller</span>}
+              {robot.fictional && <span className="chip static fic">FICTIONAL</span>}
             </div>
+            {robot.fictional && (
+              <p className="fic-note">
+                This is a fictional character, not a real robot. Transformers is a trademark of Hasbro and Takara Tomy; this card is an unofficial fan reference with original artwork and no official logos or insignia.
+              </p>
+            )}
             <p className="desc">{robot.description}</p>
 
             <h4>Specs</h4>
@@ -247,7 +270,7 @@ export function Detail({
                   by {credit.author}, {credit.licenseUrl ? <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a> : credit.license}, via Wikimedia Commons.
                 </>
               ) : (
-                <>Illustration: original stylized artwork (no licensed photo bundled yet).</>
+                <>{robot.fictional ? 'Original stylized illustration (not official artwork).' : 'Illustration: original stylized artwork (no licensed photo bundled yet).'}</>
               )}
             </p>
           </div>
