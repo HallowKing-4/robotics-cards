@@ -133,6 +133,7 @@ h1 {
 .tier-rare { --c1: #6bb5ff; --c2: #2c58ff; --glow: 70, 140, 255; --foil-idle: 0; --foil-hover: 0.35; }
 .tier-epic { --c1: #d08bff; --c2: #6a3bff; --glow: 160, 90, 255; --foil-idle: 0.06; --foil-hover: 0.5; }
 .tier-legendary { --c1: #ffe08a; --c2: #ff9a2e; --glow: 255, 175, 60; --foil-idle: 0.18; --foil-hover: 0.5; }
+.tier-legend { --c1: #ff9a4d; --c2: #7a3dff; --glow: 255, 120, 70; --foil-idle: 0.3; --foil-hover: 0.6; }
 .tier-mythic { --c1: #ff5fa8; --c2: #3db8ff; --glow: 150, 120, 255; --foil-idle: 0.34; --foil-hover: 0.6; }
 
 .face {
@@ -142,6 +143,7 @@ h1 {
   container-type: inline-size; background: linear-gradient(140deg, var(--c1), var(--c2));
 }
 .tier-mythic .face { background: conic-gradient(from var(--ang), #ff3d9a, #ffd23d, #3dffb0, #3db8ff, #a63dff, #ff3d9a); animation: spin 7s linear infinite; }
+.tier-legend .face { background: conic-gradient(from var(--ang), #ff3d3d, #ffb13d, #fff0a0, #35d0ff, #7a3dff, #ff3d3d); animation: spin 9s linear infinite; }
 @keyframes spin { to { --ang: 360deg; } }
 .frame {
   position: absolute; inset: 2.4cqw; border-radius: 4cqw; padding: 3.2cqw 3.6cqw 3cqw; display: flex; flex-direction: column; gap: 1.4cqw; overflow: hidden;
@@ -246,29 +248,45 @@ button.face.front { z-index: 2; border: 0; padding: 0; width: 100%; height: 100%
   transform-style: preserve-3d; -webkit-transform-style: preserve-3d;
   box-shadow: 0 0 0 1px rgba(var(--glow), 0.4), 0 30px 70px -20px rgba(var(--glow), 0.9), 0 0 80px -10px rgba(var(--glow), 0.5); }
 .card.big .card-inner { transform-style: preserve-3d; -webkit-transform-style: preserve-3d; }
-/* Faces animate independently so the back stays readable even if a parent (overflow/filter)
-   flattens preserve-3d in WebKit. Opacity is a real (non-zero) transition — WebKit can
-   drop a 0s/delayed opacity change on the first flip, leaving the back invisible. */
-.flip .face {
-  transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.28s linear 0.18s,
-    -webkit-transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.flip .face.front {
-  transform: rotateY(0deg); -webkit-transform: rotateY(0deg);
-  opacity: 1; z-index: 2;
-}
-.flip .face.back {
-  transform: rotateY(180deg); -webkit-transform: rotateY(180deg);
-  opacity: 0; z-index: 1; pointer-events: none;
-}
-.flip.flipped .face.front {
-  transform: rotateY(-180deg); -webkit-transform: rotateY(-180deg);
-  opacity: 0; z-index: 1; pointer-events: none;
-}
-.flip.flipped .face.back {
-  transform: rotateY(0deg); -webkit-transform: rotateY(0deg);
-  opacity: 1; z-index: 2; pointer-events: auto;
-}
+/* Faces are positioned by JS (src/useSpin.ts): each gets its own perspective()+rotateY and a soft
+   opacity ramp, so the card spins in 3D even where WebKit flattens preserve-3d through ancestors.
+   The live tesseract card keeps the simple CSS flip below (.css-flip). */
+.flip .face { will-change: transform, opacity; }
+.flip .face::after { content: ''; position: absolute; inset: 0; background: #000; opacity: var(--shade, 0); pointer-events: none; z-index: 5; border-radius: inherit; }
+.flip .face.back { opacity: 0; z-index: 1; pointer-events: none; transform: perspective(1100px) rotateY(180deg); -webkit-transform: perspective(1100px) rotateY(180deg); }
+.flip.flipped .face.front { pointer-events: none; }
+.flip.flipped .face.back { pointer-events: auto; }
+.flip-wrap.spinnable { touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.flip-wrap.spinnable:active { cursor: grabbing; }
+.flip.css-flip .face { transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.28s linear 0.18s, -webkit-transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.flip.css-flip .face::after { display: none; }
+.flip.css-flip .face.front { transform: rotateY(0deg); -webkit-transform: rotateY(0deg); opacity: 1; z-index: 2; }
+.flip.css-flip .face.back { transform: rotateY(180deg); -webkit-transform: rotateY(180deg); opacity: 0; z-index: 1; pointer-events: none; }
+.flip.css-flip.flipped .face.front { transform: rotateY(-180deg); -webkit-transform: rotateY(-180deg); opacity: 0; z-index: 1; pointer-events: none; }
+.flip.css-flip.flipped .face.back { transform: rotateY(0deg); -webkit-transform: rotateY(0deg); opacity: 1; z-index: 2; pointer-events: auto; }
+.hero-actions { display: flex; gap: 10px; width: min(86vw, 360px); }
+.hero-actions .flip-hint { flex: 1; width: auto; min-width: 0; padding: 12px 10px; }
+.flip-hint.alt { background: rgba(160, 180, 255, 0.16); color: #dfe6ff; box-shadow: inset 0 0 0 1px rgba(160, 180, 255, 0.5); }
+.flip-hint.alt[aria-pressed="true"] { background: #c9b8ff; color: #120a26; }
+.flip-hint.alt.wide { flex-basis: 100%; }
+.spin-hint { margin: -4px 0 0; font-size: 13px; letter-spacing: 0.08em; color: var(--dim); text-transform: uppercase; }
+/* Side by side: front and back shown together (stacked on narrow screens). */
+.hero.sbs { align-items: center; }
+.hero.sbs .flip-wrap { width: min(94vw, 780px); aspect-ratio: auto; height: auto; }
+.hero.sbs .flip, .hero.sbs .card.big, .hero.sbs .card-inner { position: relative; height: auto; width: 100%; }
+.hero.sbs .flip { display: block; }
+.hero.sbs .card.big { box-shadow: none; aspect-ratio: auto; }
+.hero.sbs .card-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 3%; transform: none; }
+.hero.sbs .face { position: relative; inset: auto; aspect-ratio: 5 / 7; transform: none !important; -webkit-transform: none !important; opacity: 1 !important; z-index: auto !important; pointer-events: auto !important;
+  box-shadow: 0 0 0 1px rgba(var(--glow), 0.4), 0 26px 60px -22px rgba(var(--glow), 0.9); border-radius: 5.2% / 3.7%; }
+.hero.sbs .face::after { display: none; }
+.hero.sbs .face.back .frame { overflow-y: auto; }
+.hero.sbs .flip-hint.alt { flex-basis: auto; }
+.hero.sbs .hero-actions { width: min(94vw, 780px); justify-content: center; }
+.hero.sbs .hero-actions .flip-hint { max-width: 360px; }
+.sheet-body.sbs { grid-template-columns: 1fr !important; }
+.hero.sbs { position: static !important; }
+@media (max-width: 640px) { .hero.sbs .card-inner { grid-template-columns: 1fr; gap: 16px; } .hero.sbs .flip-wrap { width: min(86vw, 360px); } .hero.sbs .hero-actions { width: min(86vw, 360px); } }
 .flip-hint {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 48px; width: min(86vw, 360px); box-sizing: border-box;
@@ -313,8 +331,9 @@ button.face.front { z-index: 2; border: 0; padding: 0; width: 100%; height: 100%
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001s !important; animation-iteration-count: 1 !important; transition-duration: 0.001s !important; }
   .card, .flip-wrap { transform: none !important; -webkit-transform: none !important; }
-  .flip .face.front, .flip.flipped .face.back { transform: none !important; -webkit-transform: none !important; }
-  .flip .face.back, .flip.flipped .face.front { transform: none !important; -webkit-transform: none !important; }
+  .flip.css-flip .face.front, .flip.css-flip.flipped .face.back { transform: none !important; -webkit-transform: none !important; }
+  .flip.css-flip .face.back, .flip.css-flip.flipped .face.front { transform: none !important; -webkit-transform: none !important; }
+  .flip-wrap.spinnable { cursor: default; }
 }
 
 /* ---------- Dimensions card: live WebGL tesseract ---------- */
@@ -356,3 +375,18 @@ button.face.front { z-index: 2; border: 0; padding: 0; width: 100%; height: 100%
 .card.live-card .foil { animation: none; background-position: 40% 40%, 0 0; }
 /* While a card is open, freeze the animated page/grid layers underneath it (saves battery). */
 html.detail-open .cosmos::before, html.detail-open .cosmos::after, html.detail-open main.grid .face, html.detail-open main.grid .foil { animation-play-state: paused; }
+
+/* ---------- v5: fiction label, high roller ---------- */
+.fic-ribbon, .hr-ribbon { position: absolute; top: 1.8cqw; z-index: 3; padding: 0.7cqw 2.2cqw; border-radius: 99px; font-family: var(--font-d); font-size: 3cqw; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.fic-ribbon { left: 2cqw; color: #1a0b00; background: linear-gradient(90deg, #ffb13d, #ff6a3d); box-shadow: 0 0 2cqw rgba(255, 130, 60, 0.6); }
+.hr-ribbon { right: 2cqw; color: #1b1500; background: linear-gradient(90deg, #ffe58a, #ffb81f); box-shadow: 0 0 2cqw rgba(255, 200, 60, 0.55); letter-spacing: 0.08em; }
+.chip.rich { border-color: rgba(255, 200, 60, 0.6); color: #ffe9a8; }
+.chip.rich.on { background: linear-gradient(135deg, rgba(255, 200, 60, 0.3), rgba(255, 120, 60, 0.25)); border-color: #ffc83c; box-shadow: 0 0 16px rgba(255, 200, 60, 0.35); }
+.chip.fic { border-color: rgba(255, 140, 60, 0.7); color: #ffb78a; font-weight: 800; letter-spacing: 0.1em; }
+.fic-note { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; font-size: 14px; line-height: 1.4; color: #ffd2b0; background: rgba(255, 120, 60, 0.1); border: 1px solid rgba(255, 140, 60, 0.4); }
+
+/* 3D spin: the card box ring would sit behind the rotating faces, so the glow moves onto the faces themselves */
+.flip:not(.css-flip) .card.big { box-shadow: none; }
+.flip:not(.css-flip) .face { box-shadow: 0 0 0 1px rgba(var(--glow), 0.45), 0 26px 60px -22px rgba(var(--glow), 0.85); }
+.hero.sbs .flip-badge { display: none; }
+@media (min-width: 820px) { .hero.sbs .flip-wrap { width: 100%; max-width: 780px; } }

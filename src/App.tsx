@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import data from './data/robots.json'
 import type { Robot } from './types'
-import { CATEGORY_ICONS, CATEGORY_LABELS, TIER_ORDER } from './types'
+import { CATEGORY_ICONS, CATEGORY_LABELS, HIGH_ROLLER_USD, TIER_ORDER } from './types'
 import { RobotCard } from './components/Card'
 import { Detail } from './components/Detail'
 
@@ -9,7 +9,8 @@ const robots = data as unknown as Robot[]
 const decadeOf = (y: number) => `${Math.floor(y / 10) * 10}s`
 const SEEN_KEY = 'robocodex.seen.v1'
 
-type Sort = 'rarity' | 'oldest' | 'newest' | 'az'
+type Sort = 'rarity' | 'oldest' | 'newest' | 'az' | 'priciest'
+const isRich = (r: Robot) => (r.costUsd ?? 0) >= HIGH_ROLLER_USD
 
 function loadSeen(): Set<string> {
   try {
@@ -64,6 +65,7 @@ export default function App() {
     robots.forEach((r) => r.categories.forEach((c) => m.set(c, (m.get(c) ?? 0) + 1)))
     return [...m.entries()].sort((a, b) => b[1] - a[1])
   }, [])
+  const richCount = useMemo(() => robots.filter(isRich).length, [])
   const eras = useMemo(() => [...new Set(robots.map((r) => decadeOf(r.year)))].sort(), [])
   const countries = useMemo(
     () => [...new Set(robots.filter((r) => !r.special).flatMap((r) => (r.region ? [r.country, r.region] : [r.country])))].sort(),
@@ -76,7 +78,9 @@ export default function App() {
     const list = robots
       .map((r, i) => ({ r, i }))
       .filter(({ r }) => {
-        if (cat !== 'all' && !r.categories.includes(cat)) return false
+        if (cat === 'highroller') {
+          if (!isRich(r)) return false
+        } else if (cat !== 'all' && !r.categories.includes(cat)) return false
         if (era !== 'all' && decadeOf(r.year) !== era) return false
         if (country !== 'all' && r.country !== country && r.region !== country) return false
         if (maker !== 'all' && r.maker !== maker) return false
@@ -91,6 +95,7 @@ export default function App() {
       if (sort === 'oldest') return a.r.year - b.r.year
       if (sort === 'newest') return b.r.year - a.r.year
       if (sort === 'az') return a.r.name.localeCompare(b.r.name)
+      if (sort === 'priciest') return (b.r.costUsd ?? -1) - (a.r.costUsd ?? -1) || a.r.name.localeCompare(b.r.name)
       return TIER_ORDER.indexOf(b.r.tier) - TIER_ORDER.indexOf(a.r.tier) || a.r.year - b.r.year
     })
     return list
@@ -132,7 +137,7 @@ export default function App() {
             <span className="logo-mark" aria-hidden>◈</span>
             <div>
               <h1>ROBOCODEX</h1>
-              <p>The encyclopedia of real robots, forged as collector cards</p>
+              <p>The encyclopedia of robots, forged as collector cards</p>
             </div>
           </div>
           <div className="progress" aria-label={`${seen.size} of ${robots.length} cards inspected`}>
@@ -174,6 +179,9 @@ export default function App() {
         <nav className="chips scroll" aria-label="Categories">
           <button className={`chip${cat === 'all' ? ' on' : ''}`} onClick={() => setCat('all')}>
             All <small>{robots.length}</small>
+          </button>
+          <button className={`chip rich${cat === 'highroller' ? ' on' : ''}`} onClick={() => setCat(cat === 'highroller' ? 'all' : 'highroller')}>
+            💰 High roller <small>{richCount}</small>
           </button>
           {categories.map(([c, n]) => (
             <button key={c} className={`chip${cat === c ? ' on' : ''}`} onClick={() => setCat(cat === c ? 'all' : c)}>
@@ -226,6 +234,7 @@ export default function App() {
               <option value="oldest">Oldest first</option>
               <option value="newest">Newest first</option>
               <option value="az">A → Z</option>
+              <option value="priciest">Priciest first</option>
             </select>
           </label>
         </div>
@@ -257,7 +266,7 @@ export default function App() {
 
         <footer className="site-foot">
           <p>
-            {robots.length} real robots. Facts are sourced from manufacturer pages, NASA and Wikipedia; fields are left blank rather than guessed. Photos are from
+            {robots.filter((r) => !r.fictional).length} real robots, bots and machines, plus {robots.filter((r) => r.fictional).length} clearly labeled fictional legends. Facts are sourced from manufacturer pages, NASA and Wikipedia; fields are left blank rather than guessed. Photos are from
             Wikimedia Commons and NASA with attribution on each card.
           </p>
         </footer>
