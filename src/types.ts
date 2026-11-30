@@ -1,4 +1,4 @@
-export type Tier = 'Common' | 'Rare' | 'Epic' | 'Legendary' | 'Mythic'
+export type Tier = 'Common' | 'Rare' | 'Epic' | 'Legendary' | 'Mythic' | 'Legend'
 
 export interface Stat {
   label: string
@@ -24,8 +24,10 @@ export interface PhotoImage {
 
 export interface ArtImage {
   type: 'art'
-  kind: 'humanoid' | 'arm' | 'implement' | 'pod' | 'rover' | 'sub' | 'hand' | 'tesseract'
+  kind: 'humanoid' | 'arm' | 'implement' | 'pod' | 'rover' | 'sub' | 'hand' | 'tesseract' | 'aircraft' | 'quad' | 'tank' | 'vessel' | 'bot' | 'nano' | 'dog' | 'mech'
   hue: number
+  /** art sub-style (e.g. which Cybertronian silhouette for kind 'mech') */
+  variant?: string
 }
 
 export interface Robot {
@@ -37,6 +39,10 @@ export interface Robot {
   region?: string
   /** 'dimensions' = a live interactive card (WebGL tesseract) instead of a robot photo */
   special?: 'dimensions'
+  /** true for fictional characters (Fiction / Legends) */
+  fictional?: boolean
+  /** approximate cost in US dollars; >= $1M earns the High roller tag */
+  costUsd?: number
   /** optional plain-language sections shown before Facts */
   sections?: { title: string; body: string }[]
   flag: string
@@ -51,7 +57,9 @@ export interface Robot {
   sources: { label: string; url: string }[]
 }
 
-export const TIER_ORDER: Tier[] = ['Common', 'Rare', 'Epic', 'Legendary', 'Mythic']
+/** 'Legend' (fictional characters) sorts last so real robots lead the rarity sort */
+export const TIER_ORDER: Tier[] = ['Legend', 'Common', 'Rare', 'Epic', 'Legendary', 'Mythic']
+export const HIGH_ROLLER_USD = 1_000_000
 
 export const CATEGORY_LABELS: Record<string, string> = {
   humanoid: 'Humanoid',
@@ -59,7 +67,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   industrial: 'Industrial arm',
   space: 'Space & planetary',
   surgical: 'Surgical',
-  drone: 'Drone',
+  drone: 'Drones & aerial',
   research: 'Research',
   consumer: 'Consumer',
   agricultural: 'Agricultural',
@@ -69,6 +77,10 @@ export const CATEGORY_LABELS: Record<string, string> = {
   medical: 'Medical & assistive',
   service: 'Service & logistics',
   dimensions: 'Dimensions',
+  defense: 'Defense & military',
+  software: 'Internet & software bots',
+  nano: 'Nano',
+  fiction: 'Fiction / Legends',
 }
 
 export const CATEGORY_ICONS: Record<string, string> = {
@@ -87,4 +99,8 @@ export const CATEGORY_ICONS: Record<string, string> = {
   medical: '🦿',
   service: '📦',
   dimensions: '🌀',
+  defense: '🛡️',
+  software: '🌐',
+  nano: '🧬',
+  fiction: '🛸',
 }
