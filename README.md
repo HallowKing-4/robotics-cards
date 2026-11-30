@@ -40,6 +40,17 @@ All content lives in **`src/data/robots.json`** (an array). Add an object:
 Put the image in `public/art/` (WebP, ≤1000px). Set `"studio": true` for photos with a white background (they get a light studio backdrop).
 Category names/icons are in `src/types.ts`. The grid/filters adapt automatically to whatever is in the JSON.
 
+## v5 (v1.4.0) — what's new
+
+- **117 cards**: 111 real + 6 clearly-labelled **Fiction / Legends** (Transformers: Optimus Prime, Bumblebee, Starscream, Soundwave, Megatron, Ratchet). Fiction cards use tier `Legend`, `fictional: true`, a "FICTIONAL" status stat, and original stylized art (no official artwork, logos or insignia).
+- New categories: **Internet & software bots**, **Nano robots** (each nano card states lab / experimental / clinical status), **Fiction / Legends**; many more humanoids (historic + modern) and drones & defense systems.
+- **High roller / Priciest**: cards with `costUsd >= 1,000,000` get a ribbon, a Cost stat and the "High roller" chip; the sort menu has "Priciest first".
+- **3D spin** in card detail: drag/flick to spin with momentum (real front/back faces, settles face-forward), "Side by side" toggle, Flip button kept. Built for iOS Safari / WebKit (independent faces, `-webkit-` prefixes, opacity fallback). Honors `prefers-reduced-motion`; animation pauses when the tab is hidden. Code: `src/useSpin.ts`.
+- New data fields: `costUsd` (number), `costNote`, `fictional` (bool). Art kinds for generated silhouettes live in `src/components/RobotArt.tsx`.
+- Data for the new cards lives in `research/more_hum_def.py`, `research/more_soft_nano.py`, `research/more_fiction.py` and is merged by `research/build_data.py`.
+- Verified-facts policy: unknown values are left blank rather than guessed; no hotlinked images; projections and estimates are labelled as such.
+- PWA cache id: `robocodex-v5`.
+
 ## Dimensions card (live 4D tesseract)
 
 `id: "tesseract"` has `special: "dimensions"`, so its detail view renders a WebGL canvas (`src/tesseract/`) instead of a photo. Real 4D math (float64 4×4 rotation matrix, six rotation planes, 4D→3D→2D perspective) is in `math4d.ts`, the shapes (tesseract, 16-cell, 24-cell) in `polytopes.ts`, and raw-WebGL rendering in `TesseractCanvas.tsx`. Cards may also carry optional `sections: [{title, body}]` (plain-language blocks shown before Facts).
